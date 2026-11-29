@@ -1,230 +1,6 @@
 [
   {
     "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Threads to Taste | Delhi",
-    "description": "Step into a world where craftsmanship meets culture, and every thread and every flavour tells a story.Threads to Taste is an immersive experience bringing together the art of weaving, the joy of coffee, and the richness of food and farming. It's an invitation to slow down, explore traditions, meet the people behind what we create and consume, and discover the stories woven into everyday experiences.What's in store for you?\ud83e\uddf5 Get Hands-on with Weaving \u2013 Explore the art of weaving through an interactive activity and experience the beauty of creating something by hand.\u2615 Coffee Tasting \u2013 Discover different flavours, aromas and notes as you explore the world of coffee, one sip at a time.\ud83c\udf3eMeet the Farmers \u2013 Connect with the people behind your food, hear their stories and learn more about the journey from farm to table.\ud83c\udf74 Learn, Taste & Explore Food \u2013 Go beyond the plate with a food experience that brings learning, discovery and delicious flavours together.It's more than just an event; it's a space to connect with people, appreciate craftsmanship, discover where things come from and experience culture through all your senses.Come curious. Leave with stories, new discoveries and memories worth taking home.",
-    "startDate": "2026-11-28T13:00:00+05:30",
-    "endDate": "2026-11-29T20:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Gate No. 1, Bahadur Shah Zafar Marg, inside Shaheedi park, Balmiki Basti, Vikram Nagar, New Delhi, Delhi, 110002, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.63445520000000000000",
-        "longitude": "77.24131700000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "500.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Project Otenga",
-      "url": "https://urbanaut.app/partner/project-otenga"
-    },
-    "url": "https://urbanaut.app/spot/threads-to-taste-delhi",
-    "keywords": [
-      "Food & drink",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Supper Club Edition: Prasadam",
-    "description": "We are opening registration for Prasadam, the first edition of my supper club.About Prasadam: If the sound of iconic temple prasadam like Chidambaram Goshtu, Kanchipuram Kovil Idli, Kollur Gassi, Bhoge'r Labra, Alagar Kovil Dosai, Annakoot Bajra khichadi rings a bell for you, you are in the right place.Prasadam offers an 11-course menu of quintessential prasadam from iconic Indian temples, with some dishes served in the traditional style and others with a contemporary twist.Invitees: It is a humble invite-only gathering of individuals interested in relishing temple cuisine developed over centuries in the Indian Subcontinent, served as bhog/ prasadam in the temples of India.Of course, there would be conversations about the divine food, recipes, temples, travels, spirituality, art, culture, and whatever the day offers. We encourage people from all diversities to join. Scroll to the bottom to learn more.Dates: Stretching the festive season, the Supper Club will be hosted on 28th and 29th November, inviting 10 guests on each day.About the Host:After a very brief training stint at IHM PUSA, Akansh has pursued his career in Academia, while managing his family business alongside. After completing his PhD in Economics from the Indian Institute of Management Indore, Akansh is engaged as Assistant Professor of Economics at OP Jindal Global University.Nevertheless, he has never missed an occasion to enter the kitchen and cook. Apart from putting up multiple food stalls across Delhi, Akansh has been hosting intimate gatherings of close friends since 2015.For the first time, he is opening his kitchen for like-minded individuals, passionate about not just food, but also recipes. In the Supper Club, we discuss not just the stories around what is on the plate, but also the economics, politics, and philosophy of it.The menu for the upcoming Supper Club Prasadam has been developed as a result of his extensive travels to temple towns across India, as well as relishing feasts at numerous festivities. The menu is eclectic, esoteric, and served with traditional as well as avant-garde elegance. Full menu (almost keeping room for surprises) will be disclosed upon request.Location: Tucked in a quaint green neighborhood in the interiors of Shalimar Bagh, Akansh will host you in his almost half-a-century-old Indian Modernist house with flairs of Vernacular Brutalism.Address: 63, BM Shalimar Bagh, Delhi-110088.",
-    "startDate": "2026-11-28T14:00:00+05:30",
-    "endDate": "2026-11-29T16:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Shalimar Bagh, Delhi, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.71625340000000000000",
-        "longitude": "77.15625940000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "2250.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "The Supper Club Editon",
-      "url": "https://urbanaut.app/partner/the-supper-club-editon-prasadam"
-    },
-    "url": "https://urbanaut.app/spot/supper-club-prasadam",
-    "keywords": [
-      "Leisure",
-      "Pop-up Event",
-      "Food & drink",
-      "Guided tour",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Bapu's Table 9th Edition",
-    "description": "Bapu's Curries is the story of a man who spent a lifetime collecting memories through food. Umesh Khaitan, affectionately known as Bapu, is a lawyer by profession but a cook, traveller and storyteller at heart. For decades, he has explored India's regional cuisines, travelled in search of ingredients, documented family traditions, and created recipes that celebrate both heritage and experimentation. Every dish in the book carries a memory\u2014of his parents, his travels, his family, or a simple moment in the kitchen. Co-authored by his daughter Shreeparna Khaitan and culinary collaborator Surbhi Anand, Bapu's Curries became a way of preserving these stories for generations to come. But we soon realised that some stories are best experienced around a table rather than read on a page. That thought gave birth to Bapu's Table\u2014an intimate dining experience where guests come together to savour thoughtfully curated menus inspired by the book, while sharing conversations, memories and the joy of slowing down over a meal. Over the last EIGHT editions, Bapu's Table has grown into a community of people who arrive as strangers and leave having shared stories over food.\u00a0The 9th edition of Bapu\u2019s Table, Tyohaar, celebrates India\u2019s festive food traditions through a thoughtfully reimagined thali. Bringing together regional recipes, nostalgic flavours and contemporary interpretations, it is an invitation to rediscover the stories and traditions behind India\u2019s festive tables.",
-    "startDate": "2026-11-28T19:00:00+05:30",
-    "endDate": "2026-11-29T16:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Safdarjung Development Area, Hauz Khas, New Delhi, Delhi 110016, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.55068470000000000000",
-        "longitude": "77.20052120000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "2-",
-    "offers": {
-      "@type": "Offer",
-      "price": "4000.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Bapu's Table by Bapu's Curries",
-      "url": "https://urbanaut.app/partner/bapus-table-by-bapus-curries"
-    },
-    "url": "https://urbanaut.app/spot/bapus-table-9th-edition",
-    "keywords": [
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "The Bali Jatra Table: A Culinary Voyage",
-    "description": "The Bali Jatra Table: A Culinary VoyageTwo shores. Shared histories. Seven courses. One culinary voyage.Centuries ago, the maritime traders of ancient Kalinga (present-day Odisha) set sail across the Bay of Bengal, carrying with them not just goods and spices, but stories, traditions, and cultural influences. Their voyages forged connections with Southeast Asia, including Bali, leaving behind a legacy that continues to be celebrated through Odisha's annual Bali Jatra festival.This November, Rosei Ghara invites you to embark on a culinary voyage inspired by this fascinating chapter of history.In collaboration with Chef Rachit Keertiman and Chef Kartikeya Sinha, we present a specially curated seven-course tasting menu that explores the culinary parallels between Odisha and Bali.Through shared ingredients, familiar cooking techniques, complementary flavours, and contemporary interpretations, each course tells a story of two distinct food cultures connected by history and the sea.What Makes This Table Special?A Celebration of Shared HeritageInspired by Bali Jatra, the experience explores the historic maritime and cultural connections between Odisha and Bali, bringing their culinary similarities to life on a single table.Seven Courses, Two Culinary CulturesCome aboard. Let's discover what happens when two shores meet at one table.",
-    "startDate": "2026-11-28T20:00:00+05:30",
-    "endDate": "2026-11-29T22:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Shahpur Jat, Siri Fort, New Delhi, Delhi 110049, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.54878510000000000000",
-        "longitude": "77.21596509999999000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": "2940.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Rosei Ghara",
-      "url": "https://urbanaut.app/partner/roseighara"
-    },
-    "url": "https://urbanaut.app/spot/the-bali-jatra-table-a-culinary-voyage",
-    "keywords": [
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "EducationEvent",
-    "name": "Sunday Run Pawty",
-    "description": "Nootie & SWAG are bringing you a women-only,\u00a03 KM run/walk with your pets\u00a0followed by a fun breakfast social at Aku's.Whether you want to run, walk or simply enjoy a relaxed morning with your pet, we've got something for everyone!Here's the plan:We start with 3 km run/walkTake hydration and paw wipe breaks after every lapCoffee and breakfast at Aku'sGoodies by NootieBring your furry bestie or come solo and spend your morning doing something fun together! It's going to be a super fun Sunday.The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
-    "startDate": "2026-11-29T08:30:00+05:30",
-    "endDate": "2026-11-29T10:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "61, Market, Basant Lok, Vasant Vihar, New Delhi, Delhi 110057, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.55728010000000000000",
-        "longitude": "77.16442359999999000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "350.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Sweat Like a Girl",
-      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
-    },
-    "url": "https://urbanaut.app/spot/pet-run",
-    "keywords": [
-      "Wellness",
-      "Workshop",
-      "Active",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Mehrauli Heritage Walk- Ruins and Breakfast",
-    "description": "Join Mehrauli: Ruins and Breakfast heritage walk, tracing Delhi's oldest neighborhood from Bhool Bhulaiyya's Mughal maze through bazaar lanes, Sita Ram Sweets' history, 7 city tales, to Mehrauli Park's tombs and stepwells.Expect architect-led insights into 1,000 years of architecture, Sufi lore, and living culture over 2 km \u2013 immersive stories, photo stops, no crowds. Easy stroll for 20-30 culture enthusiasts; ends with a complimentary breakfast.Perfect for urban explorers seeking Delhi's layered roots.\u00a0",
-    "startDate": "2026-11-29T08:30:00+05:30",
-    "endDate": "2026-11-29T10:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Anuvrat Marg, opposite Qutab Minar Metro Station, Christian Colony, Mehrauli, New Delhi, Delhi 110030, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.52020410000000000000",
-        "longitude": "77.18767900000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "300.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Riwayat Walks",
-      "url": "https://urbanaut.app/partner/riwayatwalks"
-    },
-    "url": "https://urbanaut.app/spot/mehraulibreakfast",
-    "keywords": [
-      "Walking Tour",
-      "History & heritage",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "EducationEvent",
     "name": "Wood Working Workshop- Make & Take",
     "description": "First of it's kind in Delhi-NCRStep into our workshop and experience the joy of building something with your own hands. Woodling Wooden Workshops are designed to bring people together through creativity, craftsmanship, and meaningful experiences.Our Make & Take Workshop is a hands-on experience where you get to design, craft, and take home your very own wooden creation. Guided by experts from a legacy timber background, you\u2019ll work with real tools and high-quality wood in a safe, beginner-friendly environment. Beyond just creating something tangible, woodworking offers a deeply calming and rewarding experience. It helps improve focus, boosts creativity, reduces stress, and gives a sense of accomplishment that\u2019s hard to match. Whether you\u2019re looking for a mindful break, a fun activity, or a new hobby, this workshop lets you slow down, work with your hands, and reconnect with the joy of making something from scratch.We are pioneers in the timber industry, operating since 1991. Based in Faridabad\u2014at the heart of the timber market\u2014we are proud to be one of the largest and most established names in the region.What you can make in our 3 hour workshop-Hand-carved wooden spoonTea light candle holderWooden coasters (set of 2)Mini desk organiserPhoto frameKey holder / wall hooksSmall trinket traySmall Book shelfHand carvingAnd many many more!Whether you join us with friends, as a couple, with your team, or even solo, you will leave with a product you made yourself and a deeper appreciation for the craft behind it.Perfect for creative weekends, Birthday parties, group outings, team bonding, or simply trying something new.Come build. Create. Take home more than just a product. \ud83e\udeb5\u2728",
@@ -264,6 +40,114 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Bapu's Table 9th Edition",
+    "description": "Bapu's Curries is the story of a man who spent a lifetime collecting memories through food. Umesh Khaitan, affectionately known as Bapu, is a lawyer by profession but a cook, traveller and storyteller at heart. For decades, he has explored India's regional cuisines, travelled in search of ingredients, documented family traditions, and created recipes that celebrate both heritage and experimentation. Every dish in the book carries a memory\u2014of his parents, his travels, his family, or a simple moment in the kitchen. Co-authored by his daughter Shreeparna Khaitan and culinary collaborator Surbhi Anand, Bapu's Curries became a way of preserving these stories for generations to come. But we soon realised that some stories are best experienced around a table rather than read on a page. That thought gave birth to Bapu's Table\u2014an intimate dining experience where guests come together to savour thoughtfully curated menus inspired by the book, while sharing conversations, memories and the joy of slowing down over a meal. Over the last EIGHT editions, Bapu's Table has grown into a community of people who arrive as strangers and leave having shared stories over food.\u00a0The 9th edition of Bapu\u2019s Table, Tyohaar, celebrates India\u2019s festive food traditions through a thoughtfully reimagined thali. Bringing together regional recipes, nostalgic flavours and contemporary interpretations, it is an invitation to rediscover the stories and traditions behind India\u2019s festive tables.",
+    "startDate": "2026-11-29T13:00:00+05:30",
+    "endDate": "2026-11-29T16:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Safdarjung Development Area, Hauz Khas, New Delhi, Delhi 110016, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.55068470000000000000",
+        "longitude": "77.20052120000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "2-",
+    "offers": {
+      "@type": "Offer",
+      "price": "4000.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Bapu's Table by Bapu's Curries",
+      "url": "https://urbanaut.app/partner/bapus-table-by-bapus-curries"
+    },
+    "url": "https://urbanaut.app/spot/bapus-table-9th-edition",
+    "keywords": [
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "The Bali Jatra Table: A Culinary Voyage",
+    "description": "The Bali Jatra Table: A Culinary VoyageTwo shores. Shared histories. Seven courses. One culinary voyage.Centuries ago, the maritime traders of ancient Kalinga (present-day Odisha) set sail across the Bay of Bengal, carrying with them not just goods and spices, but stories, traditions, and cultural influences. Their voyages forged connections with Southeast Asia, including Bali, leaving behind a legacy that continues to be celebrated through Odisha's annual Bali Jatra festival.This November, Rosei Ghara invites you to embark on a culinary voyage inspired by this fascinating chapter of history.In collaboration with Chef Rachit Keertiman and Chef Kartikeya Sinha, we present a specially curated seven-course tasting menu that explores the culinary parallels between Odisha and Bali.Through shared ingredients, familiar cooking techniques, complementary flavours, and contemporary interpretations, each course tells a story of two distinct food cultures connected by history and the sea.What Makes This Table Special?A Celebration of Shared HeritageInspired by Bali Jatra, the experience explores the historic maritime and cultural connections between Odisha and Bali, bringing their culinary similarities to life on a single table.Seven Courses, Two Culinary CulturesCome aboard. Let's discover what happens when two shores meet at one table.",
+    "startDate": "2026-11-29T13:00:00+05:30",
+    "endDate": "2026-11-29T22:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Shahpur Jat, Siri Fort, New Delhi, Delhi 110049, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.54878510000000000000",
+        "longitude": "77.21596509999999000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": "2940.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Rosei Ghara",
+      "url": "https://urbanaut.app/partner/roseighara"
+    },
+    "url": "https://urbanaut.app/spot/the-bali-jatra-table-a-culinary-voyage",
+    "keywords": [
+      "Food & drink",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "Threads to Taste | Delhi",
+    "description": "Step into a world where craftsmanship meets culture, and every thread and every flavour tells a story.Threads to Taste is an immersive experience bringing together the art of weaving, the joy of coffee, and the richness of food and farming. It's an invitation to slow down, explore traditions, meet the people behind what we create and consume, and discover the stories woven into everyday experiences.What's in store for you?\ud83e\uddf5 Get Hands-on with Weaving \u2013 Explore the art of weaving through an interactive activity and experience the beauty of creating something by hand.\u2615 Coffee Tasting \u2013 Discover different flavours, aromas and notes as you explore the world of coffee, one sip at a time.\ud83c\udf3eMeet the Farmers \u2013 Connect with the people behind your food, hear their stories and learn more about the journey from farm to table.\ud83c\udf74 Learn, Taste & Explore Food \u2013 Go beyond the plate with a food experience that brings learning, discovery and delicious flavours together.It's more than just an event; it's a space to connect with people, appreciate craftsmanship, discover where things come from and experience culture through all your senses.Come curious. Leave with stories, new discoveries and memories worth taking home.",
+    "startDate": "2026-11-29T13:00:00+05:30",
+    "endDate": "2026-11-29T20:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Gate No. 1, Bahadur Shah Zafar Marg, inside Shaheedi park, Balmiki Basti, Vikram Nagar, New Delhi, Delhi, 110002, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.63445520000000000000",
+        "longitude": "77.24131700000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "500.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Project Otenga",
+      "url": "https://urbanaut.app/partner/project-otenga"
+    },
+    "url": "https://urbanaut.app/spot/threads-to-taste-delhi",
+    "keywords": [
+      "Food & drink",
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Khula Manch - Open Mic for Poetry, Stories & Music",
     "description": "About the EventKhula Manch is your platform \u2014 a space where voices rise, stories breathe, and emotions speak. An open mic by The Social House which invites poets, storytellers, musicians, singers, and thinkers to come together and express without boundaries. No filters, no auditions- just you and your art.About The Social House (TSH)The Social House is India\u2019s leading community-driven platform for poetry, storytelling, music, and performance arts.With over 2.6 million subscribers on YouTube, TSH has become a cultural movement, giving voice to thousands across stages, screens, and cities. From curated shows to college festivals, from digital content to grassroots movements, TSH builds spaces that feel like home for every performer.Benefits of being a part of the TSH CommunityCredibility & Experience: 7+ years, 1500+ events, and trusted by artists nationwideMassive Audience: Performances reach millions via YouTube, Instagram & FacebookSafe & Supportive Environment: Respectful, warm, and artist-firstProfessional Setup: Great sound, stage, and aesthetic documentationGrowth Opportunities: Potential to get featured and grow your creative journey.Creative Mentorship: Learn directly from the industrySpecial Segment: Learning & Experience with Ravie SolankyThe event will be hosted by Ravie Solanky, performer, creative mentor, and the founder of The Social House.He brings his signature energy, insightful stories, and years of experience to the stage, helping performers not only express but grow.Bonus: Q&A with Ravie SolankyGet a chance to ask your questions, discuss your creative journey, and gain practical insights during a special interactive session with him.What to Expect at Khula ManchA mic, a moment, and an open-hearted audienceUnfiltered poetry, music, stories, and comedyNo competition, JUST connectionHost-guided learning & inspirationQ&A and knowledge-sharing with RavieWelcoming vibes + creative environmentChance to get featured on TSH\u2019s social platformsNote for Performers: If you wish to get your performance video professionally recorded by our team, it will be available at an additional cost. Please connect with the venue team on the day of the performance for details.\u201cIf a performer is more than 10 minutes late from the mentioned time, we reserve the right to cancel the performance slot.\u201d\ud83c\udfa4 Come. Speak. Connect.Whether it\u2019s your first time or fiftieth, the Khula Manch is always open for you.",
     "startDate": "2026-11-29T14:00:00+05:30",
@@ -293,6 +177,46 @@
     },
     "url": "https://urbanaut.app/spot/khulamanchbytsh",
     "keywords": [
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "Supper Club Edition: Prasadam",
+    "description": "We are opening registration for Prasadam, the first edition of my supper club.About Prasadam: If the sound of iconic temple prasadam like Chidambaram Goshtu, Kanchipuram Kovil Idli, Kollur Gassi, Bhoge'r Labra, Alagar Kovil Dosai, Annakoot Bajra khichadi rings a bell for you, you are in the right place.Prasadam offers an 11-course menu of quintessential prasadam from iconic Indian temples, with some dishes served in the traditional style and others with a contemporary twist.Invitees: It is a humble invite-only gathering of individuals interested in relishing temple cuisine developed over centuries in the Indian Subcontinent, served as bhog/ prasadam in the temples of India.Of course, there would be conversations about the divine food, recipes, temples, travels, spirituality, art, culture, and whatever the day offers. We encourage people from all diversities to join. Scroll to the bottom to learn more.Dates: Stretching the festive season, the Supper Club will be hosted on 28th and 29th November, inviting 10 guests on each day.About the Host:After a very brief training stint at IHM PUSA, Akansh has pursued his career in Academia, while managing his family business alongside. After completing his PhD in Economics from the Indian Institute of Management Indore, Akansh is engaged as Assistant Professor of Economics at OP Jindal Global University.Nevertheless, he has never missed an occasion to enter the kitchen and cook. Apart from putting up multiple food stalls across Delhi, Akansh has been hosting intimate gatherings of close friends since 2015.For the first time, he is opening his kitchen for like-minded individuals, passionate about not just food, but also recipes. In the Supper Club, we discuss not just the stories around what is on the plate, but also the economics, politics, and philosophy of it.The menu for the upcoming Supper Club Prasadam has been developed as a result of his extensive travels to temple towns across India, as well as relishing feasts at numerous festivities. The menu is eclectic, esoteric, and served with traditional as well as avant-garde elegance. Full menu (almost keeping room for surprises) will be disclosed upon request.Location: Tucked in a quaint green neighborhood in the interiors of Shalimar Bagh, Akansh will host you in his almost half-a-century-old Indian Modernist house with flairs of Vernacular Brutalism.Address: 63, BM Shalimar Bagh, Delhi-110088.",
+    "startDate": "2026-11-29T14:00:00+05:30",
+    "endDate": "2026-11-29T16:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Shalimar Bagh, Delhi, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.71625340000000000000",
+        "longitude": "77.15625940000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "2250.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "The Supper Club Editon",
+      "url": "https://urbanaut.app/partner/the-supper-club-editon-prasadam"
+    },
+    "url": "https://urbanaut.app/spot/supper-club-prasadam",
+    "keywords": [
+      "Leisure",
+      "Pop-up Event",
+      "Food & drink",
+      "Guided tour",
       "Art & culture",
       "URBANAUT"
     ]
@@ -449,7 +373,7 @@
     "name": "Guided Pickleball | Gurugram",
     "description": "The SWAG Pickleball Party is your perfect morning plan!This is a women-only, beginner-friendly meet-up.It is the perfect weekend plan, followed by a coffee and chit chat with the group! This can be the perfect catch-up date for you and your best friend or just the place to meet new friends if you are coming solo!The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
     "startDate": "2026-11-29T16:00:00+05:30",
-    "endDate": "2026-11-29T17:00:00+05:30",
+    "endDate": "2026-11-29T18:00:00+05:30",
     "location": {
       "@type": "Place",
       "address": "Sportyzo Sports Academy, Sector 65, Gurugram, Haryana 122101, India",
@@ -487,7 +411,7 @@
     "name": "Baddy with Baddies | Gurugram",
     "description": "SWAG Baddy with Baddies is a women-only, badminton meet-up.It is the perfect weekend plan, with some badminton rallies, quick sets of both doubles and singles followed by a coffee and chit chat with the group! This can be the perfect catch-up date for you and your best friend or just the place to meet new friends if you are coming solo!The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
     "startDate": "2026-11-29T16:00:00+05:30",
-    "endDate": "2026-11-29T17:00:00+05:30",
+    "endDate": "2026-11-29T18:00:00+05:30",
     "location": {
       "@type": "Place",
       "address": "Sportyzo Badminton Academy, Emaar emerald hills, Golf Course Ext Rd, opposite Ivory Block, Sector 65, Gurugram, Haryana 122101, India",
