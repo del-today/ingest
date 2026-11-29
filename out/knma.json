@@ -45,7 +45,7 @@
     "url": "https://www.knma.org/whats-on/exhibitions/inheritors-of-earth/",
     "startDate": "2026-09-09T10:00:00+05:30",
     "endDate": "2026-12-22T18:00:00+05:30",
-    "description": "Experiential",
+    "description": "Multi Media",
     "location": {
       "@type": "Place",
       "name": "KNMA, New Delhi",
@@ -109,26 +109,6 @@
     "location": {
       "@type": "Place",
       "name": "Alipore Museum",
-      "address": "New Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Kiran Nadar Museum of Art"
-    },
-    "keywords": [
-      "KNMA"
-    ]
-  },
-  {
-    "@type": "TheaterEvent",
-    "name": "CentreStage Weekend 2026",
-    "url": "https://www.knma.org/whats-on/performing-arts/centrestage-weekend-2026/",
-    "startDate": "2026-11-28T10:00:00+05:30",
-    "endDate": "2026-11-29T18:00:00+05:30",
-    "description": "",
-    "location": {
-      "@type": "Place",
-      "name": "Triveni Kala Sangam",
       "address": "New Delhi"
     },
     "organizer": {
