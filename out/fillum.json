@@ -1,14 +1,14 @@
 [
   {
     "@type": "ScreeningEvent",
-    "name": "A Year of School(2026)",
-    "url": "https://fillum.in/screening/6610",
-    "startDate": "2026-11-30T16:00:00+05:30",
-    "endDate": "2026-11-30T16:00:00+05:30",
+    "name": "Hidden People(2025)",
+    "url": "https://fillum.in/screening/6618",
+    "startDate": "2026-12-01T16:00:00+05:30",
+    "endDate": "2026-12-01T16:00:00+05:30",
     "description": "",
     "location": {
       "@type": "Place",
-      "name": "CD Deshmukh Auditorium, India International Centre",
+      "name": "Instituto Cervantes",
       "address": "Delhi"
     },
     "organizer": {
@@ -18,14 +18,65 @@
   },
   {
     "@type": "ScreeningEvent",
-    "name": "Rose(2026)",
-    "url": "https://fillum.in/screening/6611",
-    "startDate": "2026-11-30T18:30:00+05:30",
-    "endDate": "2026-11-30T18:30:00+05:30",
+    "name": "Taste of Freedom(2024)",
+    "url": "https://fillum.in/screening/6619",
+    "startDate": "2026-12-01T16:00:00+05:30",
+    "endDate": "2026-12-01T16:00:00+05:30",
     "description": "",
     "location": {
       "@type": "Place",
-      "name": "CD Deshmukh Auditorium, India International Centre",
+      "name": "Instituto Cervantes",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "EUFF - European Union Film Festival"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Maria's Silence(2024)",
+    "url": "https://fillum.in/screening/6612",
+    "startDate": "2026-12-01T18:30:00+05:30",
+    "endDate": "2026-12-01T18:30:00+05:30",
+    "description": "",
+    "location": {
+      "@type": "Place",
+      "name": "IIC Annexe - Lecture Room 1",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "EUFF - European Union Film Festival"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Rabiye Kurnaz vs. George W. Bush(2022)",
+    "url": "https://fillum.in/screening/6694",
+    "startDate": "2026-12-01T19:00:00+05:30",
+    "endDate": "2026-12-01T19:00:00+05:30",
+    "description": "Free entry. Post-screening discussion with Vani Subramanian.",
+    "location": {
+      "@type": "Place",
+      "name": "Siddhartha Hall, Goethe-Institut",
+      "address": "Lodhi Road, New Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Goethe-Institut New Delhi"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Nasty(2024)",
+    "url": "https://fillum.in/screening/6620",
+    "startDate": "2026-12-02T16:00:00+05:30",
+    "endDate": "2026-12-02T16:00:00+05:30",
+    "description": "",
+    "location": {
+      "@type": "Place",
+      "name": "Instituto Cervantes",
       "address": "Delhi"
     },
     "organizer": {

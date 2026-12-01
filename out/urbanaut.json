@@ -38,6 +38,42 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Watercolour workshop - Nandalal Bose",
+    "description": "Explore the expressive world of Indian modernism this December. Join our Nandalal Bose watercolour workshop to master fluid wash techniques, brushwork, and dynamic natural compositions.",
+    "startDate": "2026-12-02T12:00:00+05:30",
+    "endDate": "2026-12-02T14:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "N.S-5, Munirka Marg, next to MTNL Office, Indian Air Lines & Air India Estate, Vasant Vihar, New Delhi, Delhi 110057, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.55951440000000000000",
+        "longitude": "77.15727950000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "25+",
+    "offers": {
+      "@type": "Offer",
+      "price": "950.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Oasis Art Studio",
+      "url": "https://urbanaut.app/partner/oasis-art-studio"
+    },
+    "url": "https://urbanaut.app/spot/watercolour-workshop-nandalal-bose",
+    "keywords": [
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Gully Gyaan- The Ultimate Quiz",
     "description": "Multi-Quizzine and Gully Labs are proud to introduce Gully Gyaan, a bi-monthly quiz series at Gully Labs in Panchsheel Park.Think you've got what it takes to battle it out over 4-5 rounds of Jeopardy, University Challenge, Only Connect and more, and take home some kick-ass prizes (shoes, jerseys and more). Assemble your team and join us!For Vol. 01, we're keeping it simple. We're going to be testing your Pop Culture Gyaan!They'll be food, beers, soda/juices and a whole lot of fun. See you all at Gully Gyaan!",
     "startDate": "2026-12-02T19:00:00+05:30",
@@ -140,6 +176,44 @@
       "Live GIG",
       "Music",
       "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Baddy with Baddies | Mehrauli",
+    "description": "SWAG Baddy with Baddies is a women-only, badminton meet-up.It is the perfect mid-week reset, with some badminton rallies, quick sets of both doubles and singles followed by a coffee and chit chat at the Reppp Cafe! It can be the perfect catch-up date for you and your best friend or just the place to meet new friends if you are coming solo!The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.Note: Only non-marking sports shoes are allowed on court. Don't have non-marking shoes? No worries - you can rent a pair at the venue of play bare foot.",
+    "startDate": "2026-12-03T20:00:00+05:30",
+    "endDate": "2026-12-03T21:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "near Qutab Minar Metro Station, Aam Bagh, Ladha Sarai Village, Mehrauli, New Delhi, Delhi 110030, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.51514850000000000000",
+        "longitude": "77.18640390000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "299.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sweat Like a Girl",
+      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
+    },
+    "url": "https://urbanaut.app/spot/swag104",
+    "keywords": [
+      "Leisure",
+      "Wellness",
+      "Active",
       "URBANAUT"
     ]
   },
@@ -296,6 +370,44 @@
   },
   {
     "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "name": "Reformer Pilates | Defence Colony",
+    "description": "Let\u2019s make your Sunday morning extra feel-good with Hot Girls Do Pilates, a guided reformer pilates experience by SWAG \ud83d\udc9bWe have only 4 spots!Come and feel fitter in the company of like-minded women, and stayback for some chit-chat!",
+    "startDate": "2026-12-05T10:00:00+05:30",
+    "endDate": "2026-12-05T11:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "A322, Block A, Defence Colony, New Delhi, Delhi 110024, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.57351930000000000000",
+        "longitude": "77.22945200000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "1399.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sweat Like a Girl",
+      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
+    },
+    "url": "https://urbanaut.app/spot/swag105",
+    "keywords": [
+      "Wellness",
+      "Workshop",
+      "Active",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "Event",
     "name": "St+art Strolling! : Lodhi Art District Guided Walk",
     "description": "You may have walked past these walls countless times. But how much of their stories have you really seen?Join St+art for a walk through Lodhi Art District, India's first open-air public art district. Explore the murals, the stories behind them, and the many details that often go unnoticed in the everyday rhythm of the neighbourhood. The walk offers a closer look at the artworks, artists, ideas and histories that shape these familiar arches.With new routes, behind the scenes stories and a deeper look at the district, this is an invitation to rediscover Lodhi, one wall at a time.It is time to St+art Strolling!This is a 2 hour experience with one break.Language: English",
@@ -407,6 +519,42 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Taylor Swift Workshop",
+    "description": "A Swiftie-inspired creative celebration featuring face painting, beading and personalised canvas pouch painting or bedazzling.",
+    "startDate": "2026-12-05T15:00:00+05:30",
+    "endDate": "2026-12-05T17:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "N.S-5, Munirka Marg, next to MTNL Office, Indian Air Lines & Air India Estate, Vasant Vihar, New Delhi, Delhi 110057, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.55951440000000000000",
+        "longitude": "77.15727950000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "2-",
+    "offers": {
+      "@type": "Offer",
+      "price": "950.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Oasis Art Studio",
+      "url": "https://urbanaut.app/partner/oasis-art-studio"
+    },
+    "url": "https://urbanaut.app/spot/taylor-swift-workshop",
+    "keywords": [
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Khula Manch - Open Mic for Poetry, Stories & Music",
     "description": "About the EventKhula Manch is your platform \u2014 a space where voices rise, stories breathe, and emotions speak. An open mic by The Social House which invites poets, storytellers, musicians, singers, and thinkers to come together and express without boundaries. No filters, no auditions- just you and your art.About The Social House (TSH)The Social House is India\u2019s leading community-driven platform for poetry, storytelling, music, and performance arts.With over 2.6 million subscribers on YouTube, TSH has become a cultural movement, giving voice to thousands across stages, screens, and cities. From curated shows to college festivals, from digital content to grassroots movements, TSH builds spaces that feel like home for every performer.Benefits of being a part of the TSH CommunityCredibility & Experience: 7+ years, 1500+ events, and trusted by artists nationwideMassive Audience: Performances reach millions via YouTube, Instagram & FacebookSafe & Supportive Environment: Respectful, warm, and artist-firstProfessional Setup: Great sound, stage, and aesthetic documentationGrowth Opportunities: Potential to get featured and grow your creative journey.Creative Mentorship: Learn directly from the industrySpecial Segment: Learning & Experience with Ravie SolankyThe event will be hosted by Ravie Solanky, performer, creative mentor, and the founder of The Social House.He brings his signature energy, insightful stories, and years of experience to the stage, helping performers not only express but grow.Bonus: Q&A with Ravie SolankyGet a chance to ask your questions, discuss your creative journey, and gain practical insights during a special interactive session with him.What to Expect at Khula ManchA mic, a moment, and an open-hearted audienceUnfiltered poetry, music, stories, and comedyNo competition, JUST connectionHost-guided learning & inspirationQ&A and knowledge-sharing with RavieWelcoming vibes + creative environmentChance to get featured on TSH\u2019s social platformsNote for Performers: If you wish to get your performance video professionally recorded by our team, it will be available at an additional cost. Please connect with the venue team on the day of the performance for details.\u201cIf a performer is more than 10 minutes late from the mentioned time, we reserve the right to cancel the performance slot.\u201d\ud83c\udfa4 Come. Speak. Connect.Whether it\u2019s your first time or fiftieth, the Khula Manch is always open for you.",
     "startDate": "2026-12-05T15:00:00+05:30",
@@ -436,6 +584,43 @@
     },
     "url": "https://urbanaut.app/spot/khulamanchbytsh",
     "keywords": [
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "name": "Oil Painting Workshop",
+    "description": "Discover the beauty of oil painting through colour blending, brush techniques and creative compositions while creating your own artwork.",
+    "startDate": "2026-12-05T15:30:00+05:30",
+    "endDate": "2026-12-05T17:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "N.S-5, Munirka Marg, next to MTNL Office, Indian Air Lines & Air India Estate, Vasant Vihar, New Delhi, Delhi 110057, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.55951440000000000000",
+        "longitude": "77.15727950000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "25+",
+    "offers": {
+      "@type": "Offer",
+      "price": "1200.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Oasis Art Studio",
+      "url": "https://urbanaut.app/partner/oasis-art-studio"
+    },
+    "url": "https://urbanaut.app/spot/oil-painting-workshop",
+    "keywords": [
+      "Workshop",
       "Art & culture",
       "URBANAUT"
     ]
@@ -475,6 +660,44 @@
       "Adventure",
       "Walking Tour",
       "History & heritage",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Smash Like a Girl (Tennis) | Delhi",
+    "description": "Smash Like A Girl is  a women-only, beginner-friendly, guided tennis session by Sweat Like A Girl.You can expect warm-up, skill drills with a trained coach to learn the sport and some friendly-rallies to end the session.It is the perfect weekend plan, if you are looking to learn a new sport, find like-minded women to play with and do something active without entering the gym! You can make this a catch-up date for you and your best friend or just the place to meet new friends if you are coming solo!The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
+    "startDate": "2026-12-05T17:00:00+05:30",
+    "endDate": "2026-12-05T18:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "J6HH+MMC, Barakhamba Rd, Todermal Road Area, Mandi House, New Delhi, Delhi 110001, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.62917610000000000000",
+        "longitude": "77.22913750000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "25+",
+    "offers": {
+      "@type": "Offer",
+      "price": "495.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sweat Like a Girl",
+      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
+    },
+    "url": "https://urbanaut.app/spot/swag106",
+    "keywords": [
+      "Leisure",
+      "Wellness",
+      "Active",
       "URBANAUT"
     ]
   },
@@ -815,6 +1038,82 @@
       "Walking Tour",
       "History & heritage",
       "Guided tour",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Baddy with Baddies | GK 1",
+    "description": "SWAG Baddy with Baddies is a women-only, badminton meet-up.It is the perfect weekend plan, with some badminton rallies, quick sets of both doubles and singles followed by a coffee and chit chat with the group! This can be the perfect catch-up date for you and your best friend or just the place to meet new friends if you are coming solo!The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
+    "startDate": "2026-12-06T17:00:00+05:30",
+    "endDate": "2026-12-06T18:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Nandi Vithi Rd, N Block, Greater Kailash I, Greater Kailash, New Delhi, Delhi 110048, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.55579910000000000000",
+        "longitude": "77.23527080000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "25+",
+    "offers": {
+      "@type": "Offer",
+      "price": "295.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sweat Like a Girl",
+      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
+    },
+    "url": "https://urbanaut.app/spot/swag107",
+    "keywords": [
+      "Leisure",
+      "Wellness",
+      "Active",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Dunk Like A Girl | GK1",
+    "description": "SWAG's Basketball Session is here!Grab your sneakers and bring your best energy - it's time for Dunk Like A Girl \ud83c\udff8, a women-only basketball meet-up where the only goal is to have fun.Whether you've played before or you're trying basketball for the first time, everyone is welcome. We'll play easy games, cheer each other on, and enjoy an hour full of movement, fun, and good vibes.So if you've been looking for an excuse to get back on the court (or step onto one for the first time), this is it.Come solo or with your girls - you'll leave with a great workout, a few new friends, and probably plans for a rematch.The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
+    "startDate": "2026-12-06T17:00:00+05:30",
+    "endDate": "2026-12-06T18:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Nandi Vithi Rd, N Block, Greater Kailash I, Greater Kailash, New Delhi, Delhi 110048, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.55579910000000000000",
+        "longitude": "77.23527080000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "25+",
+    "offers": {
+      "@type": "Offer",
+      "price": "199.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sweat Like a Girl",
+      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
+    },
+    "url": "https://urbanaut.app/spot/swag108",
+    "keywords": [
+      "Leisure",
+      "Wellness",
+      "Active",
       "URBANAUT"
     ]
   },
