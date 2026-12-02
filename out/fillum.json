@@ -1,10 +1,10 @@
 [
   {
     "@type": "ScreeningEvent",
-    "name": "Hidden People(2025)",
-    "url": "https://fillum.in/screening/6618",
-    "startDate": "2026-12-01T16:00:00+05:30",
-    "endDate": "2026-12-01T16:00:00+05:30",
+    "name": "Nasty(2024)",
+    "url": "https://fillum.in/screening/6620",
+    "startDate": "2026-12-02T16:00:00+05:30",
+    "endDate": "2026-12-02T16:00:00+05:30",
     "description": "",
     "location": {
       "@type": "Place",
@@ -18,14 +18,14 @@
   },
   {
     "@type": "ScreeningEvent",
-    "name": "Taste of Freedom(2024)",
-    "url": "https://fillum.in/screening/6619",
-    "startDate": "2026-12-01T16:00:00+05:30",
-    "endDate": "2026-12-01T16:00:00+05:30",
+    "name": "The Dance Club(2025)",
+    "url": "https://fillum.in/screening/6625",
+    "startDate": "2026-12-02T16:00:00+05:30",
+    "endDate": "2026-12-02T16:00:00+05:30",
     "description": "",
     "location": {
       "@type": "Place",
-      "name": "Instituto Cervantes",
+      "name": "Triveni Kala Sangam",
       "address": "Delhi"
     },
     "organizer": {
@@ -35,10 +35,10 @@
   },
   {
     "@type": "ScreeningEvent",
-    "name": "Maria's Silence(2024)",
-    "url": "https://fillum.in/screening/6612",
-    "startDate": "2026-12-01T18:30:00+05:30",
-    "endDate": "2026-12-01T18:30:00+05:30",
+    "name": "Cesta do nemo\u017ena(2019)",
+    "url": "https://fillum.in/screening/6613",
+    "startDate": "2026-12-02T18:30:00+05:30",
+    "endDate": "2026-12-02T18:30:00+05:30",
     "description": "",
     "location": {
       "@type": "Place",
@@ -52,31 +52,82 @@
   },
   {
     "@type": "ScreeningEvent",
-    "name": "Rabiye Kurnaz vs. George W. Bush(2022)",
-    "url": "https://fillum.in/screening/6694",
-    "startDate": "2026-12-01T19:00:00+05:30",
-    "endDate": "2026-12-01T19:00:00+05:30",
-    "description": "Free entry. Post-screening discussion with Vani Subramanian.",
+    "name": "Stormskerry Maja(2024)",
+    "url": "https://fillum.in/screening/6626",
+    "startDate": "2026-12-02T18:30:00+05:30",
+    "endDate": "2026-12-02T18:30:00+05:30",
+    "description": "",
     "location": {
       "@type": "Place",
-      "name": "Siddhartha Hall, Goethe-Institut",
-      "address": "Lodhi Road, New Delhi"
+      "name": "Triveni Kala Sangam",
+      "address": "Delhi"
     },
     "organizer": {
       "@type": "Organization",
-      "name": "Goethe-Institut New Delhi"
+      "name": "EUFF - European Union Film Festival"
     }
   },
   {
     "@type": "ScreeningEvent",
-    "name": "Nasty(2024)",
-    "url": "https://fillum.in/screening/6620",
-    "startDate": "2026-12-02T16:00:00+05:30",
-    "endDate": "2026-12-02T16:00:00+05:30",
+    "name": "A Boat in the Garden(2025)",
+    "url": "https://fillum.in/screening/6627",
+    "startDate": "2026-12-03T10:00:00+05:30",
+    "endDate": "2026-12-03T10:00:00+05:30",
     "description": "",
     "location": {
       "@type": "Place",
-      "name": "Instituto Cervantes",
+      "name": "Triveni Kala Sangam",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "EUFF - European Union Film Festival"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "No Ghosts on Good Street(2026)",
+    "url": "https://fillum.in/screening/6628",
+    "startDate": "2026-12-03T16:00:00+05:30",
+    "endDate": "2026-12-03T16:00:00+05:30",
+    "description": "",
+    "location": {
+      "@type": "Place",
+      "name": "Triveni Kala Sangam",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "EUFF - European Union Film Festival"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Mommy Blue(2026)",
+    "url": "https://fillum.in/screening/6623",
+    "startDate": "2026-12-03T18:30:00+05:30",
+    "endDate": "2026-12-03T18:30:00+05:30",
+    "description": "",
+    "location": {
+      "@type": "Place",
+      "name": "Liszt Institute, Hungarian Cultural Centre",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "EUFF - European Union Film Festival"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "The Richest Woman in the World(2025)",
+    "url": "https://fillum.in/screening/6629",
+    "startDate": "2026-12-03T19:00:00+05:30",
+    "endDate": "2026-12-03T19:00:00+05:30",
+    "description": "",
+    "location": {
+      "@type": "Place",
+      "name": "Triveni Kala Sangam",
       "address": "Delhi"
     },
     "organizer": {

@@ -45,7 +45,7 @@
     "url": "https://www.knma.org/whats-on/exhibitions/inheritors-of-earth/",
     "startDate": "2026-09-09T10:00:00+05:30",
     "endDate": "2026-12-22T18:00:00+05:30",
-    "description": "Experiential",
+    "description": "Installation",
     "location": {
       "@type": "Place",
       "name": "KNMA, New Delhi",
@@ -165,7 +165,7 @@
     "url": "https://www.knma.org/whats-on/exhibitions/unsettled-matter-s/",
     "startDate": "2026-12-04T10:00:00+05:30",
     "endDate": "2027-03-21T18:00:00+05:30",
-    "description": "Installation",
+    "description": "Sculpture",
     "location": {
       "@type": "Place",
       "name": "Purana Qila",
@@ -261,26 +261,6 @@
   },
   {
     "@type": "EducationEvent",
-    "name": "Critical Material",
-    "url": "https://www.knma.org/whats-on/workshops/critical-material-2/",
-    "startDate": "2026-12-12T10:00:00+05:30",
-    "endDate": "2026-12-13T18:00:00+05:30",
-    "description": "",
-    "location": {
-      "@type": "Place",
-      "name": "KNMA, New Delhi",
-      "address": "New Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Kiran Nadar Museum of Art"
-    },
-    "keywords": [
-      "KNMA"
-    ]
-  },
-  {
-    "@type": "EducationEvent",
     "name": "KNMA Art Hours at India Biennale",
     "url": "https://www.knma.org/whats-on/workshops/knma-art-hours-at-india-biennale/",
     "startDate": "2026-12-12T10:00:00+05:30",
@@ -306,6 +286,26 @@
     "startDate": "2026-12-12T10:00:00+05:30",
     "endDate": "2026-12-12T10:00:00+05:30",
     "description": "Artist in Me",
+    "location": {
+      "@type": "Place",
+      "name": "KNMA, New Delhi",
+      "address": "New Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Kiran Nadar Museum of Art"
+    },
+    "keywords": [
+      "KNMA"
+    ]
+  },
+  {
+    "@type": "EducationEvent",
+    "name": "Critical Material",
+    "url": "https://www.knma.org/whats-on/workshops/critical-material-2/",
+    "startDate": "2026-12-12T10:00:00+05:30",
+    "endDate": "2026-12-13T18:00:00+05:30",
+    "description": "",
     "location": {
       "@type": "Place",
       "name": "KNMA, New Delhi",

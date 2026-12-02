@@ -4,7 +4,7 @@
     "@type": "Event",
     "name": "7th Beyond Borders Feminist Film Festival",
     "description": "Kriti Film Club invites you for the 7th Beyond Borders Feminist Film Festival! Join us in New Delhi this November- December 2026 for a powerful lineup of films and conversations, celebrating intersectional feminist voices and stories from across the country and the world.Alliance Fran\u00e7aise de Delhi 30th November 2026 | 10:30 AM \u2013 9:00 PM1st December 2026 | 2:00 PM \u2013 9:00 PM2nd December 2026 | 6:00 PM \u2013 9:00 PMIndia Habitat Centre 5th - 7th December 2026 | 7:00 PM \u2013 9:30 PMFestival Director and Curator: Aanchal Kapur, Founder, Kriti Film ClubFestival Programmer: Ayushi AlvaNotes:\u00b7 Festival pass at Rs 650 (Rs 350 for students). Entitles you to attend and watch films on all days/ timings at both venues.\u00b7 Day passes at Rs 200 (Rs 100 for students). Entitles you to attend and watch films on any single day/ evening that you book for. Daily passes can be bought for more than one day/ evening.\u00b7 Student passes will require Student ID card.Queries: 9810666692 ",
-    "startDate": "2026-11-30T10:00:00+05:30",
+    "startDate": "2026-12-01T14:00:00+05:30",
     "endDate": "2026-12-07T21:30:00+05:30",
     "location": {
       "@type": "Place",
@@ -214,6 +214,43 @@
       "Leisure",
       "Wellness",
       "Active",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "name": "Canvas painting Workshop - Hennery Mattise",
+    "description": "Thank you for booking with Oasis Art Studio!Your booking has been successfully confirmed. We look forward to welcoming you to the studio.A few important points to note:- Please arrive 5\u201310 minutes before your scheduled session.- Kindly keep your booking confirmation handy.- All materials required for the activity will be provided by the studio, unless mentioned otherwise.- Please note that footwear must be removed before entering the studio. We recommend wearing footwear that is easy to remove.- Please inform us in advance if you have any queries or need assistance with your booking.- All payments are non-refundable.We look forward to welcoming you and making your visit enjoyable!",
+    "startDate": "2026-12-04T17:00:00+05:30",
+    "endDate": "2026-12-04T18:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "N.S-5, Munirka Marg, next to MTNL Office, Indian Air Lines & Air India Estate, Vasant Vihar, New Delhi, Delhi 110057, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.55951440000000000000",
+        "longitude": "77.15727950000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "25+",
+    "offers": {
+      "@type": "Offer",
+      "price": "950.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Oasis Art Studio",
+      "url": "https://urbanaut.app/partner/oasis-art-studio"
+    },
+    "url": "https://urbanaut.app/spot/canvas-painting-workshop-hennery-mattise",
+    "keywords": [
+      "Workshop",
+      "Art & culture",
       "URBANAUT"
     ]
   },
@@ -835,7 +872,7 @@
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
-      "price": "379.00",
+      "price": "479.00",
       "priceCurrency": "INR",
       "availability": "LimitedAvailability"
     },
@@ -1267,6 +1304,43 @@
   },
   {
     "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "GFT: December Edition in Vasant Vihar",
+    "description": "Grounds for Thought: Delhi, December 2026 A Blue Tokai \u00d7 unLecture Series: Three evenings, Three very different conversations.Grounds for Thought brings researchers, scientists, and thinkers out of their institutions and into rooms full of curious people, where the conversation goes somewhere a classroom rarely does. This December in Delhi runs from superhero comics and myth to the minimum wage, from the psychology of financial decisions to the many Delhis that came before this one, closing out the year with a hard look at the cost of the IIT dream.10th December: Roma Chatterji A Ramayana for the Dark Age of Kali: Superheroes, Science Fiction and Myth Epics and science fiction share a strange kinship: both hold a gap between when a story's events happen and when it's told \u2014 one set in a distant heroic past, the other in a dystopian future. Roma Chatterji, a retired professor of sociology from the Delhi School of Economics and now visiting faculty at Shiv Nadar University, traces how Indian writers have long used the figure of the avatar to collapse that distance, letting characters from the epics be reborn to finish what was left unfinished. This session reads Nagayana, an Indian superhero comic built on the Ramayana performance tradition, as the latest instance of a very old trick: making a living myth create new paths for itself.17th December: Yuvraj Khetan & Ajit Patwardhan The Minimum Wage Paradox: Why Good Intentions Can Cost Jobs Minimum wages sound like an obvious way to protect workers \u2014 until the law demands more than a job can support, and businesses respond by hiring fewer people, automating, or simply staying informal. Yuvraj Khetan and Ajit Patwardhan, both of the Foundation for Economic Development, point to a harder number underneath the debate: roughly 88% of Indian workers have no formal job, and in several major states, up to 79% already earn below minimum wage. Starting from one simple question and following it into India's farms and factories, this is built as a conversation rather than a lecture \u2014 bring your strongest objections.22nd December: Priyani Roy Choudhury The Idea of Delhi: A Historical View Through the Arts With every shift in power, a new Delhi has risen on top of the old \u2014 Lalkot, Mehrauli, Shahjahanabad, Raisina Hill, New Delhi. Priyani Roy Choudhury, an independent scholar of Mughal art and architecture and former doctoral fellow at Berlin's Museum of Islamic Art, argues the city has always been as much an idea as a place, shaped by shifting dreams and the pursuit of power. Working through illustrated manuscripts, a medieval European atlas, early cinema, and even a Tintin comic, this session traces how Delhi was seen, desired, and remembered from its medieval Sultanate past through to the mid-twentieth century.",
+    "startDate": "2026-12-10T18:30:00+05:30",
+    "endDate": "2026-12-22T20:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "No 59, PVR Priya Complex, Basant Lok, Vasant Vihar, New Delhi, Delhi 110057, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.55737140000000000000",
+        "longitude": "77.16439730000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "16+",
+    "offers": {
+      "@type": "Offer",
+      "price": "300.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "unLecture",
+      "url": "https://urbanaut.app/partner/unlecture"
+    },
+    "url": "https://urbanaut.app/spot/gft-december-edition-in-vasant-vihar",
+    "keywords": [
+      "Workshop",
+      "Food & drink",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "Event",
     "name": "Ummeed Express x Warehouse Mix",
     "description": "We are back to bring alive some folky and groovy times with Ummeed Express and Warehouse Mix this December! Ummeed Express returns to Delhi with new friends for a live music performance bringing stories and sounds from Rajasthan, Assam, Bengal, Punjab, Himachal Pradesh and Kerala, followed by our very first \u2018Dil Duniya Dance\u2019 session in collaboration with Tartaruga, Warehouse Mix and friends to celebrate folk as it travels across borders with electrifying rhythms and dhol jams! Talb (Talab) Khan, Suvati Kalbeliya, Kalyan Kalet, Romit Ranjan Gupta, Sunayana Wadhawan, Riaz Ahmed, Nilotpal (Niku) Nath, Devanga Bidrum Kalita, Preeti, Sachin Bhatt, Sanjay Bhatt, Patanath Kalbeliya, Ayana, Geetanjali Kalta, Tartaruga, Warehouse Mix, Indian Sign Langauage team and the entire Depot 48 team are ready to welcome you onboard!Book your tickets now and follow us on Instagram for more updates @ummeed_express and @warehousemixofficial !Aajao!! Discover folk-inspired music and dance all night with us. The live performance will be ISL accessible. \u0932\u094b\u0915 \u0917\u0940\u0924\u094b\u0902, \u0928\u0908 \u0927\u0941\u0928\u094b\u0902 \u0914\u0930 \u0914\u0930 \u0928\u091a\u093e \u0926\u0947\u0928\u0947 \u0935\u093e\u0932\u0940 \u0924\u093e\u0932\u094b\u0902 \u0915\u094b \u091c\u0940\u0935\u0902\u0924 \u0915\u0930\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u0909\u092e\u094d\u092e\u0940\u0926 \u090f\u0915\u094d\u0938\u092a\u094d\u0930\u0947\u0938 \u0914\u0930 \u0935\u0947\u092f\u0930\u0939\u093e\u0909\u0938 \u092e\u093f\u0915\u094d\u0938 \u092a\u0939\u0932\u0940 \u092c\u093e\u0930 \u0938\u093e\u0925 \u0906 \u0930\u0939\u0947 \u0939\u0948\u0902! \u0921\u093f\u092a\u094b 48 \u092a\u0930 \u092e\u093f\u0932\u0947\u0902\u0917\u0947!\u0907\u0938 \u0926\u093f\u0938\u092e\u094d\u092c\u0930, \u0909\u092e\u094d\u092e\u0940\u0926 \u090f\u0915\u094d\u0938\u092a\u094d\u0930\u0947\u0938 \u0928\u090f \u0926\u094b\u0938\u094d\u0924\u094b\u0902 \u0915\u0947 \u0938\u093e\u0925 \u0926\u093f\u0932\u094d\u0932\u0940 \u092e\u0947\u0902 \u090f\u0915 \u092c\u093e\u0930 \u092b\u093f\u0930 \u0906\u092a\u0915\u0947 \u092c\u0940\u091a \u090f\u0915 \u0932\u093e\u0907\u0935 \u0938\u0902\u0917\u0940\u0924 \u092a\u094d\u0930\u0938\u094d\u0924\u0941\u0924\u093f \u0932\u093e \u0930\u0939\u0940 \u0939\u0948, \u091c\u094b \u0930\u093e\u091c\u0938\u094d\u0925\u093e\u0928, \u0905\u0938\u092e, \u092c\u0902\u0917\u093e\u0932, \u092a\u0902\u091c\u093e\u092c, \u0939\u093f\u092e\u093e\u091a\u0932 \u092a\u094d\u0930\u0926\u0947\u0936 \u0914\u0930 \u0915\u0947\u0930\u0932 \u0915\u0940 \u0915\u0939\u093e\u0928\u093f\u092f\u093e\u0901 \u0914\u0930 \u0917\u0940\u0924 \u0932\u0947\u0915\u0930 \u0906\u090f\u0917\u0940, \u0914\u0930 \u0909\u0938\u0915\u0947 \u0920\u0940\u0915 \u092c\u093e\u0926 \u0924\u093e\u0930\u0924\u093e\u0930\u0942\u0917\u093e \u0914\u0930 \u0935\u0947\u092f\u0930\u0939\u093e\u0909\u0938 \u092e\u093f\u0915\u094d\u0938 \u0915\u0947 \u0926\u094b\u0938\u094d\u0924\u094b\u0902 \u0915\u0947 \u0938\u093e\u0925 \u0939\u092e\u093e\u0930\u093e \u092a\u0939\u0932\u093e '\u0926\u093f\u0932 \u0926\u0941\u0928\u093f\u092f\u093e \u0921\u093e\u0902\u0938' \u0938\u0947\u0936\u0928 \u0939\u094b\u0917\u093e, \u091c\u093f\u0938\u092e\u0947\u0902 \u0926\u0941\u0928\u093f\u092f\u093e \u092d\u0930 \u092e\u0947\u0902 \u0932\u094b\u0915 \u0938\u0902\u0917\u0940\u0924 \u0915\u0940 \u092a\u0941\u0915\u093e\u0930 \u0914\u0930 \u0924\u093e\u0932\u094b\u0902 \u092a\u0930 \u092e\u093f\u0932\u0915\u0930 \u0928\u093e\u091a\u0947\u0902\u0917\u0947 \u0914\u0930 \u0932\u093e\u0907\u0935 \u0922\u094b\u0932 \u092d\u0940 \u0939\u092e\u093e\u0930\u093e \u0938\u093e\u0925 \u0926\u0947\u0902\u0917\u0947! \u0924\u0932\u092c (\u0924\u093e\u0932\u092c) \u0916\u093e\u0928, \u0938\u0941\u0935\u0924\u0940 \u0915\u093e\u0932\u092c\u0947\u0932\u093f\u092f\u093e, \u0915\u0932\u094d\u092f\u093e\u0923 \u0915\u093e\u0932\u0947\u0924, \u0930\u094b\u092e\u093f\u0924 \u0930\u0902\u091c\u0928 \u0917\u0941\u092a\u094d\u0924\u093e, \u0938\u0941\u0928\u092f\u0928\u093e \u0935\u0927\u093e\u0935\u093e\u0928, \u0930\u093f\u092f\u093e\u091c \u0905\u0939\u092e\u0926, \u0928\u0940\u0932\u094b\u0924\u094d\u092a\u0932 (\u0928\u093f\u0915\u0941) \u0928\u093e\u0925, \u092a\u094d\u0930\u0940\u0924\u093f, \u0938\u091a\u093f\u0928 \u092d\u091f\u094d\u091f, \u0938\u0902\u091c\u092f \u092d\u091f\u094d\u091f, \u092a\u093e\u0924\u093e\u0928\u093e\u0925 \u0915\u093e\u0932\u092c\u0947\u0932\u093f\u092f\u093e, \u0906\u092f\u093e\u0928\u093e, \u0917\u0940\u0924\u0902\u091c\u0932\u093f \u0915\u093e\u0932\u091f\u093e, \u0924\u093e\u0930\u0924\u093e\u0930\u0942\u0917\u093e, \u0935\u0947\u092f\u0930\u0939\u093e\u0909\u0938 \u092e\u093f\u0915\u094d\u0938, \u092d\u093e\u0930\u0924\u0940\u092f \u0938\u093e\u0902\u0915\u0947\u0924\u093f\u0915 \u092d\u093e\u0937\u093e \u091f\u0940\u092e \u0914\u0930 \u092a\u0942\u0930\u0940 \u0921\u093f\u092a\u094b 48 \u091f\u0940\u092e \u0906\u092a\u0915\u093e \u0938\u094d\u0935\u093e\u0917\u0924 \u0915\u0930\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u0924\u0948\u092f\u093e\u0930 \u0939\u0948\u0902!\u091c\u0932\u094d\u0926 \u0939\u0940 \u0905\u092a\u0928\u0940 \u091f\u093f\u0915\u091f \u092c\u0941\u0915 \u0915\u0930\u0947\u0902 \u0914\u0930 \u091c\u093e\u0928\u0915\u093e\u0930\u0940 \u0915\u0947 \u0932\u093f\u090f \u0939\u092e\u0947\u0902 \u0907\u0902\u0938\u094d\u091f\u093e\u0917\u094d\u0930\u093e\u092e @ummeed_express \u0914\u0930 @warehousemixofficial \u092a\u0930 \u092b\u0949\u0932\u094b \u0915\u0930\u0947\u0902!\u0906\u0913 !! \u0939\u092e\u093e\u0930\u0947 \u0938\u093e\u0925 \u092a\u0942\u0930\u0940 \u0930\u093e\u0924 \u0932\u094b\u0915-\u092a\u094d\u0930\u0947\u0930\u093f\u0924 \u0938\u0902\u0917\u0940\u0924 \u0914\u0930 \u0928\u093e\u091a\u0928\u0947 -\u0917\u093e\u0928\u0947 \u092e\u0947\u0902 \u0916\u094b \u091c\u093e\u0913\u0964 \u0932\u093e\u0907\u0935 \u092a\u094d\u0930\u0926\u0930\u094d\u0936\u0928 \u0915\u0947 \u0926\u094c\u0930\u093e\u0928 \u092d\u093e\u0930\u0924\u0940\u092f \u0938\u093e\u0902\u0915\u0948\u0924\u093f\u0915 \u092d\u093e\u0937\u093e \u0909\u092a\u0932\u092c\u094d\u0927 \u0939\u094b\u0917\u0940\u0964",
@@ -1457,6 +1531,43 @@
   },
   {
     "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "The Downstairs x GL: Dilli Ki Sardi",
+    "description": "Dilli Ki Sardi, a supper club, because baby it's cold outside.A long winter brunch around an intimate table of strangers. chef jay runs the kitchen. namann runs the room. praapti runs the game.Course after course of what Delhi craves when the cold sets in. drinks poured between plates. a hand of cards dealt at the table, because the fastest way to know someone is to try and beat them.No phones at the table. you arrive alone, you leave with numbers saved.menu drops wednesday 9 december.Gully Labs brings the room. The Downstairs brings the table.",
+    "startDate": "2026-12-13T12:01:00+05:30",
+    "endDate": "2026-12-13T15:33:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Local Shopping Center, 14, Panchsheel Park North, Panchsheel Park, New Delhi, Delhi 110017, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.54778550000000000000",
+        "longitude": "77.21136729999999000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "16+",
+    "offers": {
+      "@type": "Offer",
+      "price": "4720.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Gully Labs",
+      "url": "https://urbanaut.app/partner/baithak"
+    },
+    "url": "https://urbanaut.app/spot/dillikisardi",
+    "keywords": [
+      "Food & drink",
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "Event",
     "name": "National Museum (Indus Valley Civilisation)",
     "description": "Step into the fascinating world of the Indus Valley Civilization at the iconic National Museum and uncover the mysteries of one of the world\u2019s oldest urban cultures. From advanced city planning and drainage systems to intricate seals, jewellery, pottery, and trade networks, this walk takes you deep into the lives of a civilization that flourished over 4,500 years ago.Explore the stories hidden behind ancient artefacts, decode symbols that still remain unsolved, and discover how the people of Harappa and Mohenjo-Daro were far ahead of their time. Whether you\u2019re a history enthusiast, a curious explorer, or someone who simply loves untold stories, this immersive museum experience promises a journey through India\u2019s remarkable ancient past.Join us as history comes alive \u2014 one artefact, one mystery, and one story at a time.",
@@ -1490,6 +1601,43 @@
       "History & heritage",
       "Guided tour",
       "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "GFT: December Edition in Panchsheel Park",
+    "description": "Grounds for Thought: Delhi, December 2026 A Blue Tokai \u00d7 unLecture Series: Two Tuesday evenings. Two very different conversations. Grounds for Thought brings researchers, scientists, and thinkers out of their institutions and into rooms full of curious people, where the conversation goes somewhere a classroom rarely does. This December in Delhi runs from superhero comics and myth to the minimum wage, from the psychology of financial decisions to the many Delhis that came before this one, closing out the year with a hard look at the cost of the IIT dream.15th December: Deepali Malhotra Who Is Really Making Your Financial Decisions? Understanding Behavioural Biases, Overcoming Them and Building a Better Financial Plan Classical financial planning assumes people weigh risk and return rationally before they invest. Deepali Malhotra, an Assistant Professor at DTU's Delhi School of Management with a PhD in Behavioural Finance, argues the real picture is messier \u2014 investment choices are shaped by sentiment, habit, social pressure, and a basic hope that something will make us wealthy overnight. Moving past the standard list of biases, this session asks why our financial decisions so often work against us, how to actually catch those patterns in the moment, and what a financial plan is really protecting us from.29th December: Yogita Suresh The Weight of the IIT Dream: Aspiration, Suffering and the Promise of Merit What does it actually take to become an IITian \u2014 and what does it cost? Yogita Suresh, who holds a PhD in Sociology from Shiv Nadar University, begins the story in Kota, where young aspirants live inside residential coaching systems that normalise suffering as the price of a successful future. Drawing on fifteen months of ethnographic fieldwork inside an IIT, she examines \"endurance\" and \"potential\" as forces that quietly make or break student lives \u2014 and, through a group viewing of the documentary An Engineered Dream, asks how family, caste, merit, and aspiration together produce something we call the \"IIT System.\"",
+    "startDate": "2026-12-15T18:30:00+05:30",
+    "endDate": "2026-12-29T20:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Basement, Ground floor and First floor Building no. 12, Panchsheel Community Centre, Shahpur Jat, Panchsheel Park, New Delhi, Delhi 110017, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.54805190000000000000",
+        "longitude": "77.21147640000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "16+",
+    "offers": {
+      "@type": "Offer",
+      "price": "300.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "unLecture",
+      "url": "https://urbanaut.app/partner/unlecture"
+    },
+    "url": "https://urbanaut.app/spot/gft-december-edition-in-panchsheel-park",
+    "keywords": [
+      "Workshop",
+      "Food & drink",
       "URBANAUT"
     ]
   },
@@ -1571,45 +1719,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Echoes of the Red Fort | Night Heritage Walk",
-    "description": "understanding the stories hidden within its walls.This is more than a heritage walk; it's an opportunity to experience one of Delhi's most iconic monuments in a rare and memorable setting.Step beyond the iconic red sandstone walls and discover the stories, spaces, and secrets that shaped one of Delhi\u2019s most celebrated landmarks.It is a guided heritage walk by an architect and urban designer through the magnificent Red Fort, exploring its architecture, courtyards, gateways, royal chambers, gardens, and ceremonial spaces. Go beyond dates and dynasties as we uncover the people, traditions, craftsmanship, and fascinating episodes connected to the fort and the city of Shahjahanabad.",
-    "startDate": "2026-12-19T19:30:00+05:30",
-    "endDate": "2026-12-19T21:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Netaji Subhash Marg, Old Delhi, Lal Qila, Chandni Chowk, New Delhi, Delhi, 110006, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.65615920000000000000",
-        "longitude": "77.24102030000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": "300.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Riwayat Walks",
-      "url": "https://urbanaut.app/partner/riwayatwalks"
-    },
-    "url": "https://urbanaut.app/spot/redfortnight",
-    "keywords": [
-      "Walking Tour",
-      "History & heritage",
-      "Guided tour",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "ASHANIS LIVE",
     "description": "ASHANIS LIVE FT. ADITYA DUTTA, AHAM SAXENA & HRITIK SANGHMITRAASHANIS LIVE is an evening of original songs, reimagined favourites and the stories behind them. Fresh off a successful EP release tour, Ashanis returns to the stage after releasing his debut EP, 'Tere Aane Se', which he launched at Depot 48 in July this year.Every song has a story, and this is an invitation into the world behind Ashanis's music. Blending influences from pop, soul and R&B, he moves between intimate moments, sing-along choruses and soaring arrangements. Backed by a dynamic band, the show is a reflection of the experiences, emotions and musical influences that have shaped him as an artist.",
     "startDate": "2026-12-19T20:00:00+05:30",
@@ -1666,7 +1775,7 @@
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
-      "price": "400.00",
+      "price": "450.00",
       "priceCurrency": "INR",
       "availability": "LimitedAvailability"
     },
@@ -1717,6 +1826,45 @@
     "keywords": [
       "History & heritage",
       "Food & drink",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "The Art of Mapping: A hands-on workshop",
+    "description": "The Art of Mapping: A hands-on heritage map-making experienceWhat if you could experience a city not just by walking through it, but by drawing it your own way?Join us for a hands-on creative session where history, art, and mapping come together. You\u2019ll explore the visual language of heritage maps and create your own illustrated map using handmade techniques, textures, symbols, landmarks, and stories.Whether you love drawing, exploring cities, discovering heritage, or simply want to spend an evening making something with your hands - this workshop is designed for you.The workshop is planned at heritage restaurant Chor Bizarre. You get to know about history while having your favourite snacks and drinks.",
+    "startDate": "2026-12-20T16:00:00+05:30",
+    "endDate": "2026-12-20T18:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Hotel Broadway, 4/15A, Asaf Ali Rd, Old Delhi, Chatta lal Miya, Chandni Mahal, Chandni Chowk, Delhi, New Delhi, Delhi 110002, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.64105660000000000000",
+        "longitude": "77.23791410000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "1500.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Riwayat Walks",
+      "url": "https://urbanaut.app/partner/riwayatwalks"
+    },
+    "url": "https://urbanaut.app/spot/mapmakingworkshopriwayatwalks",
+    "keywords": [
+      "Workshop",
+      "History & heritage",
+      "Food & drink",
+      "Art & culture",
       "URBANAUT"
     ]
   },
@@ -2007,7 +2155,7 @@
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
-      "price": "499.00",
+      "price": "379.00",
       "priceCurrency": "INR",
       "availability": "LimitedAvailability"
     },
