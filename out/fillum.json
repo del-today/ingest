@@ -1,91 +1,6 @@
 [
   {
     "@type": "ScreeningEvent",
-    "name": "Nasty(2024)",
-    "url": "https://fillum.in/screening/6620",
-    "startDate": "2026-12-02T16:00:00+05:30",
-    "endDate": "2026-12-02T16:00:00+05:30",
-    "description": "",
-    "location": {
-      "@type": "Place",
-      "name": "Instituto Cervantes",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "EUFF - European Union Film Festival"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
-    "name": "The Dance Club(2025)",
-    "url": "https://fillum.in/screening/6625",
-    "startDate": "2026-12-02T16:00:00+05:30",
-    "endDate": "2026-12-02T16:00:00+05:30",
-    "description": "",
-    "location": {
-      "@type": "Place",
-      "name": "Triveni Kala Sangam",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "EUFF - European Union Film Festival"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
-    "name": "Cesta do nemo\u017ena(2019)",
-    "url": "https://fillum.in/screening/6613",
-    "startDate": "2026-12-02T18:30:00+05:30",
-    "endDate": "2026-12-02T18:30:00+05:30",
-    "description": "",
-    "location": {
-      "@type": "Place",
-      "name": "IIC Annexe - Lecture Room 1",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "EUFF - European Union Film Festival"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
-    "name": "Stormskerry Maja(2024)",
-    "url": "https://fillum.in/screening/6626",
-    "startDate": "2026-12-02T18:30:00+05:30",
-    "endDate": "2026-12-02T18:30:00+05:30",
-    "description": "",
-    "location": {
-      "@type": "Place",
-      "name": "Triveni Kala Sangam",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "EUFF - European Union Film Festival"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
-    "name": "A Boat in the Garden(2025)",
-    "url": "https://fillum.in/screening/6627",
-    "startDate": "2026-12-03T10:00:00+05:30",
-    "endDate": "2026-12-03T10:00:00+05:30",
-    "description": "",
-    "location": {
-      "@type": "Place",
-      "name": "Triveni Kala Sangam",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "EUFF - European Union Film Festival"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
     "name": "No Ghosts on Good Street(2026)",
     "url": "https://fillum.in/screening/6628",
     "startDate": "2026-12-03T16:00:00+05:30",
@@ -120,6 +35,23 @@
   },
   {
     "@type": "ScreeningEvent",
+    "name": "Winter in Sokcho(2025)",
+    "url": "https://fillum.in/screening/6717",
+    "startDate": "2026-12-03T18:30:00+05:30",
+    "endDate": "2026-12-03T18:30:00+05:30",
+    "description": "Free entry.",
+    "location": {
+      "@type": "Place",
+      "name": "M. L. Bhartia Auditorium, Alliance Fran\u00e7aise",
+      "address": "Lodhi Road, New Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Alliance Fran\u00e7aise de Delhi"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
     "name": "The Richest Woman in the World(2025)",
     "url": "https://fillum.in/screening/6629",
     "startDate": "2026-12-03T19:00:00+05:30",
@@ -133,6 +65,74 @@
     "organizer": {
       "@type": "Organization",
       "name": "EUFF - European Union Film Festival"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Fantasia(1940)",
+    "url": "https://fillum.in/screening/6659",
+    "startDate": "2026-12-04T14:00:00+05:30",
+    "endDate": "2026-12-04T14:00:00+05:30",
+    "description": "",
+    "location": {
+      "@type": "Place",
+      "name": "American Center, Kasturba Gandhi Marg",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "American Center New Delhi"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Zejtune(2026)",
+    "url": "https://fillum.in/screening/6624",
+    "startDate": "2026-12-04T18:30:00+05:30",
+    "endDate": "2026-12-04T18:30:00+05:30",
+    "description": "",
+    "location": {
+      "@type": "Place",
+      "name": "Liszt Institute, Hungarian Cultural Centre",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "EUFF - European Union Film Festival"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Moving Otherwise - An animation film festival",
+    "url": "https://fillum.in/event/6718",
+    "startDate": "2026-12-04T19:30:00+05:30",
+    "endDate": "2026-12-04T19:30:00+05:30",
+    "description": "A fully independent festival: two features, 31 short films and a workshop, from 16 countries, made in sand, paint, pastel, puppets, VR, stop motion and 3D.Day 1 \u2013 Friday, Dec 4\u2022 7:30 PM: G..more",
+    "location": {
+      "@type": "Place",
+      "name": "W.I.P aDDa, Lado Sarai",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Space - W.I.P Labs"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Ikiru(1952)",
+    "url": "https://fillum.in/screening/6712",
+    "startDate": "2026-12-05T12:10:00+05:30",
+    "endDate": "2026-12-05T12:10:00+05:30",
+    "description": "What does it truly mean to live?A profoundly moving meditation on life, mortality, and the search for meaning, Ikiru is one of cinema's most enduring masterpieces. Through the journey of an ordi..more",
+    "location": {
+      "@type": "Place",
+      "name": "iPley Music, GK-1",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "SomeArt"
     }
   }
 ]

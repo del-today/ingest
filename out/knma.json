@@ -140,32 +140,12 @@
     ]
   },
   {
-    "@type": "EducationEvent",
-    "name": "Framing the Future",
-    "url": "https://www.knma.org/whats-on/talks/framing-the-future/",
-    "startDate": "2026-12-03T10:00:00+05:30",
-    "endDate": "2026-12-03T10:00:00+05:30",
-    "description": "",
-    "location": {
-      "@type": "Place",
-      "name": "KNMA, New Delhi",
-      "address": "New Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Kiran Nadar Museum of Art"
-    },
-    "keywords": [
-      "KNMA"
-    ]
-  },
-  {
     "@type": "ExhibitionEvent",
     "name": "Unsettled Matter/s",
     "url": "https://www.knma.org/whats-on/exhibitions/unsettled-matter-s/",
     "startDate": "2026-12-04T10:00:00+05:30",
     "endDate": "2027-03-21T18:00:00+05:30",
-    "description": "Sculpture",
+    "description": "Installation",
     "location": {
       "@type": "Place",
       "name": "Purana Qila",
