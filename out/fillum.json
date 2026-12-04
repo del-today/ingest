@@ -1,74 +1,6 @@
 [
   {
     "@type": "ScreeningEvent",
-    "name": "No Ghosts on Good Street(2026)",
-    "url": "https://fillum.in/screening/6628",
-    "startDate": "2026-12-03T16:00:00+05:30",
-    "endDate": "2026-12-03T16:00:00+05:30",
-    "description": "",
-    "location": {
-      "@type": "Place",
-      "name": "Triveni Kala Sangam",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "EUFF - European Union Film Festival"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
-    "name": "Mommy Blue(2026)",
-    "url": "https://fillum.in/screening/6623",
-    "startDate": "2026-12-03T18:30:00+05:30",
-    "endDate": "2026-12-03T18:30:00+05:30",
-    "description": "",
-    "location": {
-      "@type": "Place",
-      "name": "Liszt Institute, Hungarian Cultural Centre",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "EUFF - European Union Film Festival"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
-    "name": "Winter in Sokcho(2025)",
-    "url": "https://fillum.in/screening/6717",
-    "startDate": "2026-12-03T18:30:00+05:30",
-    "endDate": "2026-12-03T18:30:00+05:30",
-    "description": "Free entry.",
-    "location": {
-      "@type": "Place",
-      "name": "M. L. Bhartia Auditorium, Alliance Fran\u00e7aise",
-      "address": "Lodhi Road, New Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Alliance Fran\u00e7aise de Delhi"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
-    "name": "The Richest Woman in the World(2025)",
-    "url": "https://fillum.in/screening/6629",
-    "startDate": "2026-12-03T19:00:00+05:30",
-    "endDate": "2026-12-03T19:00:00+05:30",
-    "description": "",
-    "location": {
-      "@type": "Place",
-      "name": "Triveni Kala Sangam",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "EUFF - European Union Film Festival"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
     "name": "Fantasia(1940)",
     "url": "https://fillum.in/screening/6659",
     "startDate": "2026-12-04T14:00:00+05:30",
@@ -133,6 +65,74 @@
     "organizer": {
       "@type": "Organization",
       "name": "SomeArt"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Termite(2026)",
+    "url": "https://fillum.in/screening/6700",
+    "startDate": "2026-12-05T16:00:00+05:30",
+    "endDate": "2026-12-05T16:00:00+05:30",
+    "description": "Free entry. Seating on first come, first serve basis. Post-screening conversation with the filmmaker(s).",
+    "location": {
+      "@type": "Place",
+      "name": "Anant Art Gallery, Safdarjung Enclave",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Anant Foundation for the Arts"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Chashma(2024)",
+    "url": "https://fillum.in/screening/6701",
+    "startDate": "2026-12-05T16:00:00+05:30",
+    "endDate": "2026-12-05T16:00:00+05:30",
+    "description": "Free entry. Seating on first come, first serve basis. Post-screening conversation with the filmmaker(s).",
+    "location": {
+      "@type": "Place",
+      "name": "Anant Art Gallery, Safdarjung Enclave",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Anant Foundation for the Arts"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Jalsaghar(1958)",
+    "url": "https://fillum.in/screening/6713",
+    "startDate": "2026-12-05T16:00:00+05:30",
+    "endDate": "2026-12-05T16:00:00+05:30",
+    "description": "When the world around you changes, can you hold on to the past?A hauntingly beautiful portrait of pride, decadence, and the fading glory of a bygone aristocracy, Jalsaghar (The Music Room) is on..more",
+    "location": {
+      "@type": "Place",
+      "name": "iPley Music, GK-1",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "SomeArt"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Burma VJ: Reporting from a Closed Country(2008)",
+    "url": "https://fillum.in/screening/6689",
+    "startDate": "2026-12-05T17:00:00+05:30",
+    "endDate": "2026-12-05T17:00:00+05:30",
+    "description": "Free entry.In a two part series, we intend to discuss the political history of Myanmar and events which led to the Rohingya Genocide.There will be a 20 minute introduction on the Colonial p..more",
+    "location": {
+      "@type": "Place",
+      "name": "Mool, South Ex",
+      "address": "South Ex II, New Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Camera Commune"
     }
   }
 ]

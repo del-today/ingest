@@ -161,26 +161,6 @@
   },
   {
     "@type": "Event",
-    "name": "Date Nights at KNMA",
-    "url": "https://www.knma.org/whats-on/events/date-nights-at-knma/",
-    "startDate": "2026-12-04T10:00:00+05:30",
-    "endDate": "2026-12-04T10:00:00+05:30",
-    "description": "",
-    "location": {
-      "@type": "Place",
-      "name": "KNMA, New Delhi",
-      "address": "New Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Kiran Nadar Museum of Art"
-    },
-    "keywords": [
-      "KNMA"
-    ]
-  },
-  {
-    "@type": "Event",
     "name": "Passaggio",
     "url": "https://www.knma.org/whats-on/events/passaggio/",
     "startDate": "2026-12-05T10:00:00+05:30",
@@ -206,26 +186,6 @@
     "startDate": "2026-12-05T10:00:00+05:30",
     "endDate": "2026-12-05T10:00:00+05:30",
     "description": "Saturday Family Workshop",
-    "location": {
-      "@type": "Place",
-      "name": "KNMA, New Delhi",
-      "address": "New Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Kiran Nadar Museum of Art"
-    },
-    "keywords": [
-      "KNMA"
-    ]
-  },
-  {
-    "@type": "EducationEvent",
-    "name": "Enigmas of Representation",
-    "url": "https://www.knma.org/whats-on/talks/enigmas-of-representation/",
-    "startDate": "2026-12-08T10:00:00+05:30",
-    "endDate": "2026-12-08T10:00:00+05:30",
-    "description": "",
     "location": {
       "@type": "Place",
       "name": "KNMA, New Delhi",
@@ -285,6 +245,26 @@
     "url": "https://www.knma.org/whats-on/workshops/critical-material-2/",
     "startDate": "2026-12-12T10:00:00+05:30",
     "endDate": "2026-12-13T18:00:00+05:30",
+    "description": "",
+    "location": {
+      "@type": "Place",
+      "name": "KNMA, New Delhi",
+      "address": "New Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Kiran Nadar Museum of Art"
+    },
+    "keywords": [
+      "KNMA"
+    ]
+  },
+  {
+    "@type": "EducationEvent",
+    "name": "Enigmas of Representation",
+    "url": "https://www.knma.org/whats-on/talks/enigmas-of-representation/",
+    "startDate": "2026-12-18T10:00:00+05:30",
+    "endDate": "2026-12-18T10:00:00+05:30",
     "description": "",
     "location": {
       "@type": "Place",
