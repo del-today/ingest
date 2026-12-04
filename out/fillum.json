@@ -1,57 +1,6 @@
 [
   {
     "@type": "ScreeningEvent",
-    "name": "Fantasia(1940)",
-    "url": "https://fillum.in/screening/6659",
-    "startDate": "2026-12-04T14:00:00+05:30",
-    "endDate": "2026-12-04T14:00:00+05:30",
-    "description": "",
-    "location": {
-      "@type": "Place",
-      "name": "American Center, Kasturba Gandhi Marg",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "American Center New Delhi"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
-    "name": "Zejtune(2026)",
-    "url": "https://fillum.in/screening/6624",
-    "startDate": "2026-12-04T18:30:00+05:30",
-    "endDate": "2026-12-04T18:30:00+05:30",
-    "description": "",
-    "location": {
-      "@type": "Place",
-      "name": "Liszt Institute, Hungarian Cultural Centre",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "EUFF - European Union Film Festival"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
-    "name": "Moving Otherwise - An animation film festival",
-    "url": "https://fillum.in/event/6718",
-    "startDate": "2026-12-04T19:30:00+05:30",
-    "endDate": "2026-12-04T19:30:00+05:30",
-    "description": "A fully independent festival: two features, 31 short films and a workshop, from 16 countries, made in sand, paint, pastel, puppets, VR, stop motion and 3D.Day 1 \u2013 Friday, Dec 4\u2022 7:30 PM: G..more",
-    "location": {
-      "@type": "Place",
-      "name": "W.I.P aDDa, Lado Sarai",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Space - W.I.P Labs"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
     "name": "Ikiru(1952)",
     "url": "https://fillum.in/screening/6712",
     "startDate": "2026-12-05T12:10:00+05:30",
