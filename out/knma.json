@@ -160,46 +160,6 @@
     ]
   },
   {
-    "@type": "Event",
-    "name": "Passaggio",
-    "url": "https://www.knma.org/whats-on/events/passaggio/",
-    "startDate": "2026-12-05T10:00:00+05:30",
-    "endDate": "2026-12-05T10:00:00+05:30",
-    "description": "WeekendsatKNMA",
-    "location": {
-      "@type": "Place",
-      "name": "KNMA, New Delhi",
-      "address": "New Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Kiran Nadar Museum of Art"
-    },
-    "keywords": [
-      "KNMA"
-    ]
-  },
-  {
-    "@type": "EducationEvent",
-    "name": "Positive or Negative?",
-    "url": "https://www.knma.org/whats-on/workshops/positive-or-negative/",
-    "startDate": "2026-12-05T10:00:00+05:30",
-    "endDate": "2026-12-05T10:00:00+05:30",
-    "description": "Saturday Family Workshop",
-    "location": {
-      "@type": "Place",
-      "name": "KNMA, New Delhi",
-      "address": "New Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Kiran Nadar Museum of Art"
-    },
-    "keywords": [
-      "KNMA"
-    ]
-  },
-  {
     "@type": "EducationEvent",
     "name": "KNMA Art Hours at India Biennale",
     "url": "https://www.knma.org/whats-on/workshops/knma-art-hours-at-india-biennale/",
