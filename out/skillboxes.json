@@ -2,6 +2,57 @@
    {
       "@context": "https://schema.org",
       "@type": "Event",
+      "description": "Get ready for a night of unapologetic energy, bold looks and unforgettable vibes!SHAIFLAI, GRITTY PANDORA & KISH are taking over Kitty Ko for a night that promises to turn up the heat. Expect an electrifying atmosphere,",
+      "endDate": "2026-12-12T23:59:00",
+      "identifier": "com.skillboxes.44148",
+      "image": "https://1840729241.rsc.cdn77.org/media/event_cover/anJ2NW5LakNyTXRncGVveDkwNzNTZz09/anUvZklscG9wVElZc1h0aTRJZmtGZz09/resize/1200x630/1796631966zPxLnIqLLn9OXXTI.jpg.webp",
+      "isAccessibleForFree": false,
+      "keywords": [
+         "Club Gigs - Music"
+      ],
+      "location": {
+         "@type": "Place",
+         "address": "THE LALIT ASHOK, Kumara Park East, Seshadripuram, Bengaluru, Karnataka 560001, India",
+         "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "12.9924198",
+            "longitude": "77.5824663"
+         },
+         "name": "Kitty Ko"
+      },
+      "name": "Redroom Ft. Shaiflai, Gritty Pandora & Kish",
+      "offers": [
+         {
+            "@type": "Offer",
+            "availability": "InStock",
+            "description": "(Allows entry to one female) Extra cover charge inr 1000/- applicable post 9:30pm walk-in at the venue.\n",
+            "inventoryLevel": 100,
+            "name": "EARLY BIRD FEMALE",
+            "url": "https://www.skillboxes.com/events/ticket/redroom-ft-shaiflai-gritty-pandora-kish-sbxthwga"
+         },
+         {
+            "@type": "Offer",
+            "availability": "InStock",
+            "description": "(Allows entry to 1 male )  Extra cover charge inr 1000/- applicable post 9:30pm walk-in at the venue.\n",
+            "inventoryLevel": 100,
+            "name": "EARLY BIRD MALE",
+            "url": "https://www.skillboxes.com/events/ticket/redroom-ft-shaiflai-gritty-pandora-kish-sbxthwga"
+         },
+         {
+            "@type": "Offer",
+            "availability": "InStock",
+            "description": "Allows entry to 1 couple. Extra cover charge inr 1000/- per person applicable post 9:30pm walk-in at the venue\n",
+            "inventoryLevel": 100,
+            "name": "EARLY BIRD COUPLE",
+            "url": "https://www.skillboxes.com/events/ticket/redroom-ft-shaiflai-gritty-pandora-kish-sbxthwga"
+         }
+      ],
+      "startDate": "2026-12-11T20:30:00",
+      "url": "https://www.skillboxes.com/events/redroom-ft-shaiflai-gritty-pandora-kish-sbxthwga"
+   },
+   {
+      "@context": "https://schema.org",
+      "@type": "Event",
       "description": "Ukulele With Luv is bringing their community jam back to Bangalore with a Christmas Edition! 🎄\nUke Jam: Bangalore is a festive morning handmade for ukulele lovers of every level, this t",
       "endDate": "2026-12-20T13:00:00",
       "identifier": "com.skillboxes.44044",
