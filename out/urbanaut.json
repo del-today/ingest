@@ -1,77 +1,6 @@
 [
   {
     "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Get Featured in a Podcast with Shilpa Raizada",
-    "description": "Get Featured in a Podcast with Shilpa Raizada!Here\u2019s your opportunity to share your story, showcase your journey, and get featured in a podcast with **Shilpa Raizada, Indian Television Actress.**Whether you're an entrepreneur, business owner, professional, or someone with an inspiring story, this is your chance to share your experiences and connect with a wider audience.\ud83d\udcc5 Event Dates:** 6th & 7th December 2026\ud83c\udfa4 Special Guest: Shilpa Raizada \u2013 Indian Television Actress\ud83d\udcde Booking & Enquiries: 7011466766Limited Slots Available!Book your podcast slot now and get an opportunity to share your story with the world.",
-    "startDate": "2026-12-07T10:00:00+05:30",
-    "endDate": "2026-12-07T22:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Amrapali Leisure Valley, Greater Noida, Uttar Pradesh 201318, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.58870340000000000000",
-        "longitude": "77.42716650000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "0.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Francube promotions pvt ltd",
-      "url": "https://urbanaut.app/partner/francube-promotions-pvt-ltd"
-    },
-    "url": "https://urbanaut.app/spot/get-featured-in-a-podcast-with-shilpa-raizada",
-    "keywords": [
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "7th Beyond Borders Feminist Film Festival",
-    "description": "Kriti Film Club invites you for the 7th Beyond Borders Feminist Film Festival! Join us in New Delhi this November- December 2026 for a powerful lineup of films and conversations, celebrating intersectional feminist voices and stories from across the country and the world.Alliance Fran\u00e7aise de Delhi 30th November 2026 | 10:30 AM \u2013 9:00 PM1st December 2026 | 2:00 PM \u2013 9:00 PM2nd December 2026 | 6:00 PM \u2013 9:00 PMIndia Habitat Centre 5th - 7th December 2026 | 7:00 PM \u2013 9:30 PMFestival Director and Curator: Aanchal Kapur, Founder, Kriti Film ClubFestival Programmer: Ayushi AlvaNotes:\u00b7 Festival pass at Rs 650 (Rs 350 for students). Entitles you to attend and watch films on all days/ timings at both venues.\u00b7 Day passes at Rs 200 (Rs 100 for students). Entitles you to attend and watch films on any single day/ evening that you book for. Daily passes can be bought for more than one day/ evening.\u00b7 Student passes will require Student ID card.Queries: 9810666692 ",
-    "startDate": "2026-12-07T19:00:00+05:30",
-    "endDate": "2026-12-07T21:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Lodhi Estate, New Delhi, Delhi, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.59309750000000000000",
-        "longitude": "77.22352599999999000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": "650.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Kriti Film Club",
-      "url": "https://urbanaut.app/partner/kriti-film-club"
-    },
-    "url": "https://urbanaut.app/spot/7th-beyond-borders-feminist-film-festival-ihc",
-    "keywords": [
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "EducationEvent",
     "name": "WRITE DRUNK EDIT SOBER : A two day workshop",
     "description": "Join us for a two-day writing workshop led by Alina Gufran, author of No Place to Call My Own, inspired by the art of writing freely and editing with intention. Let your thoughts flow on the 9th, refine your words on the 10th, and explore the art of storytelling through writing, reflection and feedback. Featuring a conversation with Samit Basu on his new book The Pictures of Darpan Ray, his writing process and thoughts on life, the universe and everything.",
@@ -339,6 +268,78 @@
     "endDate": "2026-12-12T12:30:00+05:30",
     "location": {
       "@type": "Place",
+      "address": "Noida, Uttar Pradesh, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.53551610000000000000",
+        "longitude": "77.39102650000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "0.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Zuva Life",
+      "url": "https://urbanaut.app/partner/zuvalife"
+    },
+    "url": "https://urbanaut.app/spot/theyearendedit-noida",
+    "keywords": [
+      "Virtual",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "The Year-End Edit",
+    "description": "A Year-End Sharing Circle by Zuva LifeAs the year comes to a close, take a morning to pause, reflect and reconnect with yourself and others.What would you like more of in the coming year? What have you had enough of? And what might you want to rediscover?Join Zuva Life for a Saturday morning of unexpected questions, thoughtful conversations, shared experiences and a little laughter.Bring your coffee and curiosity. We will bring the prompts and create a space for you to share, listen and explore.No New Year resolutions required. Just an open mind and a willingness to connect.",
+    "startDate": "2026-12-12T11:30:00+05:30",
+    "endDate": "2026-12-12T12:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Gurugram, Haryana, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.45949650000000000000",
+        "longitude": "77.02663830000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "0.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Zuva Life",
+      "url": "https://urbanaut.app/partner/zuvalife"
+    },
+    "url": "https://urbanaut.app/spot/theyearendedit-gurugram",
+    "keywords": [
+      "Virtual",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "The Year-End Edit",
+    "description": "A Year-End Sharing Circle by Zuva LifeAs the year comes to a close, take a morning to pause, reflect and reconnect with yourself and others.What would you like more of in the coming year? What have you had enough of? And what might you want to rediscover?Join Zuva Life for a Saturday morning of unexpected questions, thoughtful conversations, shared experiences and a little laughter.Bring your coffee and curiosity. We will bring the prompts and create a space for you to share, listen and explore.No New Year resolutions required. Just an open mind and a willingness to connect.",
+    "startDate": "2026-12-12T11:30:00+05:30",
+    "endDate": "2026-12-12T12:30:00+05:30",
+    "location": {
+      "@type": "Place",
       "address": "Delhi, India",
       "geo": {
         "@type": "GeoCoordinates",
@@ -471,6 +472,44 @@
     },
     "url": "https://urbanaut.app/spot/through-the-symmetry-glass-flip-rotate-repeat",
     "keywords": [
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Empires & Art | A Special Purana Qila Experience",
+    "description": "Join us for a special heritage walk at Purana Qila, exploring the fascinating history of Hemu and Akbar, the political transitions of 16th-century Hindustan, and the emergence of influential women within the Mughal household. We will look beyond emperors and battles to understand how women began shaping the politics and power structures of the Mughal Empire.The walk will then take us through the artworks exhibited at Purana Qila as part of the India Art Biennale, exploring how contemporary artists engage with history, memory, heritage and identity.An experience that brings together the past and the present through history, architecture and art.",
+    "startDate": "2026-12-12T16:00:00+05:30",
+    "endDate": "2026-12-12T18:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Mathura Rd, near Delhi Zoo, Pragati Maidan, New Delhi, Delhi 110001, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.60957440000000000000",
+        "longitude": "77.24373709999999000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": "600.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Unzip Delhi",
+      "url": "https://urbanaut.app/partner/unzipdelhi"
+    },
+    "url": "https://urbanaut.app/spot/purana-qila-history-meets-art",
+    "keywords": [
+      "Walking Tour",
+      "History & heritage",
+      "Art & culture",
       "URBANAUT"
     ]
   },
@@ -1038,6 +1077,41 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "How to Interview a Criminal",
+    "description": "About the LectureJoin us for a lecture that takes you inside the interrogation room:If you've ever wondered - what goes on inside the mind of a criminal, and how on earth does an investigator actually get them to reveal more than they intend to? Then this lecture might answer that. A criminal investigation is not just about evidence, interrogation rooms and strategic questions. It is also about understanding human behaviour.This session explores the fascinating world of Investigative Psychology: how investigators use psychological principles, body language, behavioural cues and statement analysis to get at the truth. From reading non-verbal behaviour and recognising deception indicators to understanding psychological manipulation and mastering the art of asking the right questions, it takes you behind the scenes of real-life criminal investigations.We'll also look at the legendary Hanns Joachim Scharff, the Second World War's master interrogator, who treated suspects with respect, empathy and warmth. He avoided aggressive questioning, took prisoners on walks and talked casually to lower their defences. What can modern investigators learn from the Scharff Technique, and how could it be adopted in investigations today?Because sometimes, the most revealing evidence isn't what a person says, but how, when and why they say it.About the SpeakerGaurav Gill is a body language expert and consultant psychologist who has trained several of India's most prestigious law enforcement, forensic and academic institutions. In September 2026, WION News invited him to analyse the non-verbal communication of global leaders at the 18th BRICS Summit in New Delhi, decoding the handshakes, gestures, posture, facial expressions, eye contact and physical proximity behind high-level diplomatic engagements. He has also featured on Raj Shamani's Figuring Out podcast, in an episode that has drawn more than 2.9 million views.His training assignments include the Delhi Police Crime Branch AHTU, Delhi Police (Central District \u2014 Kamla Market, Hauz Khas and IP Estate), Pune Police and Pune Crime Branch AHTU, SPUWAC Headquarters (Special Police Unit for Women and Children), the Railway Protection Force (RPF), Government Railway Police (GRP), CISF and the CISF ASG Unit. He has conducted specialised body language training for forensic experts at DFSS-CFSL (formerly CBI-CFSL), New Delhi, and has been guest faculty at the National Forensic Sciences University (Delhi and Goa campuses), Rashtriya Raksha University (Gujarat campus) and the Juvenile Justice Board (JJB-VII), Dwarka, Delhi.About unLectureunLecture brings experts out of classrooms and into caf\u00e9s, bars and neighbourhood spaces across Delhi. Created by three friends from college who wanted learning to feel warm, social and alive \u2014 unLecture turns an otherwise ordinary evening into a conversation you may think about long after it ends.",
+    "startDate": "2026-12-19T14:00:00+05:30",
+    "endDate": "2026-12-19T17:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "3rd Floor, G-16B, Hudson Ln, Block G, Vijay Nagar, Delhi, 110009, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.69452480000000000000",
+        "longitude": "77.20396410000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "499.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "unLecture",
+      "url": "https://urbanaut.app/partner/unlecture"
+    },
+    "url": "https://urbanaut.app/spot/how-to-interview-a-criminal-investigative-psychol",
+    "keywords": [
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Humayun's Tomb : Heritage Walk  + Museum",
     "description": "Humayun's Tomb Heritage WalkAbout the ExperienceExplore the magnificent Humayun's Tomb complex through a guided heritage walk and discover its rich history, stunning architecture, and cultural significance. Built in the 16th century by Haji Begum in memory of Emperor Humayun, the monument is one of India's finest examples of early Mughal garden tomb architecture.The walk covers the main mausoleum and other important monuments within the complex, including Isa Khan's Tomb, Arab Sarai, Barber's Tomb, the mosque, and Afsarwala's Tomb. Through engaging storytelling, learn about the history, architectural details, and fascinating stories behind these remarkable structures.The walk moves at a comfortable pace and includes time for questions and photos.",
     "startDate": "2026-12-19T17:00:00+05:30",
@@ -1302,6 +1376,41 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Afterdark Mixtable Christmas Soiree",
+    "description": "All I want for Christmas is a party full of fun, surprises, and new connections!This Christmas, we're bringing together a bunch of strangers for an evening of festive chaos, exciting activities, good food, great music, and unforgettable memories.But here's the twist\u2026 Santa is hiding among us! \ud83c\udf85Get ready for our special Find the Santa game, inspired by the popular Imposter-style mystery games. Everyone will receive a secret envelope with their own mission. Read your instructions carefully, complete your tasks, observe the people around you, and try to figure out who's Santa before it's too late!And that's just the beginning.What's waiting for you?\ud83c\udf81 Find the Santa: A secret-mission mystery game where everyone has a role to play!\ud83c\udf84 Christmas-themed activities and interactive games.\ud83e\udd42 Good food and refreshing mocktails.\ud83c\udfb6 Music, dancing, and festive vibes.\ud83d\udcac Fun conversations and opportunities to meet new people.\u2728 Christmas surprises and plenty of memorable moments.Whether you're coming with friends or showing up solo, there's room for everyone to be part of the fun.Come curious. Play along. Find Santa. Make some new friends.Let's make this Christmas one to remember! \ud83c\udf84",
+    "startDate": "2026-12-20T18:30:00+05:30",
+    "endDate": "2026-12-20T22:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "3rd Floor, B-32, Pusa Rd, Block 11, Old Rajinder Nagar, Rajinder Nagar, New Delhi, Delhi, 110005, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.64325270000000000000",
+        "longitude": "77.18456340000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "16+",
+    "offers": {
+      "@type": "Offer",
+      "price": "1800.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "The MIXTable",
+      "url": "https://urbanaut.app/partner/the-mixtable"
+    },
+    "url": "https://urbanaut.app/spot/christmassoiree",
+    "keywords": [
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Ru-ba-ru | An Evening of Songs and Shayari",
     "description": "Ru-ba-ru | An Evening of Songs and Shayari with Pranita and KabeerPranita Nair Pandurangi is a singer-songwriter, composer, and musiceducator. Her voice has been featured on the track \u2018Chaap Tilak\u2019 inNetflix series Masaba Masaba Season 2. She is the first recipient of AHumming Heart's Artist Fund for upcoming independent artists. She hasindependently released one folk fusion album - \u2018Rang\u2019, one originalUrdu single and - \u2018Namee\u2019 and one electronic ghazal - \u2018BeiraadaNazar\u2019, since 2019. She has recently released 'Sirf Tum': an original song in collaboration with Barkha Swaroop Saxena in 2026.In 2024, she released 'Crossroads' - a Hindustani classical live jazzfusion EP in collaboration with Polish singer-songwriter MagdalenaEste and other international artists. She performed her Urdu shayariand original Urdu rock songs in an intimate show at the Nita MukeshAmbani Cultural Centre in September '24.Kabeer Singh is a Mumbai based session musician and music producer who hails from Delhi. He made his debut as a background score composer for the Shishir Sharma starrer independent psychological thriller 'Kazi' in 2022. He has also worked as a music producer and session musician for some of the most exciting artists in the Indian music scene such as Pranita Nair Pandurangi, Nirant Chilimbi, Sayantika Ghosh and bands including Alif and Faasley. The wide range of instruments he plays includes Drums, Piano, Guitars, Ukulele, Melodica, and Synthesizers.  He\u2019s also the associate composer on the second season of the Netflix Series Masaba Masaba, and Amazon Prime series Dupahiya. He has toured with the well-known stand-up comedian Kunal Kamra. Kabeer completed his BA and MA in English Honors from Kirorimal College and Arts Faculty, Delhi University. He was the lead singer in Muzok, Kirorimal's Music Society. He is also the associate composer on the Abhay Deol starrer \"\"Velle\"\".",
     "startDate": "2026-12-20T19:00:00+05:30",
@@ -1416,10 +1525,10 @@
   {
     "@context": "https://schema.org",
     "@type": "FoodEvent",
-    "name": "Pasta Omakase",
+    "name": "THE PASTA OMAKASE - Christmas Edition",
     "description": "INTRODUCING: PASTA OMAKASE. \ud83c\udf5dWe're bringing a whole new experience to The Other Seat this Christmas \u2014 a three-course Pasta Omakase, in collaboration with Casarecce.Think of it as a tasting menu, but with pasta taking centre stage. Three different handmade pastas, each with its own shape, texture, colour and a sauce designed to bring out something completely different.We're talking a festive table,  Christmas cocktails, something sweet to finish, conversations with people you haven't met before.Come with your favourite people, come solo, or convince that one friend who's always up for trying something new. We've got two Christmas evenings planned, and we're keeping both intimate.24th & 25th December 2026\u20287:30 PM onwards | GurgaonThe menu is right here in the images.Have a look, pick your evening and come spend Christmas with us.P.S. You might leave with a new favourite pasta. Just saying.Pasta Omakase. Two evenings. Limited seats.",
-    "startDate": "2026-12-24T19:30:00+05:30",
-    "endDate": "2026-12-25T23:00:00+05:30",
+    "startDate": "2026-12-25T19:30:00+05:30",
+    "endDate": "2026-12-26T15:30:00+05:30",
     "location": {
       "@type": "Place",
       "address": "Gurugram, Haryana, India",
@@ -1445,7 +1554,6 @@
     },
     "url": "https://urbanaut.app/spot/pastaomakase",
     "keywords": [
-      "Leisure",
       "Pop-up Event",
       "Food & drink",
       "URBANAUT"
