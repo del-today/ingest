@@ -39,6 +39,44 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Baddy with Baddies | Mehrauli",
+    "description": "SWAG Baddy with Baddies is a women-only, badminton meet-up.It is the perfect mid-week reset, with some badminton rallies, quick sets of both doubles and singles followed by a coffee and chit chat at the Reppp Cafe! It can be the perfect catch-up date for you and your best friend or just the place to meet new friends if you are coming solo!The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.Note: Only non-marking sports shoes are allowed on court. Don't have non-marking shoes? No worries - you can rent a pair at the venue of play bare foot.",
+    "startDate": "2026-12-09T20:00:00+05:30",
+    "endDate": "2026-12-09T21:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "near Qutab Minar Metro Station, Aam Bagh, Ladha Sarai Village, Mehrauli, New Delhi, Delhi 110030, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.51514850000000000000",
+        "longitude": "77.18640390000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "299.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sweat Like a Girl",
+      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
+    },
+    "url": "https://urbanaut.app/spot/swag111",
+    "keywords": [
+      "Leisure",
+      "Wellness",
+      "Active",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Mehar Midha: Solo Piano",
     "description": "Mehar Midha is a self-taught pianist and arranger with experience in solo piano performance and a cappella arrangements. His repertoire spans Western classical, rock, pop, jazz, blues, film and television themes, and contemporary music.He has won National 1st Place in Western Group Song and National 2nd Place in Western Instrumental Solo at the AIU Youth Festival. He has performed at The Piano Man and opened for When Chai Met Toast at The Piano Man, Eldeco Centre.",
     "startDate": "2026-12-09T21:00:00+05:30",
@@ -187,18 +225,18 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "The Winter Supperclub by Rosei Ghara",
-    "description": "The Winter Supperclub by Rosei GharaThere is something particularly comforting about winters in Odisha, kitchens filled with the aroma of freshly made pithas, seasonal greens from local markets, slow-cooked gravies and meals that bring everyone together around the table.This December, Rosei Ghara brings that warmth to Delhi through an intimate winter dining experience celebrating the flavours, traditions and seasonal abundance of Odisha.A Celebration of Seasonal Odia CookingDiscover a thoughtfully curated multi-course menu featuring traditional pithas, winter produce, fragrant spices, comforting regional delicacies and recipes rooted in Odia households. Each course offers a glimpse into the culinary traditions of Odisha, where seasonality, simplicity and flavour go hand in hand.An Intimate, Founder-Led Dining ExperienceHosted by Rosei Ghara\u2019s founders, Aditi and Anubhuti, at their dining space in Shahpur Jat, the supperclub is designed to feel like being welcomed into an Odia home. Expect warm hospitality, personal anecdotes, conversations around food and the stories behind what arrives on your plate.What Makes It Special- A specially curated winter menu celebrating Odisha\u2019s seasonal ingredients.- Traditional recipes and regional delicacies rarely found on restaurant menus in Delhi.- An intimate dining experience personally hosted by the founders.- Culinary storytelling that explores Odisha\u2019s food, culture and winter traditions.- A shared table bringing together curious diners and food lovers.More than just a meal, the Winter Supperclub is an invitation to slow down, discover a lesser-explored cuisine and experience the quiet joys of an Odia winter.Two weekends only : 11\u201313 December & 18\u201320 December 2026Venue: Rosei Ghara, Shahpur Jat, New DelhiLimited seating.",
-    "startDate": "2026-12-11T20:00:00+05:30",
-    "endDate": "2026-12-20T22:00:00+05:30",
+    "@type": "Event",
+    "name": "Dakshin - Exhibition Preview",
+    "description": "Artisera invites you to Dakshin, an exhibition bringing together the works of three senior artists: G. Subramanian, Gurudas Shenoy, and Laxman Aelay.The exhibition opens on Fri, 11 Dec 2026, from 5 PM to 9 PM and will remain on view until 16 Dec, from 11 AM to 7 PM, at the Visual Arts Gallery, India Habitat Centre, New Delhi.",
+    "startDate": "2026-12-11T17:00:00+05:30",
+    "endDate": "2026-12-16T19:00:00+05:30",
     "location": {
       "@type": "Place",
-      "address": "Shahpur Jat, Siri Fort, New Delhi, Delhi 110049, India",
+      "address": "New, Lodhi Rd, Institutional Area, Lodi Colony, New Delhi, Delhi 110003, India",
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "28.54878510000000000000",
-        "longitude": "77.21596509999999000000"
+        "latitude": "28.58950500000000000000",
+        "longitude": "77.22475800000000000000"
       }
     },
     "eventAttendanceMode": "OfflineEventAttendanceMode",
@@ -206,19 +244,18 @@
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
-      "price": "2625.00",
+      "price": "0.00",
       "priceCurrency": "INR",
       "availability": "LimitedAvailability"
     },
     "organizer": {
       "@type": "Organization",
-      "name": "Rosei Ghara",
-      "url": "https://urbanaut.app/partner/roseighara"
+      "name": "Artisera",
+      "url": "https://urbanaut.app/partner/artisera"
     },
-    "url": "https://urbanaut.app/spot/the-winter-supperclub-by-rosei-ghara",
+    "url": "https://urbanaut.app/spot/dakshin-exhibition-preview-at-visual-arts-galler",
     "keywords": [
-      "Leisure",
-      "Food & drink",
+      "Art & culture",
       "URBANAUT"
     ]
   },
@@ -256,6 +293,44 @@
     "keywords": [
       "Live GIG",
       "Music",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "name": "Hot Girls Do Yoga",
+    "description": "Hot Girls Do Yoga is a calming Saturday morning Yoga and Breathwork session followed by a curated breakfast at Table by Tatva. Honestly, can't think of a better way to start the weekend. Kynit, our apparel partner is also bringing their athleisure sets for all of you to take home. Also, don\u2019t worry about carrying your Yoga Mats early in the morning, we have The Ritual Co. to the rescue.Ready for a morning of wellness, movement and self-care?You get:A 45-min yoga Session20 minutes of breath-workCurated breakfast menu at Table by Tatva.Yoga/Pilates wear sets for all participants by Kynit (Once you book your ticket, our team will reach out to you via email to confirm your athleisure styles and size for your KYNIT set)The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.\u00a0",
+    "startDate": "2026-12-12T09:00:00+05:30",
+    "endDate": "2026-12-12T11:15:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Unit No.16,17,18, at Ground, The Gallery On Mg Mall, Mehrauli-Gurgaon Rd, New Manglapuri, Sultanpur, New Delhi, Delhi 110030, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.50030180000000000000",
+        "longitude": "77.16690390000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "1499.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sweat Like a Girl",
+      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
+    },
+    "url": "https://urbanaut.app/spot/swag116",
+    "keywords": [
+      "Wellness",
+      "Workshop",
+      "Active",
       "URBANAUT"
     ]
   },
@@ -369,6 +444,43 @@
   },
   {
     "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "The Winter Supperclub by Rosei Ghara",
+    "description": "The Winter Supperclub by Rosei GharaThere is something particularly comforting about winters in Odisha, kitchens filled with the aroma of freshly made pithas, seasonal greens from local markets, slow-cooked gravies and meals that bring everyone together around the table.This December, Rosei Ghara brings that warmth to Delhi through an intimate winter dining experience celebrating the flavours, traditions and seasonal abundance of Odisha.A Celebration of Seasonal Odia CookingDiscover a thoughtfully curated multi-course menu featuring traditional pithas, winter produce, fragrant spices, comforting regional delicacies and recipes rooted in Odia households. Each course offers a glimpse into the culinary traditions of Odisha, where seasonality, simplicity and flavour go hand in hand.An Intimate, Founder-Led Dining ExperienceHosted by Rosei Ghara\u2019s founders, Aditi and Anubhuti, at their dining space in Shahpur Jat, the supperclub is designed to feel like being welcomed into an Odia home. Expect warm hospitality, personal anecdotes, conversations around food and the stories behind what arrives on your plate.What Makes It Special- A specially curated winter menu celebrating Odisha\u2019s seasonal ingredients.- Traditional recipes and regional delicacies rarely found on restaurant menus in Delhi.- An intimate dining experience personally hosted by the founders.- Culinary storytelling that explores Odisha\u2019s food, culture and winter traditions.- A shared table bringing together curious diners and food lovers.More than just a meal, the Winter Supperclub is an invitation to slow down, discover a lesser-explored cuisine and experience the quiet joys of an Odia winter.Two weekends only : 11\u201313 December & 18\u201320 December 2026Venue: Rosei Ghara, Shahpur Jat, New DelhiLimited seating.",
+    "startDate": "2026-12-12T13:00:00+05:30",
+    "endDate": "2026-12-20T22:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Shahpur Jat, Siri Fort, New Delhi, Delhi 110049, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.54878510000000000000",
+        "longitude": "77.21596509999999000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": "2625.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Rosei Ghara",
+      "url": "https://urbanaut.app/partner/roseighara"
+    },
+    "url": "https://urbanaut.app/spot/the-winter-supperclub-by-rosei-ghara",
+    "keywords": [
+      "Leisure",
+      "Food & drink",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "EducationEvent",
     "name": "Art Therapy & Book Reading Workshop",
     "description": "\ud83c\udfa8 **Pause. Read. Create. Reflect.**Have you ever picked up a book and found a little piece of yourself hidden between its pages?Or picked up a crayon, paintbrush or pencil and created something without worrying whether it was good enough?And..somewhere along the way, we got too busy. What if, just for an afternoon, we let all of that go?What if we simply paused, listened to a story, played with colours, let our imagination wander and gave ourselves the freedom to create?That's the thought behind our upcoming **Art Therapy & Book Reading Workshop**, inspired by *Tiny Habits Massive Results*.Because sometimes, the best thing you can create is a little time for yourself. \u2764\ufe0f",
@@ -401,6 +513,43 @@
     "keywords": [
       "Leisure",
       "Workshop",
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Vision 2027",
+    "description": "VISION 2027: Guided Self-Discovery and Calendar Vision Board WorkshopHosted by The Budding Table\u200bMost vision boards end up tucked away in a cupboard by February. This December, we\u2019re building yours directly onto the top half of a 2027 wall calendar, so the life you\u2019re calling in stays right in front of you, every single day of the year.\u200bVision 2027 isn\u2019t about rigid resolutions or aesthetic perfectionism. It is an activity for the soul, a soft, unhurried space to slow down, breathe, cut, paste, paint, and find unexpected juxtapositions so you walk out feeling clearer about the year ahead.",
+    "startDate": "2026-12-12T14:30:00+05:30",
+    "endDate": "2026-12-12T17:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Shop no 31, Flyover Market, opp. Punjab national bank, Block D, Defence Colony, New Delhi, Delhi 110024, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.57727560000000000000",
+        "longitude": "77.23825130000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "1299.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "The Budding table",
+      "url": "https://urbanaut.app/partner/the-budding-table"
+    },
+    "url": "https://urbanaut.app/spot/vision-2027",
+    "keywords": [
+      "Wellness",
       "Art & culture",
       "URBANAUT"
     ]
@@ -478,6 +627,41 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "What the Font! How letters are drawn",
+    "description": "How are letters drawn? How does a typeface go from a sketch to something you see on your screen every day? And who decides what makes a letter look the way it does?We rarely stop to think about the fonts we use and see every day. But behind every typeface is a world of drawing, design, experimentation and a whole lot of decisions.At our next Pint of View, we're taking a peek behind the curtain of typeface design with Manav Dhiman, type and graphic designer and founder of ManVsType.Based in New Delhi, Manav's practice explores how modern and inventive typography can refresh familiar forms. Through ManVsType, his design studio and type foundry, he has worked with clients including Apple, Samsung and Architectural Digest.In this session, Manav will take us into the world of letterforms \u2014 how letters are drawn, how fonts are built, what goes into designing a typeface and how everyday typography comes to life on our screens.And this isn't just about sitting back and listening. You'll also get a chance to pick up a pen and draw some weird and wonderful letters of your own!So come spend your Saturday afternoon exploring the art of letters, experimenting with type and enjoying a drink or two. You might never look at your everyday fonts quite the same way again.",
+    "startDate": "2026-12-12T16:00:00+05:30",
+    "endDate": "2026-12-12T18:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "32nd avenue, Sector 15 Part 2, Sector 15, Gurugram, Haryana 122001, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.46145160000000000000",
+        "longitude": "77.04983410000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "699.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Pint of View Delhi NCR",
+      "url": "https://urbanaut.app/partner/pint-of-view-delhi-ncr"
+    },
+    "url": "https://urbanaut.app/spot/what-the-font-how-letters-are-drawn",
+    "keywords": [
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Empires & Art | A Special Purana Qila Experience",
     "description": "Join us for a special heritage walk at Purana Qila, exploring the fascinating history of Hemu and Akbar, the political transitions of 16th-century Hindustan, and the emergence of influential women within the Mughal household. We will look beyond emperors and battles to understand how women began shaping the politics and power structures of the Mughal Empire.The walk will then take us through the artworks exhibited at Purana Qila as part of the India Art Biennale, exploring how contemporary artists engage with history, memory, heritage and identity.An experience that brings together the past and the present through history, architecture and art.",
     "startDate": "2026-12-12T16:00:00+05:30",
@@ -510,6 +694,82 @@
       "Walking Tour",
       "History & heritage",
       "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Smash Like a Girl (Tennis) | Delhi",
+    "description": "Smash Like A Girl is  a women-only, beginner-friendly, guided tennis session by Sweat Like A Girl.You can expect warm-up, skill drills with a trained coach to learn the sport and some friendly-rallies to end the session.It is the perfect weekend plan, if you are looking to learn a new sport, find like-minded women to play with and do something active without entering the gym! You can make this a catch-up date for you and your best friend or just the place to meet new friends if you are coming solo!The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
+    "startDate": "2026-12-12T16:30:00+05:30",
+    "endDate": "2026-12-12T17:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "J6HH+MMC, Barakhamba Rd, Todermal Road Area, Mandi House, New Delhi, Delhi 110001, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.62917610000000000000",
+        "longitude": "77.22913750000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "25+",
+    "offers": {
+      "@type": "Offer",
+      "price": "495.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sweat Like a Girl",
+      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
+    },
+    "url": "https://urbanaut.app/spot/swag112",
+    "keywords": [
+      "Leisure",
+      "Wellness",
+      "Active",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Climb Like A Girl",
+    "description": "Climb Like A Girl is a beginner-friendly, women-only climbing experience by Sweat Like A Girl.The plan is simple,We will meet at Climb Central Gurugram.Gear up! (climbing shoes & safety gear provided by the venue) + Briefing by professional guide1 hour of ClimbingJust bring your energy, curiosity, and love for trying something new! This can be the perfect catch-up date for you and your best friend or just the place to meet new friends if you are coming solo!The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
+    "startDate": "2026-12-12T17:00:00+05:30",
+    "endDate": "2026-12-12T18:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "R1G30, M3M 65th Avenue, Sector 65, Gurugram, Haryana 122101, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.40603520000000000000",
+        "longitude": "77.06673769999999000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "25+",
+    "offers": {
+      "@type": "Offer",
+      "price": "549.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sweat Like a Girl",
+      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
+    },
+    "url": "https://urbanaut.app/spot/swag113",
+    "keywords": [
+      "Adventure",
+      "Wellness",
+      "Active",
       "URBANAUT"
     ]
   },
@@ -668,6 +928,44 @@
   },
   {
     "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Old Cinema Halls of  Purani Dilli : A heritage walk",
+    "description": "Old Cinema halls of Shahjahanabad (Old Delhi) heritage walkBefore multiplexes and OTT, there were single-screen cinema halls\u2014temples of Bollywood where whistles echoed, stars arrived for premieres, and cinema was a shared emotion.Join us for a heritage walk through Shahjahanabad (Purani Delhi) as we revisit the now-shut, iconic cinema halls that shaped India\u2019s love affair with films since Independence.Each hall had its own personality\u2014its loyal audience, favourite production houses, and directors who swore by it.We\u2019ll explore stories of legendary screenings, star visits, and how many of these halls began as theatre spaces, later transforming into talkies when sound entered cinema. Today, most stand silent and anonymous\u2014but their stories are anything but.Cinema halls we\u2019ll trace:Excelsior, New Amar, Moti, Majestic, Kumar Talkies & moreDate : 13th Dec, Sunday10am onwards\ud83d\udccd Meeting Point: Chawri Bazaar Metro Station, Gate No. 1 (on metro yellow line)\ud83d\udd70 Duration: ~2 to 2.5 hours\ud83d\udeb6 Route: Chawri Bazaar & Chandni ChowkCome walk with us into a bygone era of velvet seats, hand-painted posters, and the magic of Bollywood\u2014when cinema wasn\u2019t just watched, it was felt.No parking available at the meeting point.",
+    "startDate": "2026-12-13T10:00:00+05:30",
+    "endDate": "2026-12-13T12:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Chawri Bazar, Chandni Chowk, Delhi, 110006, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.64820100000000000000",
+        "longitude": "77.22695350000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": "900.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "DARWESH_TALEWEAVERS",
+      "url": "https://urbanaut.app/partner/darwesh_taleweavers"
+    },
+    "url": "https://urbanaut.app/spot/cinema",
+    "keywords": [
+      "Walking Tour",
+      "History & heritage",
+      "Guided tour",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "EducationEvent",
     "name": "Graffiti Workshop At Lodhi Art District",
     "description": "Step into India\u2019s most iconic and first open-air art district and explore the world of graffiti with professional graffiti artist - Byska. This hands-on workshop introduces you to the basics of graffiti lettering, composition, and spray techniques, while sharing the culture and stories behind street art. Create your own piece, learn safely and responsibly, and take home a deeper connection to the walls of Lodhi Art District.The workshop fee will cover all the materials",
@@ -781,6 +1079,44 @@
   {
     "@context": "https://schema.org",
     "@type": "EducationEvent",
+    "name": "Spoon carving workshop",
+    "description": "Spoon Carving WorkshopA few hours of slowing down, working with wood and making something by hand.Date: 13 December \u2028Time: 2:00\u20136:00 PM\u2028Venue: Silver Oak Farms, Ghitorni\u2028Fee: \u20b94,000 per person (all materials included)What's included:* No prior experience needed* All carving tools and materials provided* Tea, coffee and light refreshments* Your very own hand-carved wooden spoon to take homeLimited spots available.DM for details and to reserve your spot.",
+    "startDate": "2026-12-13T14:00:00+05:30",
+    "endDate": "2026-12-13T18:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Ghitorni, New Delhi, Delhi, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.49644130000000000000",
+        "longitude": "77.13938720000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "4000.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Ki.ato",
+      "url": "https://urbanaut.app/partner/ki-ato"
+    },
+    "url": "https://urbanaut.app/spot/spoon-carving-workshop",
+    "keywords": [
+      "Workshop",
+      "Eco Friendly",
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationEvent",
     "name": "Year Recap Journal 2026",
     "description": "Before the year rushes past, take a moment to pause, reflect, and celebrate everything it held.Join us for a cozy Year Recap Journal experience where you\u2019ll creatively look back at your year - the big moments, little wins, lessons, people, places, feelings, and everything in between.This isn\u2019t about writing the \u201cperfect\u201d journal. It\u2019s about creating a personal snapshot of your year, your way.What to Bring:Bring along your favourite printed photos from the year -moments, people, places, memories, silly pictures, screenshots-turned-prints\u2026 anything you\u2019d love to include in your journal!Want us to print your photos for you?No worries! You can simply fill out the photo printing form shared with your booking, and we\u2019ll take care of the printing for you.Photo printing is an optional add-on and is not included in the ticket price.",
     "startDate": "2026-12-13T15:00:00+05:30",
@@ -885,6 +1221,82 @@
       "History & heritage",
       "Guided tour",
       "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Baddy with Baddies | Saket",
+    "description": "SWAG Baddy with Baddies is a women-only, badminton meet-up.It is the perfect weekend plan, with some badminton rallies, quick sets of both doubles and singles followed by a coffee and chit chat with the group! This can be the perfect catch-up date for you and your best friend or just the place to meet new friends if you are coming solo!The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
+    "startDate": "2026-12-13T17:00:00+05:30",
+    "endDate": "2026-12-13T18:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "inside NEW GREEN FIELD SCHOOL, behind PVR Anupam Saket, Ashok Vihar, Saket, New Delhi, Delhi 110017, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.52371090000000000000",
+        "longitude": "77.20874630000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "25+",
+    "offers": {
+      "@type": "Offer",
+      "price": "295.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sweat Like a Girl",
+      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
+    },
+    "url": "https://urbanaut.app/spot/swag115",
+    "keywords": [
+      "Leisure",
+      "Wellness",
+      "Active",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Cricket with SWAG | Saket",
+    "description": "SWAG Cricket is a women-only, beginner friendly meet-up.It is the perfect Sunday game, with 8 over matches, some brilliant catches, followed by a coffee and chit chat at the with the girls! It can be the perfect catch-up date for you and your best friend or just the place to meet new friends if you are coming solo!The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
+    "startDate": "2026-12-13T17:00:00+05:30",
+    "endDate": "2026-12-13T18:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "inside NEW GREEN FIELD SCHOOL, behind PVR Anupam Saket, Ashok Vihar, Saket, New Delhi, Delhi 110017, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.52371090000000000000",
+        "longitude": "77.20874630000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "359.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sweat Like a Girl",
+      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
+    },
+    "url": "https://urbanaut.app/spot/swag114",
+    "keywords": [
+      "Leisure",
+      "Wellness",
+      "Active",
       "URBANAUT"
     ]
   },
@@ -1301,6 +1713,45 @@
   {
     "@context": "https://schema.org",
     "@type": "FoodEvent",
+    "name": "Blue Notes Ensemble",
+    "description": "The Blue Notes Ensemble \u2013 Senior Ensemble ShowcaseSince 2008, Blue Notes School of Music has been nurturing a vibrant community of musicians in Delhi, bringing people together through a shared love for music. More than just a music school, it is a space for creative exploration, collaboration and artistic expression, where musicians of all ages discover their voices and grow together.At the heart of this community are the Blue Notes Ensembles, which provide a platform for students to explore different musical styles, experiment with sounds and experience the magic of performing together. Through regular showcases and in-house recitals, the school continues to bring musicians and audiences closer, creating opportunities for young artists to learn, collaborate and be heard.The Senior Ensemble brings together a talented group of musicians from diverse backgrounds for an eclectic showcase spanning Jazz, Fusion, Funk, Blues, Soul and Instrumental music. Blending improvisation, intricate arrangements and individual expression, the ensemble celebrates the beauty of musical collaboration while showcasing the skill, versatility and creativity of its members.Join us for an evening of diverse sounds, infectious rhythms and musical storytelling, as the next generation of musicians takes the stage to celebrate their passion for making music together.",
+    "startDate": "2026-12-20T14:00:00+05:30",
+    "endDate": "2026-12-20T16:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "M9, Level, block market, 2, M, M Block Market, Greater Kailash II, Greater Kailash, New Delhi, Delhi 110048, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.53415570000000000000",
+        "longitude": "77.24300939999999000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "499.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Depot48",
+      "url": "https://urbanaut.app/partner/depot48"
+    },
+    "url": "https://urbanaut.app/spot/blue-notes-ensemble",
+    "keywords": [
+      "Live GIG",
+      "Local",
+      "Music",
+      "Food & drink",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
     "name": "Hunting The Mind Of A Killer",
     "description": "HUNTING THE MIND OF A KILLERA Perfect Crime Doesn't Exist.An OutClass Bar Lecture with Gaurav GillWhat goes through the mind of someone who commits murder? Can a person's words reveal more than they intend to? Do seemingly insignificant behavioural changes hold clues? And can someone really commit the perfect crime?Every crime leaves behind more than physical evidence. There are statements to examine, behavioural patterns to understand, inconsistencies to question and psychological clues that may help investigators piece together what really happened.But finding those clues requires more than instinct. It requires understanding how the human mind works.Join Gaurav Gill, Consultant Psychologist, Body Language Expert and Statement Analyst, for an intriguing evening that takes you inside the psychology of criminal behaviour and the art of investigative analysis.Drawing on real-world investigative experience, forensic psychology and behavioural science, Gaurav will explore how professionals examine the minds, words and behaviour of individuals involved in criminal investigations.From understanding the psychology behind violent behaviour to analysing statements, recognising behavioural inconsistencies and examining the subtle ways people communicate, discover how investigators look beyond what is immediately visible.Because sometimes, the most revealing clues aren't found where you expect them.And perhaps, a perfect crime isn't as perfect as it seems.WHAT YOU'LL DISCOVER- Inside the Mind of a Killer: Explore the psychological factors, behavioural patterns and thought processes associated with violent and criminal behaviour.- The Psychology of Deception: Understand how investigators examine verbal and non-verbal behaviour when assessing potentially deceptive statements.- When Words Give You Away: Discover Statement Analysis and how language choices, distancing expressions, unnecessary details and inconsistencies can become important areas of investigation.- Reading Behaviour Under Pressure: Understand how stress, emotional responses and changes in behaviour are examined in investigative settings \u2014 without falling for popular body-language myths.- The Clues People Leave Behind: Explore how seemingly insignificant behavioural details, contradictions and psychological patterns can contribute to an investigation.WHO IS THIS FOR?The curious. The analytical. The people fascinated by the darker side of human psychology.Whether you're a true-crime enthusiast, a psychology student, a law or criminology student, a working professional, or simply someone intrigued by what makes people capable of extraordinary acts, this session will offer a fascinating new perspective.No prior knowledge of psychology or criminology is required. Just bring your curiosity.ABOUT YOUR SPEAKERGaurav Gill is a Consultant Psychologist, India's #1 Body Language Expert and Statement Analyst, with extensive experience working with law enforcement agencies, forensic professionals and academic institutions across India.He has trained over 100,000 students and law enforcement personnel and has conducted specialised sessions for organisations including Delhi Police Crime Branch AHTU, CISF, RPF, GRP and other police and investigative agencies.He has also delivered expert sessions at institutions including the National Forensic Sciences University and Rashtriya Raksha University.Featured on Raj Shamani's Figuring Out podcast, Gaurav brings together behavioural science, forensic psychology and real-world investigative experience to make the complexities of human behaviour accessible and fascinating.THEOUTCLASS EXPERIENCEWe believe the best conversations don't always happen in classrooms.TheOutClass brings powerful ideas and fascinating people into bars and caf\u00e9s, creating a space where you can enjoy a drink, discover something unexpected and leave with more to think about \u2014 and talk about.Come for the drink. Stay for the thought.",
     "startDate": "2026-12-20T16:00:00+05:30",
@@ -1394,7 +1845,7 @@
     "typicalAgeRange": "16+",
     "offers": {
       "@type": "Offer",
-      "price": "1800.00",
+      "price": "2000.00",
       "priceCurrency": "INR",
       "availability": "LimitedAvailability"
     },
@@ -1714,6 +2165,43 @@
   {
     "@context": "https://schema.org",
     "@type": "FoodEvent",
+    "name": "The Valley & The Plains: Kashmiri Supper Club",
+    "description": "Join Chef Kartikeya Sinha for The Valley & The Plains, a multi-course winter gathering celebrating the memory, migration, and resilience of Kashmiri Pandit diaspora cooking.When families moved from the Kashmir Valley to the plains of North India, recipes travelled in memory\u2014adapting to new climates, markets, and ingredients while holding onto their unmistakable warmth and soul. Set during peak winter, this table brings together heirloom Pandit flavours and seasonal Delhi winter produce in an intimate, conversational setting.What to Expect:\u2022 A curated, multi-course Kashmiri Pandit winter meal featuring both meat and vegetarian traditions (highlights include Nadru Monje, Gogji Razma, slow-cooked Rogan Josh, Chaaman Qaliya, Kashmiri Haak, and saffron-infused Kong Phirni).\u2022 Stories behind the dishes, ingredients, and culinary adaptations across generations.\u2022 An intimate, unhurried communal table designed for good food and conversation.",
+    "startDate": "2026-12-26T20:00:00+05:30",
+    "endDate": "2026-12-27T15:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "E-20, Jangpura Rd, Block E, Jungpura Extension, New Delhi, Delhi 110014, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.58065630000000000000",
+        "longitude": "77.24395290000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": "2782.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Kartik's Kitchen",
+      "url": "https://urbanaut.app/partner/kartikskitchen"
+    },
+    "url": "https://urbanaut.app/spot/the-valley-the-plains-kashmiri-supper-club",
+    "keywords": [
+      "Pop-up Event",
+      "Food & drink",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
     "name": "THE SPEAKEASY",
     "description": "The SPEAKEASY is a reflection old pop music which shows the love that feels like a cold breeze And DEPOT 48 is a best venue for it because THE RED THEME , THE LIGHTS , THE COZY FEEL AND THE VIBE feels great.",
     "startDate": "2026-12-26T20:00:00+05:30",
@@ -1972,6 +2460,44 @@
     },
     "url": "https://urbanaut.app/spot/safer-internet-india-summit-2027",
     "keywords": [
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Delhi Yoga Festival",
+    "description": "A day of movement, breath, sound and dialogue, guided by Eddie Stern, Mini Shastri, Simran Lal, Bani Singh Chadha, Harshvardhan Jhaveri, Aishwarya Sahu, Pause.DXA and more.The day begins with movement and breath, opens into conversation and shared learning through a panel discussion and Q&A with the teachers, and winds down with meditation and sound immersion. Alongside the programme there's a curated marketplace of homegrown wellbeing brands, and time to explore the grounds.Nestled amidst the bustle of the city, Sanskriti Kendra is a hidden urban sanctuary that has preserved nature, art and culture for decades. Lush banyan and arjuna trees, terracotta artefacts displayed in traditional mud houses \u2014 a setting that takes you back to simpler times, when touching grass wasn't an activity to plan but simply part of everyday life.A day to learn, share and connect, with Delhi's yoga community.Schedule:Morning \u2014 movement and breathMidday \u2014 panel discussion and Q&A with the teachersAfternoon \u2014 marketplace and open time in the groundsEvening \u2014 meditation and sound immersionPresenters: Eddie Stern \u00b7 Mini Shastri \u00b7 Simran Lal \u00b7 Bani Singh Chadha \u00b7 Harshvardhan Jhaveri \u00b7 Aishwarya Sahu \u00b7 Pause.DXA, and moreTickets Available:Entire event (full day) \u2014 10 am to 6 pm\u2060Morning practice - Yoga Sangraha with Eddie Stern \u2014 10.30 am to 12 pm\u2060Sound Experience with Pause.DXA \u2014 5 pm to 6 pm",
+    "startDate": "2027-02-13T10:00:00+05:30",
+    "endDate": "2027-02-13T18:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Anandagram, Mehrauli-Gurgaon Rd, Anand Gram, Aya Nagar, New Delhi, Delhi 110047, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.48515760000000000000",
+        "longitude": "77.12803550000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": "3500.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Delhi Yoga Festival",
+      "url": "https://urbanaut.app/partner/delhi-yoga-festival"
+    },
+    "url": "https://urbanaut.app/spot/delhi-yoga-festival",
+    "keywords": [
+      "Wellness",
+      "Festival",
+      "Active",
       "URBANAUT"
     ]
   }
