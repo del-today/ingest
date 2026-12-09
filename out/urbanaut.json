@@ -299,8 +299,8 @@
   {
     "@context": "https://schema.org",
     "@type": "EducationEvent",
-    "name": "Hot Girls Do Yoga",
-    "description": "Hot Girls Do Yoga is a calming Saturday morning Yoga and Breathwork session followed by a curated breakfast at Table by Tatva. Honestly, can't think of a better way to start the weekend. Kynit, our apparel partner is also bringing their athleisure sets for all of you to take home. Also, don\u2019t worry about carrying your Yoga Mats early in the morning, we have The Ritual Co. to the rescue.Ready for a morning of wellness, movement and self-care?You get:A 45-min yoga Session20 minutes of breath-workCurated breakfast menu at Table by Tatva.Yoga/Pilates wear sets for all participants by Kynit (Once you book your ticket, our team will reach out to you via email to confirm your athleisure styles and size for your KYNIT set)The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.\u00a0",
+    "name": "Flow Like A Girl",
+    "description": "Flow Like A Girl is a calming Saturday morning Yoga and Breathwork session followed by a curated breakfast at Table by Tatva. Honestly, can't think of a better way to start the weekend. Kynit, our apparel partner is also bringing their athleisure sets for all of you to take home. Also, don\u2019t worry about carrying your Yoga Mats early in the morning, we have The Ritual Co. to the rescue.Ready for a morning of wellness, movement and self-care?You get:A 45-min yoga Session20 minutes of breath-workCurated breakfast menu at Table by Tatva.Yoga/Pilates wear sets for all participants by Kynit (Once you book your ticket, our team will reach out to you via email to confirm your athleisure styles and size for your KYNIT set)The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.\u00a0",
     "startDate": "2026-12-12T09:00:00+05:30",
     "endDate": "2026-12-12T11:15:00+05:30",
     "location": {
@@ -1716,7 +1716,7 @@
     "name": "Blue Notes Ensemble",
     "description": "The Blue Notes Ensemble \u2013 Senior Ensemble ShowcaseSince 2008, Blue Notes School of Music has been nurturing a vibrant community of musicians in Delhi, bringing people together through a shared love for music. More than just a music school, it is a space for creative exploration, collaboration and artistic expression, where musicians of all ages discover their voices and grow together.At the heart of this community are the Blue Notes Ensembles, which provide a platform for students to explore different musical styles, experiment with sounds and experience the magic of performing together. Through regular showcases and in-house recitals, the school continues to bring musicians and audiences closer, creating opportunities for young artists to learn, collaborate and be heard.The Senior Ensemble brings together a talented group of musicians from diverse backgrounds for an eclectic showcase spanning Jazz, Fusion, Funk, Blues, Soul and Instrumental music. Blending improvisation, intricate arrangements and individual expression, the ensemble celebrates the beauty of musical collaboration while showcasing the skill, versatility and creativity of its members.Join us for an evening of diverse sounds, infectious rhythms and musical storytelling, as the next generation of musicians takes the stage to celebrate their passion for making music together.",
     "startDate": "2026-12-20T14:00:00+05:30",
-    "endDate": "2026-12-20T16:00:00+05:30",
+    "endDate": "2026-12-20T15:30:00+05:30",
     "location": {
       "@type": "Place",
       "address": "M9, Level, block market, 2, M, M Block Market, Greater Kailash II, Greater Kailash, New Delhi, Delhi 110048, India",
@@ -1751,7 +1751,44 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "FoodEvent",
+    "@type": "Event",
+    "name": "Shimmi Wonderland Hafla",
+    "description": "Hafla is an Arabic word that means a party, celebration, or social gathering. Join us for a very merry evening of performances, dancing and indefinite fun!\u00a0",
+    "startDate": "2026-12-20T15:30:00+05:30",
+    "endDate": "2026-12-20T18:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "BG 8, Ground Floor, Ansal Plaza Mall, August Kranti Marg, Hudco Place, Khel Gaon, Andrews Ganj, New Delhi, Delhi 110049, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.56272650000000000000",
+        "longitude": "77.22492740000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": "400.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "The Fusion Art Collective",
+      "url": "https://urbanaut.app/partner/the-fusion-art-collective"
+    },
+    "url": "https://urbanaut.app/spot/shimmi-wonderland-hafla",
+    "keywords": [
+      "Live GIG",
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Hunting The Mind Of A Killer",
     "description": "HUNTING THE MIND OF A KILLERA Perfect Crime Doesn't Exist.An OutClass Bar Lecture with Gaurav GillWhat goes through the mind of someone who commits murder? Can a person's words reveal more than they intend to? Do seemingly insignificant behavioural changes hold clues? And can someone really commit the perfect crime?Every crime leaves behind more than physical evidence. There are statements to examine, behavioural patterns to understand, inconsistencies to question and psychological clues that may help investigators piece together what really happened.But finding those clues requires more than instinct. It requires understanding how the human mind works.Join Gaurav Gill, Consultant Psychologist, Body Language Expert and Statement Analyst, for an intriguing evening that takes you inside the psychology of criminal behaviour and the art of investigative analysis.Drawing on real-world investigative experience, forensic psychology and behavioural science, Gaurav will explore how professionals examine the minds, words and behaviour of individuals involved in criminal investigations.From understanding the psychology behind violent behaviour to analysing statements, recognising behavioural inconsistencies and examining the subtle ways people communicate, discover how investigators look beyond what is immediately visible.Because sometimes, the most revealing clues aren't found where you expect them.And perhaps, a perfect crime isn't as perfect as it seems.WHAT YOU'LL DISCOVER- Inside the Mind of a Killer: Explore the psychological factors, behavioural patterns and thought processes associated with violent and criminal behaviour.- The Psychology of Deception: Understand how investigators examine verbal and non-verbal behaviour when assessing potentially deceptive statements.- When Words Give You Away: Discover Statement Analysis and how language choices, distancing expressions, unnecessary details and inconsistencies can become important areas of investigation.- Reading Behaviour Under Pressure: Understand how stress, emotional responses and changes in behaviour are examined in investigative settings \u2014 without falling for popular body-language myths.- The Clues People Leave Behind: Explore how seemingly insignificant behavioural details, contradictions and psychological patterns can contribute to an investigation.WHO IS THIS FOR?The curious. The analytical. The people fascinated by the darker side of human psychology.Whether you're a true-crime enthusiast, a psychology student, a law or criminology student, a working professional, or simply someone intrigued by what makes people capable of extraordinary acts, this session will offer a fascinating new perspective.No prior knowledge of psychology or criminology is required. Just bring your curiosity.ABOUT YOUR SPEAKERGaurav Gill is a Consultant Psychologist, India's #1 Body Language Expert and Statement Analyst, with extensive experience working with law enforcement agencies, forensic professionals and academic institutions across India.He has trained over 100,000 students and law enforcement personnel and has conducted specialised sessions for organisations including Delhi Police Crime Branch AHTU, CISF, RPF, GRP and other police and investigative agencies.He has also delivered expert sessions at institutions including the National Forensic Sciences University and Rashtriya Raksha University.Featured on Raj Shamani's Figuring Out podcast, Gaurav brings together behavioural science, forensic psychology and real-world investigative experience to make the complexities of human behaviour accessible and fascinating.THEOUTCLASS EXPERIENCEWe believe the best conversations don't always happen in classrooms.TheOutClass brings powerful ideas and fascinating people into bars and caf\u00e9s, creating a space where you can enjoy a drink, discover something unexpected and leave with more to think about \u2014 and talk about.Come for the drink. Stay for the thought.",
     "startDate": "2026-12-20T16:00:00+05:30",
@@ -1781,7 +1818,6 @@
     },
     "url": "https://urbanaut.app/spot/hunting-the-mind-of-a-killer",
     "keywords": [
-      "Food & drink",
       "URBANAUT"
     ]
   },
