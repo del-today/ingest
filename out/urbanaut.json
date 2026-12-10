@@ -643,7 +643,7 @@
     "typicalAgeRange": "25+",
     "offers": {
       "@type": "Offer",
-      "price": "549.00",
+      "price": "500.00",
       "priceCurrency": "INR",
       "availability": "LimitedAvailability"
     },
@@ -885,6 +885,45 @@
     "keywords": [
       "Workshop",
       "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "name": "Hot Girls Christmas Day out",
+    "description": "Let's celebrate Christmas, the SWAG-way at REPPP, Mehrauli, We're starting the day with some light pickleball, followed by a yoga session to stretch and unwind. After that, it's time to grab some good food and drinks, and enjoy the Christmas carnival with fun activities.Here's the plan:We start with 1 hour light Pickleball session1 hour Yoga session to stretch and unwindOne Food and drink on the house One Christmas carnival activity of your choice (you can purchase access to more activities on ground)No need to carry your mats!(Come dressed in whatever you're comfortable in- since it's a Christmas carnival, you can also bring a change of clothes if you'd like dress up later) The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
+    "startDate": "2026-12-13T11:30:00+05:30",
+    "endDate": "2026-12-13T14:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "near Qutab Minar Metro Station, Aam Bagh, Ladha Sarai Village, Mehrauli, New Delhi, Delhi 110030, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.51514850000000000000",
+        "longitude": "77.18640390000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "450.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sweat Like a Girl",
+      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
+    },
+    "url": "https://urbanaut.app/spot/swag117",
+    "keywords": [
+      "Leisure",
+      "Wellness",
+      "Workshop",
+      "Active",
       "URBANAUT"
     ]
   },
@@ -1602,7 +1641,7 @@
     "@type": "FoodEvent",
     "name": "Blue Notes Ensemble",
     "description": "The Blue Notes Ensemble \u2013 Senior Ensemble ShowcaseSince 2008, Blue Notes School of Music has been nurturing a vibrant community of musicians in Delhi, bringing people together through a shared love for music. More than just a music school, it is a space for creative exploration, collaboration and artistic expression, where musicians of all ages discover their voices and grow together.At the heart of this community are the Blue Notes Ensembles, which provide a platform for students to explore different musical styles, experiment with sounds and experience the magic of performing together. Through regular showcases and in-house recitals, the school continues to bring musicians and audiences closer, creating opportunities for young artists to learn, collaborate and be heard.The Senior Ensemble brings together a talented group of musicians from diverse backgrounds for an eclectic showcase spanning Jazz, Fusion, Funk, Blues, Soul and Instrumental music. Blending improvisation, intricate arrangements and individual expression, the ensemble celebrates the beauty of musical collaboration while showcasing the skill, versatility and creativity of its members.Join us for an evening of diverse sounds, infectious rhythms and musical storytelling, as the next generation of musicians takes the stage to celebrate their passion for making music together.",
-    "startDate": "2026-12-20T14:00:00+05:30",
+    "startDate": "2026-12-20T13:30:00+05:30",
     "endDate": "2026-12-20T15:30:00+05:30",
     "location": {
       "@type": "Place",
@@ -1893,6 +1932,44 @@
       "Live GIG",
       "Music",
       "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "Christmas Brunch by Botanix",
+    "description": "Celebrate Christmas the way it was meant to be \u2014 under winter skies, surrounded by nature, good food, and the people who matter most.Set amidst 23 acres of lush greenery at Botanix Nature Resort, Damdama, Gurugram, our Christmas Brunch brings together festive warmth, open-air charm, and a thoughtfully curated holiday spread.Spend an unhurried afternoon soaking in the winter sun, enjoying seasonal flavours, festive cheer, and relaxed outdoor vibes with family and friends. Let the kids run free while you unwind, eat well, and make memories away from the city rush.Date: 25 December 2026Time: 12:00 PM to 4:00 PMChristmas Brunch at Botanix \u2014 come for the celebration, stay for the warmth.",
+    "startDate": "2026-12-25T12:00:00+05:30",
+    "endDate": "2026-12-25T16:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Damdama Village, Near Damdama Lake, Sohna Rd, Damdama, Tehsil, Sohna, Abhepur, Haryana 122102, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.30028790000000000000",
+        "longitude": "77.12068529999999000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "2-",
+    "offers": {
+      "@type": "Offer",
+      "price": "2623.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Christmas Brunch by Botanix",
+      "url": "https://urbanaut.app/partner/christmas-brunch-by-botanix"
+    },
+    "url": "https://urbanaut.app/spot/christmas-brunch-by-botanix",
+    "keywords": [
+      "Adventure",
+      "Festival",
+      "Food & drink",
       "URBANAUT"
     ]
   },
