@@ -39,79 +39,6 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "GFT: December Edition in Vasant Vihar",
-    "description": "Grounds for Thought: Delhi, December 2026 A Blue Tokai \u00d7 unLecture Series: Three evenings, Three very different conversations.Grounds for Thought brings researchers, scientists, and thinkers out of their institutions and into rooms full of curious people, where the conversation goes somewhere a classroom rarely does. This December in Delhi runs from superhero comics and myth to the minimum wage, from the psychology of financial decisions to the many Delhis that came before this one, closing out the year with a hard look at the cost of the IIT dream.10th December: Roma Chatterji A Ramayana for the Dark Age of Kali: Superheroes, Science Fiction and Myth Epics and science fiction share a strange kinship: both hold a gap between when a story's events happen and when it's told \u2014 one set in a distant heroic past, the other in a dystopian future. Roma Chatterji, a retired professor of sociology from the Delhi School of Economics and now visiting faculty at Shiv Nadar University, traces how Indian writers have long used the figure of the avatar to collapse that distance, letting characters from the epics be reborn to finish what was left unfinished. This session reads Nagayana, an Indian superhero comic built on the Ramayana performance tradition, as the latest instance of a very old trick: making a living myth create new paths for itself.17th December: Yuvraj Khetan & Ajit Patwardhan The Minimum Wage Paradox: Why Good Intentions Can Cost Jobs Minimum wages sound like an obvious way to protect workers \u2014 until the law demands more than a job can support, and businesses respond by hiring fewer people, automating, or simply staying informal. Yuvraj Khetan and Ajit Patwardhan, both of the Foundation for Economic Development, point to a harder number underneath the debate: roughly 88% of Indian workers have no formal job, and in several major states, up to 79% already earn below minimum wage. Starting from one simple question and following it into India's farms and factories, this is built as a conversation rather than a lecture \u2014 bring your strongest objections.22nd December: Priyani Roy Choudhury The Idea of Delhi: A Historical View Through the Arts With every shift in power, a new Delhi has risen on top of the old \u2014 Lalkot, Mehrauli, Shahjahanabad, Raisina Hill, New Delhi. Priyani Roy Choudhury, an independent scholar of Mughal art and architecture and former doctoral fellow at Berlin's Museum of Islamic Art, argues the city has always been as much an idea as a place, shaped by shifting dreams and the pursuit of power. Working through illustrated manuscripts, a medieval European atlas, early cinema, and even a Tintin comic, this session traces how Delhi was seen, desired, and remembered from its medieval Sultanate past through to the mid-twentieth century.",
-    "startDate": "2026-12-10T18:30:00+05:30",
-    "endDate": "2026-12-22T20:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "No 59, PVR Priya Complex, Basant Lok, Vasant Vihar, New Delhi, Delhi 110057, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.55737140000000000000",
-        "longitude": "77.16439730000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "16+",
-    "offers": {
-      "@type": "Offer",
-      "price": "300.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "unLecture",
-      "url": "https://urbanaut.app/partner/unlecture"
-    },
-    "url": "https://urbanaut.app/spot/gft-december-edition-in-vasant-vihar",
-    "keywords": [
-      "Workshop",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Slow Burn - A 4 Course Drinking Experience",
-    "description": "Tucked into a corner of Lodhi Colony, The Love Hotel is Delhi's best-kept secret \u2014 a 20-seat cocktail room that takes its cues from the love hotels of Japan. It's intimate without being intense, flirtatious without trying too hard.Slow Burn is a four-course cocktail tasting built for this room \u2014 but where most tasting menus put food at the centre, here the cocktails play hero.It begins the second you walk in with a welcome shot. From there, four cocktails unfold in sequence \u2014 each its own chapter, drawn from the same five-taste philosophy that powers The Love Hotel's acclaimed program. Every pour lands with a course of tapas alongside it.An evening where the spirit leads, and the plate follows. And with only twenty seats, the room stays intimate & exclusive.",
-    "startDate": "2026-12-10T19:00:00+05:30",
-    "endDate": "2026-12-31T22:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Main Market, 28, Lodhi Rd, Block 13, Lodi Colony, New Delhi, Delhi, 110003, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.58474620000000000000",
-        "longitude": "77.22387390000002000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "16+",
-    "offers": {
-      "@type": "Offer",
-      "price": "3200.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "The Love Hotel",
-      "url": "https://urbanaut.app/partner/the-love-hotel"
-    },
-    "url": "https://urbanaut.app/spot/slow-burn-martini-cocktail-tasting-menu",
-    "keywords": [
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "Event",
     "name": "Dakshin - Exhibition Preview",
     "description": "Artisera invites you to Dakshin, an exhibition bringing together the works of three senior artists: G. Subramanian, Gurudas Shenoy, and Laxman Aelay.The exhibition opens on Fri, 11 Dec 2026, from 5 PM to 9 PM and will remain on view until 16 Dec, from 11 AM to 7 PM, at the Visual Arts Gallery, India Habitat Centre, New Delhi.",
@@ -444,41 +371,6 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "A Privileged Minority: Knanaya Christians in India",
-    "description": "About the LectureJoin us for a lecture about a history that arrived far earlier than most of us assume:What does Christianity in India look like when you stop telling it as a single story?Long before the arrivals that dominate the popular account, Christianity had already taken root in the subcontinent and begun to evolve in conversation with everything around it. This lecture introduces that early history through the Southist Syrian Christians \u2014 the Knanaya \u2014 and the folklore the community still practises and passes on today.Those songs, customs and inherited stories turn out to be a kind of archive. Read closely, they point to the plural worlds in which early Indian Christianity grew: the cultural encounters, the borrowings, and the many different ways of belonging that shaped it. Dr Ann Susan Aleyas uses them to move us past the singular narratives that dominate contemporary discourse, towards something considerably more tangled and more interesting.The session explores:The early history of Christianity in the Indian subcontinent, and how much of it predates the familiar accountWho the Knanaya (Southist Syrian) Christians are, and what their folklore preservesHow living traditions carry history that written records often leave outWhat gets lost when a plural history is told as a single storyAbout the SpeakerDr Ann Susan Aleyas is an Assistant Professor in the Department of English at Jesus and Mary College, University of Delhi. She earned her PhD in English from Jamia Millia Islamia, where her research explored the intersections of Christianity in India and print modernity, and her interests also include women's studies and performance studies. With over nine years of teaching experience, she has taught at St. Stephen's College and at Jesus and Mary College, where she now holds a permanent faculty position. She has presented at national and international forums including Soka University in Japan, the Ireland India Institute at Dublin City University, Jamia Millia Islamia and the University of W\u00fcrzburg, and her publications include contributions to the Encyclopedia of Indian Religions, Studies in Humanities and Social Sciences and The Book Review. An avid reader, she has recently taken to sharing book reviews on Instagram, where she also showcases her love for sarees, and she is a trained Bharatanatyam dancer who hopes to return to her practice soon.About unLectureunLecture brings experts out of classrooms and into caf\u00e9s, bars and neighbourhood spaces across Delhi. Created by three friends from college who wanted learning to feel warm, social and alive \u2014 unLecture turns an otherwise ordinary evening into a conversation you may think about long after it ends.",
-    "startDate": "2026-12-12T15:00:00+05:30",
-    "endDate": "2026-12-12T17:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "M9, Level, block market, 2, M, M Block Market, Greater Kailash II, Greater Kailash, New Delhi, Delhi 110048, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.53415570000000000000",
-        "longitude": "77.24300939999999000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "499.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "unLecture",
-      "url": "https://urbanaut.app/partner/unlecture"
-    },
-    "url": "https://urbanaut.app/spot/a-privileged-minority-knanaya-christians-in-india",
-    "keywords": [
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
     "name": "Through the Symmetry Glass: Flip, Rotate, Repeat",
     "description": "About the LectureJoin us for a lecture that hands you a new pair of glasses:Once you learn to see symmetry, you cannot stop seeing it, in a moth's wings, a sari pallu, a window jali, a wallpaper border.Symmetry is the quiet architecture of things that are different yet somehow appear the same. It sits in flower petals and decorative motifs, in the patterns along a border, in art that has nothing to do with mathematics until you look twice.Professor Geetha Venkataraman will take us into that hidden space. We'll delve into strip patterns with names like spinning sidle, hop, step and jump, and lose ourselves in the lattices that hold up wallpaper. Come prepared to fold, flip, rotate and repeat \u2014 this one has you making symmetries, not just looking at them.The session explores:Where symmetry hides in plain sight: moth wings, petals, motifs, sari pallus, borders and jalisStrip patterns, and the delightful names mathematicians have given themThe lattices underneath wallpaper patternsA hands-on turn: fold, flip, rotate and repeat to make symmetries of your ownAbout the SpeakerGeetha Venkataraman is a professor of mathematics at Dr B. R. Ambedkar University Delhi, and taught at St. Stephen's College, University of Delhi for nearly two decades before that. Her PhD, from the University of Oxford, was on the enumeration of finite groups. She is deeply invested in popularising mathematics, in mathematics education, and in questions of women in mathematics and women in academic leadership. Her earliest memory of mathematics, aged about four, is of writing zeros beautifully and consistently wrongly in a multiplication table.She co-authored the research monograph Enumeration of Finite Groups (Cambridge University Press, 2007), Learning Mathematics through Modelling and Simulation: An Investigative Approach (Universities Press, 2022), and Mathematics for Social Scientists: Learning Essential Foundational Skills (Routledge, 2024). She is a keen birdwatcher and bird photographer; one memorable trip involved standing on a jungle path at midnight with a friend, watching for vipers by mobile torchlight while the guide went off in search of a nightjar.About unLectureunLecture brings experts out of classrooms and into caf\u00e9s, bars and neighbourhood spaces across Delhi. Created by three friends from college who wanted learning to feel warm, social and alive \u2014 unLecture turns an otherwise ordinary evening into a conversation you may think about long after it ends.",
     "startDate": "2026-12-12T15:00:00+05:30",
@@ -507,41 +399,6 @@
       "url": "https://urbanaut.app/partner/unlecture"
     },
     "url": "https://urbanaut.app/spot/through-the-symmetry-glass-flip-rotate-repeat",
-    "keywords": [
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "What the Font! How letters are drawn",
-    "description": "How are letters drawn? How does a typeface go from a sketch to something you see on your screen every day? And who decides what makes a letter look the way it does?We rarely stop to think about the fonts we use and see every day. But behind every typeface is a world of drawing, design, experimentation and a whole lot of decisions.At our next Pint of View, we're taking a peek behind the curtain of typeface design with Manav Dhiman, type and graphic designer and founder of ManVsType.Based in New Delhi, Manav's practice explores how modern and inventive typography can refresh familiar forms. Through ManVsType, his design studio and type foundry, he has worked with clients including Apple, Samsung and Architectural Digest.In this session, Manav will take us into the world of letterforms \u2014 how letters are drawn, how fonts are built, what goes into designing a typeface and how everyday typography comes to life on our screens.And this isn't just about sitting back and listening. You'll also get a chance to pick up a pen and draw some weird and wonderful letters of your own!So come spend your Saturday afternoon exploring the art of letters, experimenting with type and enjoying a drink or two. You might never look at your everyday fonts quite the same way again.",
-    "startDate": "2026-12-12T16:00:00+05:30",
-    "endDate": "2026-12-12T18:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "32nd avenue, Sector 15 Part 2, Sector 15, Gurugram, Haryana 122001, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.46145160000000000000",
-        "longitude": "77.04983410000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "699.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Pint of View Delhi NCR",
-      "url": "https://urbanaut.app/partner/pint-of-view-delhi-ncr"
-    },
-    "url": "https://urbanaut.app/spot/what-the-font-how-letters-are-drawn",
     "keywords": [
       "URBANAUT"
     ]
@@ -1265,6 +1122,79 @@
   },
   {
     "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "GFT: December Edition in Vasant Vihar",
+    "description": "Grounds for Thought: Delhi, December 2026A Blue Tokai \u00d7 unLecture Series: Three evenings, Three very different conversations.Grounds for Thought brings researchers, scientists, and thinkers out of their institutions and into rooms full of curious people, where the conversation goes somewhere a classroom rarely does. This December in Delhi runs from superhero comics and myth to the minimum wage, from the psychology of financial decisions to the many Delhis that came before this one, closing out the year with a hard look at the cost of the IIT dream.10th December: Roma ChatterjiA Ramayana for the Dark Age of Kali: Superheroes, Science Fiction and Myth Epics and science fiction share a strange kinship: both hold a gap between when a story's events happen and when it's told \u2014 one set in a distant heroic past, the other in a dystopian future. Roma Chatterji, a retired professor of sociology from the Delhi School of Economics and now visiting faculty at Shiv Nadar University, traces how Indian writers have long used the figure of the avatar to collapse that distance, letting characters from the epics be reborn to finish what was left unfinished. This session reads Nagayana, an Indian superhero comic built on the Ramayana performance tradition, as the latest instance of a very old trick: making a living myth create new paths for itself.22nd December: Priyani Roy ChoudhuryThe Idea of Delhi: A Historical View Through the Arts With every shift in power, a new Delhi has risen on top of the old \u2014 Lalkot, Mehrauli, Shahjahanabad, Raisina Hill, New Delhi. Priyani Roy Choudhury, an independent scholar of Mughal art and architecture and former doctoral fellow at Berlin's Museum of Islamic Art, argues the city has always been as much an idea as a place, shaped by shifting dreams and the pursuit of power. Working through illustrated manuscripts, a medieval European atlas, early cinema, and even a Tintin comic, this session traces how Delhi was seen, desired, and remembered from its medieval Sultanate past through to the mid-twentieth century.",
+    "startDate": "2026-12-17T18:30:00+05:30",
+    "endDate": "2026-12-22T20:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "No 59, PVR Priya Complex, Basant Lok, Vasant Vihar, New Delhi, Delhi 110057, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.55737140000000000000",
+        "longitude": "77.16439730000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "16+",
+    "offers": {
+      "@type": "Offer",
+      "price": "300.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "unLecture",
+      "url": "https://urbanaut.app/partner/unlecture"
+    },
+    "url": "https://urbanaut.app/spot/gft-december-edition-in-vasant-vihar",
+    "keywords": [
+      "Workshop",
+      "Food & drink",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "Slow Burn - A 4 Course Drinking Experience",
+    "description": "Tucked into a corner of Lodhi Colony, The Love Hotel is Delhi's best-kept secret \u2014 a 20-seat cocktail room that takes its cues from the love hotels of Japan. It's intimate without being intense, flirtatious without trying too hard.Slow Burn is a four-course cocktail tasting built for this room \u2014 but where most tasting menus put food at the centre, here the cocktails play hero.It begins the second you walk in with a welcome shot. From there, four cocktails unfold in sequence \u2014 each its own chapter, drawn from the same five-taste philosophy that powers The Love Hotel's acclaimed program. Every pour lands with a course of tapas alongside it.An evening where the spirit leads, and the plate follows. And with only twenty seats, the room stays intimate & exclusive.",
+    "startDate": "2026-12-17T19:00:00+05:30",
+    "endDate": "2026-12-31T22:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Main Market, 28, Lodhi Rd, Block 13, Lodi Colony, New Delhi, Delhi, 110003, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.58474620000000000000",
+        "longitude": "77.22387390000002000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "16+",
+    "offers": {
+      "@type": "Offer",
+      "price": "3200.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "The Love Hotel",
+      "url": "https://urbanaut.app/partner/the-love-hotel"
+    },
+    "url": "https://urbanaut.app/spot/slow-burn-martini-cocktail-tasting-menu",
+    "keywords": [
+      "Food & drink",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "EducationEvent",
     "name": "Serenity Surrender Basic Healing Workshop",
     "description": "The Serenity Surrender Basic Healing Workshop is a 3 day Course which empowers individuals to unlock their potential and reclaim the Joy and Love of life through different levels of Energy Healing. This Workshop includes many activities, discussions and healings on:Tapping into the Higher Consciousness through the Clair SensesKarmic Patterns and RelationshipsAlignment of Energy CentresWhite Light MeditationHealing Through EmotionsDissolving unwanted Radiations and Negative EnergiesHealing Stress & Mental AgonyFinances and its role in LifeResolving Bodily AilmentsManifestation of DesiresMany more activities & DiscussionsThe Workshop enables the participants to live through a higher awareness and ability to resolve any situations in life.",
@@ -1716,7 +1646,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "Hunting The Mind Of A Killer",
-    "description": "HUNTING THE MIND OF A KILLERA Perfect Crime Doesn't Exist.An OutClass Bar Lecture with Gaurav GillWhat goes through the mind of someone who commits murder? Can a person's words reveal more than they intend to? Do seemingly insignificant behavioural changes hold clues? And can someone really commit the perfect crime?Every crime leaves behind more than physical evidence. There are statements to examine, behavioural patterns to understand, inconsistencies to question and psychological clues that may help investigators piece together what really happened.But finding those clues requires more than instinct. It requires understanding how the human mind works.Join Gaurav Gill, Consultant Psychologist, Body Language Expert and Statement Analyst, for an intriguing evening that takes you inside the psychology of criminal behaviour and the art of investigative analysis.Drawing on real-world investigative experience, forensic psychology and behavioural science, Gaurav will explore how professionals examine the minds, words and behaviour of individuals involved in criminal investigations.From understanding the psychology behind violent behaviour to analysing statements, recognising behavioural inconsistencies and examining the subtle ways people communicate, discover how investigators look beyond what is immediately visible.Because sometimes, the most revealing clues aren't found where you expect them.And perhaps, a perfect crime isn't as perfect as it seems.WHAT YOU'LL DISCOVER- Inside the Mind of a Killer: Explore the psychological factors, behavioural patterns and thought processes associated with violent and criminal behaviour.- The Psychology of Deception: Understand how investigators examine verbal and non-verbal behaviour when assessing potentially deceptive statements.- When Words Give You Away: Discover Statement Analysis and how language choices, distancing expressions, unnecessary details and inconsistencies can become important areas of investigation.- Reading Behaviour Under Pressure: Understand how stress, emotional responses and changes in behaviour are examined in investigative settings \u2014 without falling for popular body-language myths.- The Clues People Leave Behind: Explore how seemingly insignificant behavioural details, contradictions and psychological patterns can contribute to an investigation.WHO IS THIS FOR?The curious. The analytical. The people fascinated by the darker side of human psychology.Whether you're a true-crime enthusiast, a psychology student, a law or criminology student, a working professional, or simply someone intrigued by what makes people capable of extraordinary acts, this session will offer a fascinating new perspective.No prior knowledge of psychology or criminology is required. Just bring your curiosity.ABOUT YOUR SPEAKERGaurav Gill is a Consultant Psychologist, India's #1 Body Language Expert and Statement Analyst, with extensive experience working with law enforcement agencies, forensic professionals and academic institutions across India.He has trained over 100,000 students and law enforcement personnel and has conducted specialised sessions for organisations including Delhi Police Crime Branch AHTU, CISF, RPF, GRP and other police and investigative agencies.He has also delivered expert sessions at institutions including the National Forensic Sciences University and Rashtriya Raksha University.Featured on Raj Shamani's Figuring Out podcast, Gaurav brings together behavioural science, forensic psychology and real-world investigative experience to make the complexities of human behaviour accessible and fascinating.THEOUTCLASS EXPERIENCEWe believe the best conversations don't always happen in classrooms.TheOutClass brings powerful ideas and fascinating people into bars and caf\u00e9s, creating a space where you can enjoy a drink, discover something unexpected and leave with more to think about \u2014 and talk about.Come for the drink. Stay for the thought.",
+    "description": "HUNTING THE MIND OF A KILLERA Perfect Crime Doesn't Exist.An OutClass Bar Lecture with Gaurav Gill - As featured 2 times on Raj Shamani's Figuring Out podcast.\u00a0What goes through the mind of someone who commits murder? Can a person's words reveal more than they intend to? Do seemingly insignificant behavioural changes hold clues? And can someone really commit the perfect crime?Every crime leaves behind more than physical evidence. There are statements to examine, behavioural patterns to understand, inconsistencies to question and psychological clues that may help investigators piece together what really happened.But finding those clues requires more than instinct. It requires understanding how the human mind works.Join Gaurav Gill, Consultant Psychologist, Body Language Expert and Statement Analyst, for an intriguing evening that takes you inside the psychology of criminal behaviour and the art of investigative analysis.Drawing on real-world investigative experience, forensic psychology and behavioural science, Gaurav will explore how professionals examine the minds, words and behaviour of individuals involved in criminal investigations.From understanding the psychology behind violent behaviour to analysing statements, recognising behavioural inconsistencies and examining the subtle ways people communicate, discover how investigators look beyond what is immediately visible.Because sometimes, the most revealing clues aren't found where you expect them.And perhaps, a perfect crime isn't as perfect as it seems.WHAT YOU'LL DISCOVER- Inside the Mind of a Killer: Explore the psychological factors, behavioural patterns and thought processes associated with violent and criminal behaviour.- The Psychology of Deception: Understand how investigators examine verbal and non-verbal behaviour when assessing potentially deceptive statements.- When Words Give You Away: Discover Statement Analysis and how language choices, distancing expressions, unnecessary details and inconsistencies can become important areas of investigation.- Reading Behaviour Under Pressure: Understand how stress, emotional responses and changes in behaviour are examined in investigative settings \u2014 without falling for popular body-language myths.- The Clues People Leave Behind: Explore how seemingly insignificant behavioural details, contradictions and psychological patterns can contribute to an investigation.WHO IS THIS FOR?The curious. The analytical. The people fascinated by the darker side of human psychology.Whether you're a true-crime enthusiast, a psychology student, a law or criminology student, a working professional, or simply someone intrigued by what makes people capable of extraordinary acts, this session will offer a fascinating new perspective.No prior knowledge of psychology or criminology is required. Just bring your curiosity.ABOUT YOUR SPEAKERGaurav Gill is a Consultant Psychologist, India's #1 Body Language Expert and Statement Analyst, with extensive experience working with law enforcement agencies, forensic professionals and academic institutions across India.He has trained over 100,000 students and law enforcement personnel and has conducted specialised sessions for organisations including Delhi Police Crime Branch AHTU, CISF, RPF, GRP and other police and investigative agencies.He has also delivered expert sessions at institutions including the National Forensic Sciences University and Rashtriya Raksha University.Featured on Raj Shamani's Figuring Out podcast TWICE, Gaurav brings together behavioural science, forensic psychology and real-world investigative experience to make the complexities of human behaviour accessible and fascinating.THEOUTCLASS EXPERIENCEWe believe the best conversations don't always happen in classrooms.TheOutClass brings powerful ideas and fascinating people into bars and caf\u00e9s, creating a space where you can enjoy a drink, discover something unexpected and leave with more to think about \u2014 and talk about.Come for the drink. Stay for the thought.",
     "startDate": "2026-12-20T16:00:00+05:30",
     "endDate": "2026-12-20T18:00:00+05:30",
     "location": {
