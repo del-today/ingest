@@ -1,57 +1,6 @@
 [
   {
     "@type": "ScreeningEvent",
-    "name": "Angst(1983)",
-    "url": "https://fillum.in/screening/6813",
-    "startDate": "2026-12-12T12:00:00+05:30",
-    "endDate": "2026-12-12T12:00:00+05:30",
-    "description": "A killer is released from prison and breaks into a remote home to kill a woman, her handicapped son and her pretty daughter.",
-    "location": {
-      "@type": "Place",
-      "name": "Jangpura",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Out of Sequence"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
-    "name": "Wolf's Hole(1987)",
-    "url": "https://fillum.in/screening/6814",
-    "startDate": "2026-12-12T14:00:00+05:30",
-    "endDate": "2026-12-12T14:00:00+05:30",
-    "description": "Eleven disparate adolescents, gathered for a skiing camp at an isolated winter resort, find themselves preyed upon and set against one another by their three mysterious instructors.",
-    "location": {
-      "@type": "Place",
-      "name": "Jangpura",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Out of Sequence"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
-    "name": "Amen.(2002)",
-    "url": "https://fillum.in/screening/6818",
-    "startDate": "2026-12-12T14:00:00+05:30",
-    "endDate": "2026-12-12T14:00:00+05:30",
-    "description": "Organized by Progressive Artists' League. Post Screening Discussion.Screening will be followed by a Reading and Discussion Session on - 'A Necessary Observation on the Struggle Against Barbarism' ..more",
-    "location": {
-      "@type": "Place",
-      "name": "Studio Montage, Sukhdev Vihar",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Studio Montage"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
     "name": "Let the Right One In(2008)",
     "url": "https://fillum.in/screening/6815",
     "startDate": "2026-12-12T16:00:00+05:30",
@@ -86,7 +35,7 @@
   },
   {
     "@type": "ScreeningEvent",
-    "name": "Cinergy Expressions: A LIVE Open Air Experience",
+    "name": "Cinergy Expressions",
     "url": "https://fillum.in/event/6822",
     "startDate": "2026-12-12T17:00:00+05:30",
     "endDate": "2026-12-12T17:00:00+05:30",
@@ -99,6 +48,91 @@
     "organizer": {
       "@type": "Organization",
       "name": "Cinergy Club"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "A Tale of Two Sisters(2003)",
+    "url": "https://fillum.in/screening/6816",
+    "startDate": "2026-12-12T18:00:00+05:30",
+    "endDate": "2026-12-12T18:00:00+05:30",
+    "description": "Two sisters return home after a stay in a mental institution, only to face disturbing events and a strained relationship with their stepmother. As eerie occurrences unfold, dark family secrets begin..more",
+    "location": {
+      "@type": "Place",
+      "name": "Jangpura",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Out of Sequence"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Pulse(2001)",
+    "url": "https://fillum.in/screening/6817",
+    "startDate": "2026-12-12T20:00:00+05:30",
+    "endDate": "2026-12-12T20:00:00+05:30",
+    "description": "Directed by Kiyoshi Kurosawa, known for his breakthrough feature 'Cure (1997)'.In the immense city of Tokyo, the darkness of the afterlife lures some of its inhabitants desperately trying to esc..more",
+    "location": {
+      "@type": "Place",
+      "name": "Jangpura",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Out of Sequence"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Satantango(1994)",
+    "url": "https://fillum.in/screening/6530",
+    "startDate": "2026-12-13T12:00:00+05:30",
+    "endDate": "2026-12-13T12:00:00+05:30",
+    "description": "B\u00e9la Tarr\u2019s 1994 masterpiece immerses viewers in the darkest, dankest, grimmest and most godforsaken of worlds \u2014 a derelict Hungarian village, its inhabitants adrift after the fall of Communism..more",
+    "location": {
+      "@type": "Place",
+      "name": "Mool, South Ex II",
+      "address": "South Ex II, New Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Out of Sequence"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Shankar's Fairies(2021)",
+    "url": "https://fillum.in/screening/6826",
+    "startDate": "2026-12-14T18:00:00+05:30",
+    "endDate": "2026-12-14T18:00:00+05:30",
+    "description": "Free entry.",
+    "location": {
+      "@type": "Place",
+      "name": "C. D. Deshmukh Auditorium, India International Centre",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "India International Centre"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Someplace Else - A series of films on Pastoralism",
+    "url": "https://fillum.in/event/6831",
+    "startDate": "2026-12-19T11:00:00+05:30",
+    "endDate": "2026-12-19T11:00:00+05:30",
+    "description": "Free entry.\u00b7 Shepherdess of the Glaciers (Stanzin Dorjai Gya, Christiane Mordelet)\u00b7 RolGol (Karan Worah)\u00b7 Between Herd & Horizon (Jaideep Singh Kanyal, Namgyal Tsering)\u00b7 Nomads Under t..more",
+    "location": {
+      "@type": "Place",
+      "name": "IIC Annexe - Lecture Room 1",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "India International Centre"
     }
   }
 ]

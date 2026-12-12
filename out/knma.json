@@ -1,5 +1,25 @@
 [
   {
+    "@type": "EducationEvent",
+    "name": "KNMA Art Hours",
+    "url": "https://www.knma.org/whats-on/workshops/knma-art-hours/",
+    "startDate": "2026-06-17T10:00:00+05:30",
+    "endDate": "2026-12-19T18:00:00+05:30",
+    "description": "Art Hours",
+    "location": {
+      "@type": "Place",
+      "name": "UTSAV The Square, GMR Aerocity",
+      "address": "New Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Kiran Nadar Museum of Art"
+    },
+    "keywords": [
+      "KNMA"
+    ]
+  },
+  {
     "@type": "ExhibitionEvent",
     "name": "In-Rhythm",
     "url": "https://www.knma.org/whats-on/exhibitions/bice-lazzari-and-nasreen-mohamedi-in-rhythm/",
@@ -141,46 +161,6 @@
   },
   {
     "@type": "EducationEvent",
-    "name": "KNMA Art Hours at India Biennale",
-    "url": "https://www.knma.org/whats-on/workshops/knma-art-hours-at-india-biennale/",
-    "startDate": "2026-12-12T10:00:00+05:30",
-    "endDate": "2026-12-12T10:00:00+05:30",
-    "description": "",
-    "location": {
-      "@type": "Place",
-      "name": "Purana Qila",
-      "address": "New Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Kiran Nadar Museum of Art"
-    },
-    "keywords": [
-      "KNMA"
-    ]
-  },
-  {
-    "@type": "EducationEvent",
-    "name": "Material-landscapes",
-    "url": "https://www.knma.org/whats-on/workshops/material-landscapes/",
-    "startDate": "2026-12-12T10:00:00+05:30",
-    "endDate": "2026-12-12T10:00:00+05:30",
-    "description": "Artist in Me",
-    "location": {
-      "@type": "Place",
-      "name": "KNMA, New Delhi",
-      "address": "New Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Kiran Nadar Museum of Art"
-    },
-    "keywords": [
-      "KNMA"
-    ]
-  },
-  {
-    "@type": "EducationEvent",
     "name": "Critical Material",
     "url": "https://www.knma.org/whats-on/workshops/critical-material-2/",
     "startDate": "2026-12-12T10:00:00+05:30",
@@ -189,6 +169,26 @@
     "location": {
       "@type": "Place",
       "name": "KNMA, New Delhi",
+      "address": "New Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Kiran Nadar Museum of Art"
+    },
+    "keywords": [
+      "KNMA"
+    ]
+  },
+  {
+    "@type": "EducationEvent",
+    "name": "KNMA Art Hours at India Biennale",
+    "url": "https://www.knma.org/whats-on/workshops/knma-art-hours-at-india-biennale/",
+    "startDate": "2026-12-12T10:00:00+05:30",
+    "endDate": "2026-12-19T18:00:00+05:30",
+    "description": "",
+    "location": {
+      "@type": "Place",
+      "name": "Purana Qila",
       "address": "New Delhi"
     },
     "organizer": {
@@ -240,9 +240,49 @@
     ]
   },
   {
+    "@type": "Event",
+    "name": "Ornithosonics",
+    "url": "https://www.knma.org/whats-on/events/ornithosonics/",
+    "startDate": "2026-12-16T10:00:00+05:30",
+    "endDate": "2026-12-16T10:00:00+05:30",
+    "description": "",
+    "location": {
+      "@type": "Place",
+      "name": "KNMA, New Delhi",
+      "address": "New Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Kiran Nadar Museum of Art"
+    },
+    "keywords": [
+      "KNMA"
+    ]
+  },
+  {
     "@type": "EducationEvent",
     "name": "Sound + Vibration, Movement + Emptiness",
     "url": "https://www.knma.org/whats-on/talks/sound-vibration-movement-emptiness/",
+    "startDate": "2026-12-17T10:00:00+05:30",
+    "endDate": "2026-12-17T10:00:00+05:30",
+    "description": "",
+    "location": {
+      "@type": "Place",
+      "name": "KNMA, New Delhi",
+      "address": "New Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Kiran Nadar Museum of Art"
+    },
+    "keywords": [
+      "KNMA"
+    ]
+  },
+  {
+    "@type": "Event",
+    "name": "Manufacturing Nature",
+    "url": "https://www.knma.org/whats-on/events/manufacturing-nature/",
     "startDate": "2026-12-17T10:00:00+05:30",
     "endDate": "2026-12-17T10:00:00+05:30",
     "description": "",
@@ -285,6 +325,46 @@
     "url": "https://www.knma.org/whats-on/talks/on-plants-landscapes-and-coexistence/",
     "startDate": "2026-12-19T10:00:00+05:30",
     "endDate": "2026-12-19T10:00:00+05:30",
+    "description": "",
+    "location": {
+      "@type": "Place",
+      "name": "KNMA, New Delhi",
+      "address": "New Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Kiran Nadar Museum of Art"
+    },
+    "keywords": [
+      "KNMA"
+    ]
+  },
+  {
+    "@type": "EducationEvent",
+    "name": "A Garden of Other Stories",
+    "url": "https://www.knma.org/whats-on/talks/a-garden-of-other-stories/",
+    "startDate": "2026-12-20T10:00:00+05:30",
+    "endDate": "2026-12-20T10:00:00+05:30",
+    "description": "",
+    "location": {
+      "@type": "Place",
+      "name": "KNMA, New Delhi",
+      "address": "New Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Kiran Nadar Museum of Art"
+    },
+    "keywords": [
+      "KNMA"
+    ]
+  },
+  {
+    "@type": "EducationEvent",
+    "name": "Jewish Women Artists in India",
+    "url": "https://www.knma.org/whats-on/talks/jewish-women-artists-in-india/",
+    "startDate": "2026-12-22T10:00:00+05:30",
+    "endDate": "2026-12-22T10:00:00+05:30",
     "description": "",
     "location": {
       "@type": "Place",
