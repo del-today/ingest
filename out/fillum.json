@@ -1,23 +1,6 @@
 [
   {
     "@type": "ScreeningEvent",
-    "name": "Satantango(1994)",
-    "url": "https://fillum.in/screening/6530",
-    "startDate": "2026-12-13T12:00:00+05:30",
-    "endDate": "2026-12-13T12:00:00+05:30",
-    "description": "B\u00e9la Tarr\u2019s 1994 masterpiece immerses viewers in the darkest, dankest, grimmest and most godforsaken of worlds \u2014 a derelict Hungarian village, its inhabitants adrift after the fall of Communism..more",
-    "location": {
-      "@type": "Place",
-      "name": "Mool, South Ex II",
-      "address": "South Ex II, New Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Out of Sequence"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
     "name": "Shankar's Fairies(2021)",
     "url": "https://fillum.in/screening/6826",
     "startDate": "2026-12-14T18:00:00+05:30",
@@ -48,6 +31,108 @@
     "organizer": {
       "@type": "Organization",
       "name": "India International Centre"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles(1975)",
+    "url": "https://fillum.in/screening/6676",
+    "startDate": "2026-12-19T12:00:00+05:30",
+    "endDate": "2026-12-19T12:00:00+05:30",
+    "description": "A singular work in film history, Chantal Akerman\u2019s Jeanne Dielman meticulously details, with a sense of impending doom, the daily routine of a middle-aged widow, whose chores include making the be..more",
+    "location": {
+      "@type": "Place",
+      "name": "mool, south ex II",
+      "address": "South Ex II, New Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Out of Sequence"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Under the Open Sky(2025)",
+    "url": "https://fillum.in/screening/6832",
+    "startDate": "2026-12-20T18:30:00+05:30",
+    "endDate": "2026-12-20T18:30:00+05:30",
+    "description": "Free entry.",
+    "location": {
+      "@type": "Place",
+      "name": "IIC Annexe - Lecture Room 1",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "India International Centre"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Fantastic Voyage(1966)",
+    "url": "https://fillum.in/screening/6828",
+    "startDate": "2026-12-24T18:00:00+05:30",
+    "endDate": "2026-12-24T18:00:00+05:30",
+    "description": "Free entry.",
+    "location": {
+      "@type": "Place",
+      "name": "IIC Annexe - Lecture Room 1",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "India International Centre"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Fitzcarraldo(1982)",
+    "url": "https://fillum.in/screening/6801",
+    "startDate": "2027-01-29T18:00:00+05:30",
+    "endDate": "2027-01-29T18:00:00+05:30",
+    "description": "Registration requirement yet to be out. As part of Werner Herzog retrospective. Followed by Q&A.",
+    "location": {
+      "@type": "Place",
+      "name": "PVR Plaza, CP",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Film Heritage Foundation"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Aguirre, the Wrath of God(1972)",
+    "url": "https://fillum.in/screening/6802",
+    "startDate": "2027-01-30T13:00:00+05:30",
+    "endDate": "2027-01-30T13:00:00+05:30",
+    "description": "As part of Werner Herzog retrospective.",
+    "location": {
+      "@type": "Place",
+      "name": "India Habitat Centre",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Film Heritage Foundation"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Into the Abyss(2011)",
+    "url": "https://fillum.in/screening/6803",
+    "startDate": "2027-01-30T16:00:00+05:30",
+    "endDate": "2027-01-30T16:00:00+05:30",
+    "description": "As part of Werner Herzog retrospective.",
+    "location": {
+      "@type": "Place",
+      "name": "India Habitat Centre",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Film Heritage Foundation"
     }
   }
 ]

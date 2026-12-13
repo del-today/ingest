@@ -1,44 +1,6 @@
 [
   {
     "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Havelis & Nashta: A Chandni Chowk Morning",
-    "description": "Step into the timeless lanes of Shahjahanabad on a heritage breakfast walk through the hidden havelis of Old Delhi. Discover the architectural beauty of traditional mansions, ornate doorways, carved balconies and quiet courtyards while uncovering stories of merchant families, age-old traditions and everyday life in the walled city.We\u2019ll wander through historic lanes, explore the fascinating world of haveli architecture.And what better way to end the morning than with a delicious traditional Old Delhi breakfast? Join us for a walk that brings together heritage, architecture, local stories and the flavours of Chandni Chowk.Come curious, bring your appetite, and experience Old Delhi beyond its crowded streets!",
-    "startDate": "2026-12-13T08:30:00+05:30",
-    "endDate": "2026-12-13T10:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "M64M+92V, Chandni Chowk Rd, Old Delhi, Maliwara, Chatta Pratap, Chandni Chowk, New Delhi, Delhi, 110006, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.65598780000000000000",
-        "longitude": "77.23256140000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "500.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Riwayat Walks",
-      "url": "https://urbanaut.app/partner/riwayatwalks"
-    },
-    "url": "https://urbanaut.app/spot/chandnichowk",
-    "keywords": [
-      "Walking Tour",
-      "History & heritage",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "Event",
     "name": "Dakshin - Exhibition Preview",
     "description": "Artisera invites you to Dakshin, an exhibition bringing together the works of three senior artists: G. Subramanian, Gurudas Shenoy, and Laxman Aelay.The exhibition opens on Fri, 11 Dec 2026, from 5 PM to 9 PM and will remain on view until 16 Dec, from 11 AM to 7 PM, at the Visual Arts Gallery, India Habitat Centre, New Delhi.",
@@ -69,157 +31,6 @@
     },
     "url": "https://urbanaut.app/spot/dakshin-exhibition-preview-at-visual-arts-galler",
     "keywords": [
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "EducationEvent",
-    "name": "Graffiti Workshop At Lodhi Art District",
-    "description": "Step into India\u2019s most iconic and first open-air art district and explore the world of graffiti with professional graffiti artist - Byska. This hands-on workshop introduces you to the basics of graffiti lettering, composition, and spray techniques, while sharing the culture and stories behind street art. Create your own piece, learn safely and responsibly, and take home a deeper connection to the walls of Lodhi Art District.The workshop fee will cover all the materials",
-    "startDate": "2026-12-13T11:00:00+05:30",
-    "endDate": "2026-12-13T13:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "18, Lodhi Rd, Gokalpuri, Institutional Area, Lodi Colony, New Delhi, Delhi 110003, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.58536280000000000000",
-        "longitude": "77.22333490000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "750.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "St+art India",
-      "url": "https://urbanaut.app/partner/startindia"
-    },
-    "url": "https://urbanaut.app/spot/graffiti-workshop-at-lodhi-art-district-18629",
-    "keywords": [
-      "Workshop",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "EducationEvent",
-    "name": "Hot Girls Christmas Day out",
-    "description": "Let's celebrate Christmas, the SWAG-way at REPPP, Mehrauli, We're starting the day with some light pickleball, followed by a yoga session to stretch and unwind. After that, it's time to grab some good food and drinks, and enjoy the Christmas carnival with fun activities.Here's the plan:We start with 1 hour light Pickleball session1 hour Yoga session to stretch and unwindOne Food and drink on the house One Christmas carnival activity of your choice (you can purchase access to more activities on ground)No need to carry your mats!(Come dressed in whatever you're comfortable in- since it's a Christmas carnival, you can also bring a change of clothes if you'd like dress up later) The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
-    "startDate": "2026-12-13T11:30:00+05:30",
-    "endDate": "2026-12-13T14:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "near Qutab Minar Metro Station, Aam Bagh, Ladha Sarai Village, Mehrauli, New Delhi, Delhi 110030, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.51514850000000000000",
-        "longitude": "77.18640390000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "450.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Sweat Like a Girl",
-      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
-    },
-    "url": "https://urbanaut.app/spot/swag117",
-    "keywords": [
-      "Leisure",
-      "Wellness",
-      "Workshop",
-      "Active",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "EducationEvent",
-    "name": "Make your own Wooden piece",
-    "description": "First of it's kind in Delhi-NCRStep into our workshop and experience the joy of building something with your own hands. Woodling Wooden Workshops are designed to bring people together through creativity, craftsmanship, and meaningful experiences.Our Make & Take Workshop is a hands-on experience where you get to design, craft, and take home your very own wooden creation. Guided by experts from a legacy timber background, you\u2019ll work with real tools and high-quality wood in a safe, beginner-friendly environment. Beyond just creating something tangible, woodworking offers a deeply calming and rewarding experience. It helps improve focus, boosts creativity, reduces stress, and gives a sense of accomplishment that\u2019s hard to match. Whether you\u2019re looking for a mindful break, a fun activity, or a new hobby, this workshop lets you slow down, work with your hands, and reconnect with the joy of making something from scratch.We are pioneers in the timber industry, operating since 1991. Based in Faridabad\u2014at the heart of the timber market\u2014we are proud to be one of the largest and most established names in the region.What you can make in our 3 hour workshop-Hand-carved wooden spoonTea light candle holderWooden coasters (set of 2)Mini desk organiserPhoto frameKey holder / wall hooksSmall trinket traySmall Book shelfHand carvingAnd many many more!Whether you join us with friends, as a couple, with your team, or even solo, you will leave with a product you made yourself and a deeper appreciation for the craft behind it.Perfect for creative weekends, Birthday parties, group outings, team bonding, or simply trying something new.Come build. Create. Take home more than just a product. \ud83e\udeb5\u2728",
-    "startDate": "2026-12-13T12:00:00+05:30",
-    "endDate": "2026-12-13T15:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "2M, 33, Shahid Bhagat Singh Marg, Block M, New Industrial Twp 2, New Industrial Township, Faridabad, Haryana 121001, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.38989450000000000000",
-        "longitude": "77.28521040000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": "2478.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Woodling",
-      "url": "https://urbanaut.app/partner/woodling"
-    },
-    "url": "https://urbanaut.app/spot/woodworkingworkshopbywoodling",
-    "keywords": [
-      "Local",
-      "Premium",
-      "Workshop",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "The Downstairs x GL: Dilli Ki Sardi",
-    "description": "Dilli Ki Sardi, a supper club, because baby it's cold outside.A long winter brunch around an intimate table of strangers. chef jay runs the kitchen. namann runs the room. praapti runs the game.Course after course of what Delhi craves when the cold sets in. drinks poured between plates. a hand of cards dealt at the table, because the fastest way to know someone is to try and beat them.No phones at the table. you arrive alone, you leave with numbers saved.menu drops wednesday 9 december.Gully Labs brings the room. The Downstairs brings the table.",
-    "startDate": "2026-12-13T12:01:00+05:30",
-    "endDate": "2026-12-13T15:33:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Local Shopping Center, 14, Panchsheel Park North, Panchsheel Park, New Delhi, Delhi 110017, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.54778550000000000000",
-        "longitude": "77.21136729999999000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "16+",
-    "offers": {
-      "@type": "Offer",
-      "price": "4720.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Gully Labs",
-      "url": "https://urbanaut.app/partner/baithak"
-    },
-    "url": "https://urbanaut.app/spot/dillikisardi",
-    "keywords": [
-      "Food & drink",
       "Art & culture",
       "URBANAUT"
     ]
@@ -264,44 +75,6 @@
   {
     "@context": "https://schema.org",
     "@type": "EducationEvent",
-    "name": "Spoon carving workshop",
-    "description": "Spoon Carving WorkshopA few hours of slowing down, working with wood and making something by hand.Date: 13 December \u2028Time: 2:00\u20136:00 PM\u2028Venue: Silver Oak Farms, Ghitorni\u2028Fee: \u20b94,000 per person (all materials included)What's included:* No prior experience needed* All carving tools and materials provided* Tea, coffee and light refreshments* Your very own hand-carved wooden spoon to take homeLimited spots available.DM for details and to reserve your spot.",
-    "startDate": "2026-12-13T14:00:00+05:30",
-    "endDate": "2026-12-13T18:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Ghitorni, New Delhi, Delhi, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.49644130000000000000",
-        "longitude": "77.13938720000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "4000.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Ki.ato",
-      "url": "https://urbanaut.app/partner/ki-ato"
-    },
-    "url": "https://urbanaut.app/spot/spoon-carving-workshop",
-    "keywords": [
-      "Workshop",
-      "Eco Friendly",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "EducationEvent",
     "name": "Year Recap Journal 2026",
     "description": "Before the year rushes past, take a moment to pause, reflect, and celebrate everything it held.Join us for a cozy Year Recap Journal experience where you\u2019ll creatively look back at your year - the big moments, little wins, lessons, people, places, feelings, and everything in between.This isn\u2019t about writing the \u201cperfect\u201d journal. It\u2019s about creating a personal snapshot of your year, your way.What to Bring:Bring along your favourite printed photos from the year -moments, people, places, memories, silly pictures, screenshots-turned-prints\u2026 anything you\u2019d love to include in your journal!Want us to print your photos for you?No worries! You can simply fill out the photo printing form shared with your booking, and we\u2019ll take care of the printing for you.Photo printing is an optional add-on and is not included in the ticket price.",
     "startDate": "2026-12-13T15:00:00+05:30",
@@ -333,155 +106,6 @@
     "keywords": [
       "Workshop",
       "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "The Secret History of Indian Hustle",
-    "description": "About the LectureLong before Zomato and Zerodha, who was building India's wealth, and how?Indian entrepreneurship is strangely under-represented in the mainstream story. Startup India and the unicorns tipped the balance a little, but this history runs for centuries before the Z brothers became household names. Indian traders and business families were devising financial instruments, credit systems, accounting methods and contract management long before any of it was written up in a Harvard case study.Most of us know almost none of this. And many of the communities that built it have since faded into obscurity, with plenty of stories about a glorious past and rarely a shared plan for the future. Dr Nihar Amoncar digs into what made them formidable, what they invented, and what happened to that edge.The session explores:What made India's traditional business communities so successfulThe innovations in business and finance behind the wealth of the Jagat Seths, the Birlas and everyone after themMarwari social and cultural systems, and how they shaped entrepreneurial behaviour individually and collectivelyAbout the SpeakerDr Nihar Amoncar is Pro Vice Chancellor at IILM University and Director of the IILM School of Management. He completed his PhD in Family Business Strategy on a full scholarship at the University of South Wales, and has won several international awards for his research on traditional business communities, including the Best Paper Award at the Academy of Marketing. He is a Fellow of Higher Education (UK), serves on the board of the Academy of Marketing's Special Interest Group on Entrepreneurship and Marketing, and is the Asia representative of GRCME (USA).About unLectureunLecture brings experts out of classrooms and into caf\u00e9s, bars and neighbourhood spaces across Delhi. Created by three friends from college who wanted learning to feel warm, social and alive \u2014 unLecture turns an otherwise ordinary evening into a conversation you may think about long after it ends.",
-    "startDate": "2026-12-13T16:00:00+05:30",
-    "endDate": "2026-12-13T18:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Panchshila Park, 61/7, Panchshila Park, Block C, Panchsheel Park South, Malviya Nagar, New Delhi, Delhi 110017, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.53946110000000000000",
-        "longitude": "77.21371580000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "499.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "unLecture",
-      "url": "https://urbanaut.app/partner/unlecture"
-    },
-    "url": "https://urbanaut.app/spot/the-secret-history-of-indian-hustle",
-    "keywords": [
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "National Museum (Indus Valley Civilisation)",
-    "description": "Step into the fascinating world of the Indus Valley Civilization at the iconic National Museum and uncover the mysteries of one of the world\u2019s oldest urban cultures. From advanced city planning and drainage systems to intricate seals, jewellery, pottery, and trade networks, this walk takes you deep into the lives of a civilization that flourished over 4,500 years ago.Explore the stories hidden behind ancient artefacts, decode symbols that still remain unsolved, and discover how the people of Harappa and Mohenjo-Daro were far ahead of their time. Whether you\u2019re a history enthusiast, a curious explorer, or someone who simply loves untold stories, this immersive museum experience promises a journey through India\u2019s remarkable ancient past.Join us as history comes alive \u2014 one artefact, one mystery, and one story at a time.",
-    "startDate": "2026-12-13T16:00:00+05:30",
-    "endDate": "2026-12-13T17:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Janpath Rd, Central Secretariat, Kartavya Path, New Delhi, Delhi 110011, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.61183900000000000000",
-        "longitude": "77.21829500000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": "700.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Enroute Indian History",
-      "url": "https://urbanaut.app/partner/enrouteindianhistory"
-    },
-    "url": "https://urbanaut.app/spot/national-museum-indus-valley-civilisation",
-    "keywords": [
-      "History & heritage",
-      "Guided tour",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Baddy with Baddies | Saket",
-    "description": "SWAG Baddy with Baddies is a women-only, badminton meet-up.It is the perfect weekend plan, with some badminton rallies, quick sets of both doubles and singles followed by a coffee and chit chat with the group! This can be the perfect catch-up date for you and your best friend or just the place to meet new friends if you are coming solo!The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
-    "startDate": "2026-12-13T17:00:00+05:30",
-    "endDate": "2026-12-13T18:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "inside NEW GREEN FIELD SCHOOL, behind PVR Anupam Saket, Ashok Vihar, Saket, New Delhi, Delhi 110017, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.52371090000000000000",
-        "longitude": "77.20874630000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "25+",
-    "offers": {
-      "@type": "Offer",
-      "price": "295.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Sweat Like a Girl",
-      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
-    },
-    "url": "https://urbanaut.app/spot/swag115",
-    "keywords": [
-      "Leisure",
-      "Wellness",
-      "Active",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Cricket with SWAG | Saket",
-    "description": "SWAG Cricket is a women-only, beginner friendly meet-up.It is the perfect Sunday game, with 8 over matches, some brilliant catches, followed by a coffee and chit chat at the with the girls! It can be the perfect catch-up date for you and your best friend or just the place to meet new friends if you are coming solo!The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
-    "startDate": "2026-12-13T17:00:00+05:30",
-    "endDate": "2026-12-13T18:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "inside NEW GREEN FIELD SCHOOL, behind PVR Anupam Saket, Ashok Vihar, Saket, New Delhi, Delhi 110017, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.52371090000000000000",
-        "longitude": "77.20874630000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "359.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Sweat Like a Girl",
-      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
-    },
-    "url": "https://urbanaut.app/spot/swag114",
-    "keywords": [
-      "Leisure",
-      "Wellness",
-      "Active",
       "URBANAUT"
     ]
   },
@@ -1176,7 +800,7 @@
     "typicalAgeRange": "16+",
     "offers": {
       "@type": "Offer",
-      "price": "2000.00",
+      "price": "1499.00",
       "priceCurrency": "INR",
       "availability": "LimitedAvailability"
     },
@@ -1904,6 +1528,45 @@
     "keywords": [
       "Live GIG",
       "Local",
+      "Food & drink",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "Sunehre Nagme",
+    "description": "Sunehre NagmeKiran Narula, along with Divyanshu, Atif and Krishna, brings you an evening of old Hindi classics and timeless melodies, with beautiful Indian instrumentation.Think songs we\u2019ve grown up listening to, melodies we know by heart, and music we can all sing along to. Everything the soul needs on a cold winter evening in Delhi :)A little nostalgia, a lot of music, and a sukoon bhari shaam!",
+    "startDate": "2027-01-10T18:30:00+05:30",
+    "endDate": "2027-01-10T20:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "M9, Level, block market, 2, M, M Block Market, Greater Kailash II, Greater Kailash, New Delhi, Delhi 110048, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.53415570000000000000",
+        "longitude": "77.24300939999999000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "499.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Depot48",
+      "url": "https://urbanaut.app/partner/depot48"
+    },
+    "url": "https://urbanaut.app/spot/sunehre-nagme",
+    "keywords": [
+      "Live GIG",
+      "Local",
+      "Music",
       "Food & drink",
       "URBANAUT"
     ]
