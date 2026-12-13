@@ -200,26 +200,6 @@
     ]
   },
   {
-    "@type": "MusicEvent",
-    "name": "Wintertide",
-    "url": "https://www.knma.org/whats-on/events/wintertide/",
-    "startDate": "2026-12-13T10:00:00+05:30",
-    "endDate": "2026-12-13T10:00:00+05:30",
-    "description": "Music",
-    "location": {
-      "@type": "Place",
-      "name": "KNMA, New Delhi",
-      "address": "New Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Kiran Nadar Museum of Art"
-    },
-    "keywords": [
-      "KNMA"
-    ]
-  },
-  {
     "@type": "Event",
     "name": "And Still, the Earth Remains",
     "url": "https://www.knma.org/whats-on/events/and-still-the-earth-remains/",

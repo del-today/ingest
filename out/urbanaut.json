@@ -1,342 +1,6 @@
 [
   {
     "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Dakshin - Exhibition Preview",
-    "description": "Artisera invites you to Dakshin, an exhibition bringing together the works of three senior artists: G. Subramanian, Gurudas Shenoy, and Laxman Aelay.The exhibition opens on Fri, 11 Dec 2026, from 5 PM to 9 PM and will remain on view until 16 Dec, from 11 AM to 7 PM, at the Visual Arts Gallery, India Habitat Centre, New Delhi.",
-    "startDate": "2026-12-12T11:00:00+05:30",
-    "endDate": "2026-12-16T19:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "New, Lodhi Rd, Institutional Area, Lodi Colony, New Delhi, Delhi 110003, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.58950500000000000000",
-        "longitude": "77.22475800000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": "0.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Artisera",
-      "url": "https://urbanaut.app/partner/artisera"
-    },
-    "url": "https://urbanaut.app/spot/dakshin-exhibition-preview-at-visual-arts-galler",
-    "keywords": [
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "The Winter Supperclub by Rosei Ghara",
-    "description": "The Winter Supperclub by Rosei GharaThere is something particularly comforting about winters in Odisha, kitchens filled with the aroma of freshly made pithas, seasonal greens from local markets, slow-cooked gravies and meals that bring everyone together around the table.This December, Rosei Ghara brings that warmth to Delhi through an intimate winter dining experience celebrating the flavours, traditions and seasonal abundance of Odisha.A Celebration of Seasonal Odia CookingDiscover a thoughtfully curated multi-course menu featuring traditional pithas, winter produce, fragrant spices, comforting regional delicacies and recipes rooted in Odia households. Each course offers a glimpse into the culinary traditions of Odisha, where seasonality, simplicity and flavour go hand in hand.An Intimate, Founder-Led Dining ExperienceHosted by Rosei Ghara\u2019s founders, Aditi and Anubhuti, at their dining space in Shahpur Jat, the supperclub is designed to feel like being welcomed into an Odia home. Expect warm hospitality, personal anecdotes, conversations around food and the stories behind what arrives on your plate.What Makes It Special- A specially curated winter menu celebrating Odisha\u2019s seasonal ingredients.- Traditional recipes and regional delicacies rarely found on restaurant menus in Delhi.- An intimate dining experience personally hosted by the founders.- Culinary storytelling that explores Odisha\u2019s food, culture and winter traditions.- A shared table bringing together curious diners and food lovers.More than just a meal, the Winter Supperclub is an invitation to slow down, discover a lesser-explored cuisine and experience the quiet joys of an Odia winter.Two weekends only : 11\u201313 December & 18\u201320 December 2026Venue: Rosei Ghara, Shahpur Jat, New DelhiLimited seating.",
-    "startDate": "2026-12-12T13:00:00+05:30",
-    "endDate": "2026-12-20T22:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Shahpur Jat, Siri Fort, New Delhi, Delhi 110049, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.54878510000000000000",
-        "longitude": "77.21596509999999000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": "2625.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Rosei Ghara",
-      "url": "https://urbanaut.app/partner/roseighara"
-    },
-    "url": "https://urbanaut.app/spot/the-winter-supperclub-by-rosei-ghara",
-    "keywords": [
-      "Leisure",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "EducationEvent",
-    "name": "Art Therapy & Book Reading Workshop",
-    "description": "\ud83c\udfa8 **Pause. Read. Create. Reflect.**Have you ever picked up a book and found a little piece of yourself hidden between its pages?Or picked up a crayon, paintbrush or pencil and created something without worrying whether it was good enough?And..somewhere along the way, we got too busy. What if, just for an afternoon, we let all of that go?What if we simply paused, listened to a story, played with colours, let our imagination wander and gave ourselves the freedom to create?That's the thought behind our upcoming **Art Therapy & Book Reading Workshop**, inspired by *Tiny Habits Massive Results*.Because sometimes, the best thing you can create is a little time for yourself. \u2764\ufe0f",
-    "startDate": "2026-12-12T14:00:00+05:30",
-    "endDate": "2026-12-12T16:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "WZ-1390/6, Pankha Rd, D1B Block, Janakpuri, New Delhi, Delhi, 110046, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.60821770000000000000",
-        "longitude": "77.10370630000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": "599.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "YUJ Studio",
-      "url": "https://urbanaut.app/partner/yuj-studio"
-    },
-    "url": "https://urbanaut.app/spot/arttherapy-book-reading-workshopyuj",
-    "keywords": [
-      "Leisure",
-      "Workshop",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Vision 2027",
-    "description": "VISION 2027: Guided Self-Discovery and Calendar Vision Board WorkshopHosted by The Budding Table\u200bMost vision boards end up tucked away in a cupboard by February. This December, we\u2019re building yours directly onto the top half of a 2027 wall calendar, so the life you\u2019re calling in stays right in front of you, every single day of the year.\u200bVision 2027 isn\u2019t about rigid resolutions or aesthetic perfectionism. It is an activity for the soul, a soft, unhurried space to slow down, breathe, cut, paste, paint, and find unexpected juxtapositions so you walk out feeling clearer about the year ahead.",
-    "startDate": "2026-12-12T14:30:00+05:30",
-    "endDate": "2026-12-12T17:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Shop no 31, Flyover Market, opp. Punjab national bank, Block D, Defence Colony, New Delhi, Delhi 110024, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.57727560000000000000",
-        "longitude": "77.23825130000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "1299.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "The Budding table",
-      "url": "https://urbanaut.app/partner/the-budding-table"
-    },
-    "url": "https://urbanaut.app/spot/vision-2027",
-    "keywords": [
-      "Wellness",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Through the Symmetry Glass: Flip, Rotate, Repeat",
-    "description": "About the LectureJoin us for a lecture that hands you a new pair of glasses:Once you learn to see symmetry, you cannot stop seeing it, in a moth's wings, a sari pallu, a window jali, a wallpaper border.Symmetry is the quiet architecture of things that are different yet somehow appear the same. It sits in flower petals and decorative motifs, in the patterns along a border, in art that has nothing to do with mathematics until you look twice.Professor Geetha Venkataraman will take us into that hidden space. We'll delve into strip patterns with names like spinning sidle, hop, step and jump, and lose ourselves in the lattices that hold up wallpaper. Come prepared to fold, flip, rotate and repeat \u2014 this one has you making symmetries, not just looking at them.The session explores:Where symmetry hides in plain sight: moth wings, petals, motifs, sari pallus, borders and jalisStrip patterns, and the delightful names mathematicians have given themThe lattices underneath wallpaper patternsA hands-on turn: fold, flip, rotate and repeat to make symmetries of your ownAbout the SpeakerGeetha Venkataraman is a professor of mathematics at Dr B. R. Ambedkar University Delhi, and taught at St. Stephen's College, University of Delhi for nearly two decades before that. Her PhD, from the University of Oxford, was on the enumeration of finite groups. She is deeply invested in popularising mathematics, in mathematics education, and in questions of women in mathematics and women in academic leadership. Her earliest memory of mathematics, aged about four, is of writing zeros beautifully and consistently wrongly in a multiplication table.She co-authored the research monograph Enumeration of Finite Groups (Cambridge University Press, 2007), Learning Mathematics through Modelling and Simulation: An Investigative Approach (Universities Press, 2022), and Mathematics for Social Scientists: Learning Essential Foundational Skills (Routledge, 2024). She is a keen birdwatcher and bird photographer; one memorable trip involved standing on a jungle path at midnight with a friend, watching for vipers by mobile torchlight while the guide went off in search of a nightjar.About unLectureunLecture brings experts out of classrooms and into caf\u00e9s, bars and neighbourhood spaces across Delhi. Created by three friends from college who wanted learning to feel warm, social and alive \u2014 unLecture turns an otherwise ordinary evening into a conversation you may think about long after it ends.",
-    "startDate": "2026-12-12T15:00:00+05:30",
-    "endDate": "2026-12-12T17:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "3rd Floor, G-16B, Hudson Ln, Block G, Vijay Nagar, Delhi, 110009, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.69452480000000000000",
-        "longitude": "77.20396410000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "499.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "unLecture",
-      "url": "https://urbanaut.app/partner/unlecture"
-    },
-    "url": "https://urbanaut.app/spot/through-the-symmetry-glass-flip-rotate-repeat",
-    "keywords": [
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Empires & Art | A Special Purana Qila Experience",
-    "description": "Join us for a special heritage walk at Purana Qila, exploring the fascinating history of Hemu and Akbar, the political transitions of 16th-century Hindustan, and the emergence of influential women within the Mughal household. We will look beyond emperors and battles to understand how women began shaping the politics and power structures of the Mughal Empire.The walk will then take us through the artworks exhibited at Purana Qila as part of the India Art Biennale, exploring how contemporary artists engage with history, memory, heritage and identity.An experience that brings together the past and the present through history, architecture and art.",
-    "startDate": "2026-12-12T16:00:00+05:30",
-    "endDate": "2026-12-12T18:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Mathura Rd, near Delhi Zoo, Pragati Maidan, New Delhi, Delhi 110001, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.60957440000000000000",
-        "longitude": "77.24373709999999000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": "600.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Unzip Delhi",
-      "url": "https://urbanaut.app/partner/unzipdelhi"
-    },
-    "url": "https://urbanaut.app/spot/purana-qila-history-meets-art",
-    "keywords": [
-      "Walking Tour",
-      "History & heritage",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Smash Like a Girl (Tennis) | Delhi",
-    "description": "Smash Like A Girl is  a women-only, beginner-friendly, guided tennis session by Sweat Like A Girl.You can expect warm-up, skill drills with a trained coach to learn the sport and some friendly-rallies to end the session.It is the perfect weekend plan, if you are looking to learn a new sport, find like-minded women to play with and do something active without entering the gym! You can make this a catch-up date for you and your best friend or just the place to meet new friends if you are coming solo!The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
-    "startDate": "2026-12-12T16:30:00+05:30",
-    "endDate": "2026-12-12T17:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "J6HH+MMC, Barakhamba Rd, Todermal Road Area, Mandi House, New Delhi, Delhi 110001, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.62917610000000000000",
-        "longitude": "77.22913750000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "25+",
-    "offers": {
-      "@type": "Offer",
-      "price": "495.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Sweat Like a Girl",
-      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
-    },
-    "url": "https://urbanaut.app/spot/swag112",
-    "keywords": [
-      "Leisure",
-      "Wellness",
-      "Active",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Climb Like A Girl",
-    "description": "Climb Like A Girl is a beginner-friendly, women-only climbing experience by Sweat Like A Girl.The plan is simple,We will meet at Climb Central Gurugram.Gear up! (climbing shoes & safety gear provided by the venue) + Briefing by professional guide1 hour of ClimbingJust bring your energy, curiosity, and love for trying something new! This can be the perfect catch-up date for you and your best friend or just the place to meet new friends if you are coming solo!The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
-    "startDate": "2026-12-12T17:00:00+05:30",
-    "endDate": "2026-12-12T18:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "R1G30, M3M 65th Avenue, Sector 65, Gurugram, Haryana 122101, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.40603520000000000000",
-        "longitude": "77.06673769999999000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "25+",
-    "offers": {
-      "@type": "Offer",
-      "price": "500.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Sweat Like a Girl",
-      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
-    },
-    "url": "https://urbanaut.app/spot/swag113",
-    "keywords": [
-      "Adventure",
-      "Wellness",
-      "Active",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Revelation of Ruins",
-    "description": "Revelation of Ruins ft. Rattlesnakes / Opening Act \u00b7 Yanshi | Afterparty \u00b7 KAALKIRattlesnakes is a Delhi-based alternative metal band turning inner chaos into sound. Blending modern metal, dissonance and haunting melodies, their music is a mirror of lost stories \u2014 unfiltered, unpolished, unforgettable. With a four-track EP, a single and seven shows behind them, Rattlesnakes chases fragments of peace beneath the noise, even if it means bleeding to find them.Revelation of Ruins is a multi-artist live music event featuring three distinct acts, bringing together different sounds and experiences for one memorable night.anshi (Opening act) - yanshi writes songs that feel like memories you\u2019ve lived in, even if you haven\u2019t owing to the intimacy and honesty they offer. In between the transition from singer-songwriter to indie-pop, in the faded duality the soundscape of the album finds it\u2019s place. Bleeding through tissues. written on walls, her diary, bits of leftover paper and in her phone as she goes, the words to her songs are feelings manifested in the capacity that language offers. With her debut studio EP \u2018art imitates life\u2019 yanshi walks onto new terrain, one which demands you step on it bare footed, come to terms with all the mistakes that were made when she mistook love for devotion. This six track EP is the truth of learning what love really means when the daydream fades.KAALKI \u2014 KAALKI is a melodic house project built around emotion, energy, and storytelling through sound. Blending hypnotic grooves, cinematic melodies, and deep atmospheric textures, the project aims to create journeys that go beyond the dancefloor.Inspired by the idea of transformation and new beginnings, KALKI is about evolving through music and creating a sound that feels both familiar and otherworldly.A new era begins with sound",
-    "startDate": "2026-12-12T20:30:00+05:30",
-    "endDate": "2026-12-12T23:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "M9, Level, block market, 2, M, Block M, Greater Kailash II, Greater Kailash, New Delhi, Delhi 110048, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.53415570000000000000",
-        "longitude": "77.24300939999999000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "499.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Depot48",
-      "url": "https://urbanaut.app/partner/depot48"
-    },
-    "url": "https://urbanaut.app/spot/revelation-of-ruins",
-    "keywords": [
-      "Live GIG",
-      "Local",
-      "Music",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "FoodEvent",
     "name": "Havelis & Nashta: A Chandni Chowk Morning",
     "description": "Step into the timeless lanes of Shahjahanabad on a heritage breakfast walk through the hidden havelis of Old Delhi. Discover the architectural beauty of traditional mansions, ornate doorways, carved balconies and quiet courtyards while uncovering stories of merchant families, age-old traditions and everyday life in the walled city.We\u2019ll wander through historic lanes, explore the fascinating world of haveli architecture.And what better way to end the morning than with a delicious traditional Old Delhi breakfast? Join us for a walk that brings together heritage, architecture, local stories and the flavours of Chandni Chowk.Come curious, bring your appetite, and experience Old Delhi beyond its crowded streets!",
@@ -376,55 +40,17 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Bazar - i - husn : tawaifs of chawri bazaar",
-    "description": "Step into the world of grace, wit, and artistry as we explore the lives of Tawaifs\u2014the courtesans who once defined high culture, poetry, and performance in Delhi. This walk takes you through old city lanes that once echoed with ghazals, thumris, and the quiet power of women who shaped taste and tradition.Uncover the layered stories of kothas\u2014not as places of shame, but as salons of sophistication, resistance, and refined art. Let\u2019s reclaim these narratives and see history through a different lens.",
-    "startDate": "2026-12-13T09:30:00+05:30",
-    "endDate": "2026-12-13T11:00:00+05:30",
+    "name": "Dakshin - Exhibition Preview",
+    "description": "Artisera invites you to Dakshin, an exhibition bringing together the works of three senior artists: G. Subramanian, Gurudas Shenoy, and Laxman Aelay.The exhibition opens on Fri, 11 Dec 2026, from 5 PM to 9 PM and will remain on view until 16 Dec, from 11 AM to 7 PM, at the Visual Arts Gallery, India Habitat Centre, New Delhi.",
+    "startDate": "2026-12-13T11:00:00+05:30",
+    "endDate": "2026-12-16T19:00:00+05:30",
     "location": {
       "@type": "Place",
-      "address": "Chawri Bazar, Chandni Chowk, Delhi, 110006, India",
+      "address": "New, Lodhi Rd, Institutional Area, Lodi Colony, New Delhi, Delhi 110003, India",
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "28.64820100000000000000",
-        "longitude": "77.22695350000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "700.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Enroute Indian History",
-      "url": "https://urbanaut.app/partner/enrouteindianhistory"
-    },
-    "url": "https://urbanaut.app/spot/bazar-i-husn-exploring-tawaif-culture",
-    "keywords": [
-      "Walking Tour",
-      "History & heritage",
-      "Guided tour",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Old Cinema Halls of  Purani Dilli : A heritage walk",
-    "description": "Old Cinema halls of Shahjahanabad (Old Delhi) heritage walkBefore multiplexes and OTT, there were single-screen cinema halls\u2014temples of Bollywood where whistles echoed, stars arrived for premieres, and cinema was a shared emotion.Join us for a heritage walk through Shahjahanabad (Purani Delhi) as we revisit the now-shut, iconic cinema halls that shaped India\u2019s love affair with films since Independence.Each hall had its own personality\u2014its loyal audience, favourite production houses, and directors who swore by it.We\u2019ll explore stories of legendary screenings, star visits, and how many of these halls began as theatre spaces, later transforming into talkies when sound entered cinema. Today, most stand silent and anonymous\u2014but their stories are anything but.Cinema halls we\u2019ll trace:Excelsior, New Amar, Moti, Majestic, Kumar Talkies & moreDate : 13th Dec, Sunday10am onwards\ud83d\udccd Meeting Point: Chawri Bazaar Metro Station, Gate No. 1 (on metro yellow line)\ud83d\udd70 Duration: ~2 to 2.5 hours\ud83d\udeb6 Route: Chawri Bazaar & Chandni ChowkCome walk with us into a bygone era of velvet seats, hand-painted posters, and the magic of Bollywood\u2014when cinema wasn\u2019t just watched, it was felt.No parking available at the meeting point.",
-    "startDate": "2026-12-13T10:00:00+05:30",
-    "endDate": "2026-12-13T12:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Chawri Bazar, Chandni Chowk, Delhi, 110006, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.64820100000000000000",
-        "longitude": "77.22695350000000000000"
+        "latitude": "28.58950500000000000000",
+        "longitude": "77.22475800000000000000"
       }
     },
     "eventAttendanceMode": "OfflineEventAttendanceMode",
@@ -432,20 +58,18 @@
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
-      "price": "900.00",
+      "price": "0.00",
       "priceCurrency": "INR",
       "availability": "LimitedAvailability"
     },
     "organizer": {
       "@type": "Organization",
-      "name": "DARWESH_TALEWEAVERS",
-      "url": "https://urbanaut.app/partner/darwesh_taleweavers"
+      "name": "Artisera",
+      "url": "https://urbanaut.app/partner/artisera"
     },
-    "url": "https://urbanaut.app/spot/cinema",
+    "url": "https://urbanaut.app/spot/dakshin-exhibition-preview-at-visual-arts-galler",
     "keywords": [
-      "Walking Tour",
-      "History & heritage",
-      "Guided tour",
+      "Art & culture",
       "URBANAUT"
     ]
   },
@@ -597,6 +221,43 @@
     "keywords": [
       "Food & drink",
       "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "The Winter Supperclub by Rosei Ghara",
+    "description": "The Winter Supperclub by Rosei GharaThere is something particularly comforting about winters in Odisha, kitchens filled with the aroma of freshly made pithas, seasonal greens from local markets, slow-cooked gravies and meals that bring everyone together around the table.This December, Rosei Ghara brings that warmth to Delhi through an intimate winter dining experience celebrating the flavours, traditions and seasonal abundance of Odisha.A Celebration of Seasonal Odia CookingDiscover a thoughtfully curated multi-course menu featuring traditional pithas, winter produce, fragrant spices, comforting regional delicacies and recipes rooted in Odia households. Each course offers a glimpse into the culinary traditions of Odisha, where seasonality, simplicity and flavour go hand in hand.An Intimate, Founder-Led Dining ExperienceHosted by Rosei Ghara\u2019s founders, Aditi and Anubhuti, at their dining space in Shahpur Jat, the supperclub is designed to feel like being welcomed into an Odia home. Expect warm hospitality, personal anecdotes, conversations around food and the stories behind what arrives on your plate.What Makes It Special- A specially curated winter menu celebrating Odisha\u2019s seasonal ingredients.- Traditional recipes and regional delicacies rarely found on restaurant menus in Delhi.- An intimate dining experience personally hosted by the founders.- Culinary storytelling that explores Odisha\u2019s food, culture and winter traditions.- A shared table bringing together curious diners and food lovers.More than just a meal, the Winter Supperclub is an invitation to slow down, discover a lesser-explored cuisine and experience the quiet joys of an Odia winter.Two weekends only : 11\u201313 December & 18\u201320 December 2026Venue: Rosei Ghara, Shahpur Jat, New DelhiLimited seating.",
+    "startDate": "2026-12-13T13:00:00+05:30",
+    "endDate": "2026-12-20T22:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Shahpur Jat, Siri Fort, New Delhi, Delhi 110049, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.54878510000000000000",
+        "longitude": "77.21596509999999000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": "2625.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Rosei Ghara",
+      "url": "https://urbanaut.app/partner/roseighara"
+    },
+    "url": "https://urbanaut.app/spot/the-winter-supperclub-by-rosei-ghara",
+    "keywords": [
+      "Leisure",
+      "Food & drink",
       "URBANAUT"
     ]
   },
@@ -2379,7 +2040,7 @@
     "typicalAgeRange": "5+",
     "offers": {
       "@type": "Offer",
-      "price": "3500.00",
+      "price": "2500.00",
       "priceCurrency": "INR",
       "availability": "LimitedAvailability"
     },
