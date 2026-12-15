@@ -4,7 +4,7 @@
     "@type": "Event",
     "name": "Dakshin - Exhibition Preview",
     "description": "Artisera invites you to Dakshin, an exhibition bringing together the works of three senior artists: G. Subramanian, Gurudas Shenoy, and Laxman Aelay.The exhibition opens on Fri, 11 Dec 2026, from 5 PM to 9 PM and will remain on view until 16 Dec, from 11 AM to 7 PM, at the Visual Arts Gallery, India Habitat Centre, New Delhi.",
-    "startDate": "2026-12-14T11:00:00+05:30",
+    "startDate": "2026-12-15T11:00:00+05:30",
     "endDate": "2026-12-16T19:00:00+05:30",
     "location": {
       "@type": "Place",
@@ -111,37 +111,38 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Slow Burn - A 4 Course Drinking Experience",
-    "description": "Tucked into a corner of Lodhi Colony, The Love Hotel is Delhi's best-kept secret \u2014 a 20-seat cocktail room that takes its cues from the love hotels of Japan. It's intimate without being intense, flirtatious without trying too hard.Slow Burn is a four-course cocktail tasting built for this room \u2014 but where most tasting menus put food at the centre, here the cocktails play hero.It begins the second you walk in with a welcome shot. From there, four cocktails unfold in sequence \u2014 each its own chapter, drawn from the same five-taste philosophy that powers The Love Hotel's acclaimed program. Every pour lands with a course of tapas alongside it.An evening where the spirit leads, and the plate follows. And with only twenty seats, the room stays intimate & exclusive.",
-    "startDate": "2026-12-17T19:00:00+05:30",
-    "endDate": "2026-12-31T22:00:00+05:30",
+    "@type": "Event",
+    "name": "Baddy with Baddies | GK 1",
+    "description": "SWAG Baddy with Baddies is a women-only, badminton meet-up.It is the perfect weekend plan, with some badminton rallies, quick sets of both doubles and singles followed by a coffee and chit chat with the group! This can be the perfect catch-up date for you and your best friend or just the place to meet new friends if you are coming solo!The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
+    "startDate": "2026-12-17T20:00:00+05:30",
+    "endDate": "2026-12-17T21:00:00+05:30",
     "location": {
       "@type": "Place",
-      "address": "Main Market, 28, Lodhi Rd, Block 13, Lodi Colony, New Delhi, Delhi, 110003, India",
+      "address": "Nandi Vithi Rd, N Block, Greater Kailash I, Greater Kailash, New Delhi, Delhi 110048, India",
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "28.58474620000000000000",
-        "longitude": "77.22387390000002000000"
+        "latitude": "28.55579910000000000000",
+        "longitude": "77.23527080000000000000"
       }
     },
     "eventAttendanceMode": "OfflineEventAttendanceMode",
     "eventStatus": "EventScheduled",
-    "typicalAgeRange": "16+",
+    "typicalAgeRange": "25+",
     "offers": {
       "@type": "Offer",
-      "price": "3200.00",
+      "price": "295.00",
       "priceCurrency": "INR",
       "availability": "LimitedAvailability"
     },
     "organizer": {
       "@type": "Organization",
-      "name": "The Love Hotel",
-      "url": "https://urbanaut.app/partner/the-love-hotel"
+      "name": "Sweat Like a Girl",
+      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
     },
-    "url": "https://urbanaut.app/spot/slow-burn-martini-cocktail-tasting-menu",
+    "url": "https://urbanaut.app/spot/swag119",
     "keywords": [
-      "Food & drink",
+      "Wellness",
+      "Active",
       "URBANAUT"
     ]
   },
@@ -260,6 +261,42 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Get Fit With Santa",
+    "description": "Santa is swapping his sleigh for sneakers this Christmas! \ud83c\udf85\ud83d\udc5f\u2728Get ready to jump, move and play at Billabong High International School & Kangaroo Kids, Sector 57, Gurugram!From exciting fitness games and obstacle challenges to parent-child activities and a fun nutrition session, there's plenty to keep little ones active!\ud83d\udcc5 19th December 2026 |  \u23f0 10 AM \u2013 12 PM: Ages 6\u201310 years | \u23f0 12:30 PM \u2013 2:30 PM: Ages 3\u20135 years\ud83d\udccd Sector 57, Gurugram | Indoor Event\u00a0 | No chargesLimited spots! Register now to book your child's slot.Let's get moving this Christmas! \ud83d\udcaa",
+    "startDate": "2026-12-19T10:00:00+05:30",
+    "endDate": "2026-12-19T14:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Golf Course Ext Rd, Sushant Lok III, Sector 57, Gurugram, Haryana 122011, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.41786000000000000000",
+        "longitude": "77.07722430000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "2-",
+    "offers": {
+      "@type": "Offer",
+      "price": "0.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Billabong High International School",
+      "url": "https://urbanaut.app/partner/billabong-high-international-school"
+    },
+    "url": "https://urbanaut.app/spot/get-fit-with-santa",
+    "keywords": [
+      "Active",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "St+art Strolling! : Lodhi Art District Guided Walk",
     "description": "You may have walked past these walls countless times. But how much of their stories have you really seen?Join St+art for a walk through Lodhi Art District, India's first open-air public art district. Explore the murals, the stories behind them, and the many details that often go unnoticed in the everyday rhythm of the neighbourhood. The walk offers a closer look at the artworks, artists, ideas and histories that shape these familiar arches.With new routes, behind the scenes stories and a deeper look at the district, this is an invitation to rediscover Lodhi, one wall at a time.It is time to St+art Strolling!This is a 2 hour experience with one break.Language: English",
     "startDate": "2026-12-19T10:00:00+05:30",
@@ -292,6 +329,44 @@
       "Walking Tour",
       "Guided tour",
       "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Almost Walked - Deer Park, Hauz Khas",
+    "description": "For the fourth edition of Almost Walked, we head to Hauz Khas and Deer Park.As always, we begin over coffee at Blue Tokai, with a little history and conversation before stepping out to explore the monuments. This time, our story takes us to the Delhi Sultanate, particularly the Khalji dynasty.Hauz Khas and its surrounding settlements were closely connected to the Khalji period, and we\u2019ll spend our time understanding the history of this landscape, its monuments and the people who shaped it.The format remains the same: a conversation over coffee, followed by a short, leisurely heritage exploration with a smaller group.Come a little early, around 10:30 AM, to grab your coffee and settle in. We begin at 11:00 AM.One coffee at Blue Tokai is on me!Looking forward to seeing you all. Spots are limited, as always.",
+    "startDate": "2026-12-19T11:00:00+05:30",
+    "endDate": "2026-12-19T12:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "B6, Commercial Complex, opposite Deer Park, next to the Piano Man and Mother Dairy, Block B6, Humayunpur, Safdarjung Enclave, New Delhi, Delhi 110029, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.55961170000000000000",
+        "longitude": "77.19694580000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": "350.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sikkawala",
+      "url": "https://urbanaut.app/partner/sikkawala"
+    },
+    "url": "https://urbanaut.app/spot/almost-walked-deer-park-hauz-khas",
+    "keywords": [
+      "Walking Tour",
+      "History & heritage",
+      "Guided tour",
       "URBANAUT"
     ]
   },
@@ -398,6 +473,42 @@
     },
     "url": "https://urbanaut.app/spot/too-many-open-tabs-pov-delhi-x-nistha-dube",
     "keywords": [
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Upstairs with Us x GL: Partying in Prehistory",
+    "description": "From G\u00f6bekli Tepe to the Cave of Hohle Fels, mounting evidence shows that humans have gathered to share art and music for tens of thousands of years. To any reasonable anthropologist, community and culture were just as vital to our prehistoric ancestors as hunting and gathering.Beyond artefacts, this history lives in our genetics and culture. Every society on Earth has a musical tradition, sharing universal features and emotions\u2014like loss\u2014that transcend language. This suggests music predates our exodus from Africa 60,000\u201375,000 years ago, raising intriguing questions: How long have humans been partying over art and music? Can we trace its evolution? And what does this reveal about what it means to be human?In this lecture, we will examine the archaeological, anthropological, and biological evidence of music and community across human evolution\u2014exploring the deep links between socialization, communication, and symbolic thought to better understand the human experience.",
+    "startDate": "2026-12-19T17:00:00+05:30",
+    "endDate": "2026-12-19T19:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Local Shopping Center, 14, Panchsheel Park North, Panchsheel Park, New Delhi, Delhi 110017, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.54778550000000000000",
+        "longitude": "77.21136729999999000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": "500.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Gully Labs",
+      "url": "https://urbanaut.app/partner/baithak"
+    },
+    "url": "https://urbanaut.app/spot/upstairs-with-us-x-gl-partying-in-prehistory",
+    "keywords": [
+      "Music",
       "URBANAUT"
     ]
   },
@@ -815,6 +926,41 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Dead Politics Society- Live Podcast",
+    "description": "Politics makes you go WTF? Good. You're in the right room.Live podcast with Meghnad S (author, Citizen Sane), Vimoh and Dr. MedusaWhat it really means to be a citizen, how ideologies actually work, and how to stay sane in Indian democracy - no textbook, no jargon, just real talk, anecdotes and chaos.Come for the politics. Stay for the sanity check.",
+    "startDate": "2026-12-20T16:00:00+05:30",
+    "endDate": "2026-12-20T18:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "ShellBeacon Patio Cafe, 3rd Floor, 1A/1, Hauz Khas Village, Deer Park, Hauz Khas, New Delhi, Delhi 110016, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.55470520000000000000",
+        "longitude": "77.19515770000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "799.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Dead Politics Society",
+      "url": "https://urbanaut.app/partner/dead-politics-society"
+    },
+    "url": "https://urbanaut.app/spot/deadpoliticssocietylivepodcast",
+    "keywords": [
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Hunting The Mind Of A Killer",
     "description": "HUNTING THE MIND OF A KILLERA Perfect Crime Doesn't Exist.An OutClass Bar Lecture with Gaurav Gill - As featured 2 times on Raj Shamani's Figuring Out podcast.\u00a0What goes through the mind of someone who commits murder? Can a person's words reveal more than they intend to? Do seemingly insignificant behavioural changes hold clues? And can someone really commit the perfect crime?Every crime leaves behind more than physical evidence. There are statements to examine, behavioural patterns to understand, inconsistencies to question and psychological clues that may help investigators piece together what really happened.But finding those clues requires more than instinct. It requires understanding how the human mind works.Join Gaurav Gill, Consultant Psychologist, Body Language Expert and Statement Analyst, for an intriguing evening that takes you inside the psychology of criminal behaviour and the art of investigative analysis.Drawing on real-world investigative experience, forensic psychology and behavioural science, Gaurav will explore how professionals examine the minds, words and behaviour of individuals involved in criminal investigations.From understanding the psychology behind violent behaviour to analysing statements, recognising behavioural inconsistencies and examining the subtle ways people communicate, discover how investigators look beyond what is immediately visible.Because sometimes, the most revealing clues aren't found where you expect them.And perhaps, a perfect crime isn't as perfect as it seems.WHAT YOU'LL DISCOVER- Inside the Mind of a Killer: Explore the psychological factors, behavioural patterns and thought processes associated with violent and criminal behaviour.- The Psychology of Deception: Understand how investigators examine verbal and non-verbal behaviour when assessing potentially deceptive statements.- When Words Give You Away: Discover Statement Analysis and how language choices, distancing expressions, unnecessary details and inconsistencies can become important areas of investigation.- Reading Behaviour Under Pressure: Understand how stress, emotional responses and changes in behaviour are examined in investigative settings \u2014 without falling for popular body-language myths.- The Clues People Leave Behind: Explore how seemingly insignificant behavioural details, contradictions and psychological patterns can contribute to an investigation.WHO IS THIS FOR?The curious. The analytical. The people fascinated by the darker side of human psychology.Whether you're a true-crime enthusiast, a psychology student, a law or criminology student, a working professional, or simply someone intrigued by what makes people capable of extraordinary acts, this session will offer a fascinating new perspective.No prior knowledge of psychology or criminology is required. Just bring your curiosity.ABOUT YOUR SPEAKERGaurav Gill is a Consultant Psychologist, India's #1 Body Language Expert and Statement Analyst, with extensive experience working with law enforcement agencies, forensic professionals and academic institutions across India.He has trained over 100,000 students and law enforcement personnel and has conducted specialised sessions for organisations including Delhi Police Crime Branch AHTU, CISF, RPF, GRP and other police and investigative agencies.He has also delivered expert sessions at institutions including the National Forensic Sciences University and Rashtriya Raksha University.Featured on Raj Shamani's Figuring Out podcast TWICE, Gaurav brings together behavioural science, forensic psychology and real-world investigative experience to make the complexities of human behaviour accessible and fascinating.THEOUTCLASS EXPERIENCEWe believe the best conversations don't always happen in classrooms.TheOutClass brings powerful ideas and fascinating people into bars and caf\u00e9s, creating a space where you can enjoy a drink, discover something unexpected and leave with more to think about \u2014 and talk about.Come for the drink. Stay for the thought.",
     "startDate": "2026-12-20T16:00:00+05:30",
@@ -868,7 +1014,7 @@
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
-      "price": "1500.00",
+      "price": "1200.00",
       "priceCurrency": "INR",
       "availability": "LimitedAvailability"
     },
@@ -1073,6 +1219,43 @@
   },
   {
     "@context": "https://schema.org",
+    "@type": "ScreeningEvent",
+    "name": "The Singles Screening",
+    "description": "A little announcement for our Delhi people! \ud83d\udc40We're taking The Other Seat to Delhi for the first time!A Singles Screening on Christmas Eve. \ud83c\udfacWe're teaming up with our friends at The Green Room, GK 2, for a private screening of Home Alone, with cocktails, bar bites and a room full of singles.The idea is pretty simple: get off the apps for an evening, watch a film, have a drink and meet some new single people.This is an interest form, not a booking confirmation. We'll go through the inquiries and contact selected participants with payment details and further information.Only selected applicants will be contacted. Your spot is confirmed once payment is received.It is an intimate dinner designed for single people who are open to meeting other singles in a relaxed, thoughtful setting. Whether that leads to a friendship, a meaningful conversation or something more is entirely up to you.Every table is intentionally curated to create a balanced mix of guests, so filling out this form does not guarantee a seat. If selected, you'll receive a confirmation along with the payment details.We can't wait to welcome you to the table.We keep these tables intentionally small, curated, and invite-only.\ud83d\udcc5 24 December | 8 PM\ud83d\udccd The Green Room, GK 2",
+    "startDate": "2026-12-24T20:00:00+05:30",
+    "endDate": "2026-12-24T23:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Floor, M4, M block, 2nd, Inder Mohan Bhardwaj Marg, M Block Market, Greater Kailash II, Greater Kailash, New Delhi, Delhi 110048, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.53443620000000000000",
+        "longitude": "77.24342340000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "25+",
+    "offers": {
+      "@type": "Offer",
+      "price": "3499.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "THE OTHER SEAT",
+      "url": "https://urbanaut.app/partner/the-other-seat"
+    },
+    "url": "https://urbanaut.app/spot/thesinglesscreening",
+    "keywords": [
+      "Pop-up Event",
+      "Food & drink",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "FoodEvent",
     "name": "Women\u2019s Christmas Cake Painting Workshop in Delhi",
     "description": "Looking for Christmas activities for women in Delhi NCR? Join The Galhood for a festive Christmas cake painting workshop in Delhi! \ud83c\udf84\ud83c\udf82This Christmas, swap the usual plans for an afternoon of creativity, cake and connection.The Galhood is teaming up with Bake Bite by Khyati Bhardwaj to bring women together for a special Christmas-themed cake painting workshop at The Floor by Sanjh Studio, Delhi.Whether you're coming with your girlfriends or joining solo, this is a chance to try something creative, meet like-minded women and enjoy a relaxed afternoon with The Galhood community.What to expect:- A festive, hands-on Christmas cake painting workshop.- A creative experience with Bake Bite.- An opportunity to meet and connect with other women in Delhi NCR.- A relaxed, welcoming space to make new friends and enjoy Christmas together.EVENT DETAILS:Date: December 25, 2026Time: 12 PM \u2013 3 PMVenue: The Floor by Sanjh, DelhiWho can join?This is a women-only experience, open to women who want to explore creative activities, meet new people, make friends and be part of a growing women's community in Delhi NCR.Come solo or bring a friend. There's a place for you! \u2764\ufe0f",
@@ -1143,43 +1326,6 @@
     "keywords": [
       "Adventure",
       "Festival",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "THE PASTA OMAKASE - Christmas Edition",
-    "description": "INTRODUCING: PASTA OMAKASE. \ud83c\udf5dWe're bringing a whole new experience to The Other Seat this Christmas \u2014 a three-course Pasta Omakase, in collaboration with Casarecce.Think of it as a tasting menu, but with pasta taking centre stage. Three different handmade pastas, each with its own shape, texture, colour and a sauce designed to bring out something completely different.We're talking a festive table,  Christmas cocktails, something sweet to finish, conversations with people you haven't met before.Come with your favourite people, come solo, or convince that one friend who's always up for trying something new. We've got two Christmas evenings planned, and we're keeping both intimate.24th & 25th December 2026\u20287:30 PM onwards | GurgaonThe menu is right here in the images.Have a look, pick your evening and come spend Christmas with us.P.S. You might leave with a new favourite pasta. Just saying.Pasta Omakase. Two evenings. Limited seats.",
-    "startDate": "2026-12-25T19:30:00+05:30",
-    "endDate": "2026-12-26T15:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Gurugram, Haryana, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.45949650000000000000",
-        "longitude": "77.02663830000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "25+",
-    "offers": {
-      "@type": "Offer",
-      "price": "3350.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "THE OTHER SEAT",
-      "url": "https://urbanaut.app/partner/the-other-seat"
-    },
-    "url": "https://urbanaut.app/spot/pastaomakase",
-    "keywords": [
-      "Pop-up Event",
       "Food & drink",
       "URBANAUT"
     ]
@@ -1376,6 +1522,43 @@
   {
     "@context": "https://schema.org",
     "@type": "FoodEvent",
+    "name": "THE PASTA OMAKASE - Christmas Edition",
+    "description": "INTRODUCING: PASTA OMAKASE. \ud83c\udf5dWe're bringing a whole new experience to The Other Seat this Christmas \u2014 a three-course Pasta Omakase, in collaboration with Casarecce.Think of it as a tasting menu, but with pasta taking centre stage. Three different handmade pastas, each with its own shape, texture, colour and a sauce designed to bring out something completely different.We're talking a festive table, Christmas cocktails, something sweet to finish, conversations with people you haven't met before.Come with your favourite people, come solo, or convince that one friend who's always up for trying something new.The menu is right here in the images. Have a look and come spend this festive weekend  with us.P.S. You might leave with a new favourite pasta. Just saying.",
+    "startDate": "2026-12-26T20:00:00+05:30",
+    "endDate": "2026-12-26T22:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Gurugram, Haryana, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.45949650000000000000",
+        "longitude": "77.02663830000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "25+",
+    "offers": {
+      "@type": "Offer",
+      "price": "3350.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "THE OTHER SEAT",
+      "url": "https://urbanaut.app/partner/the-other-seat"
+    },
+    "url": "https://urbanaut.app/spot/pastaomakase",
+    "keywords": [
+      "Pop-up Event",
+      "Food & drink",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
     "name": "THE SPEAKEASY",
     "description": "The SPEAKEASY is a reflection old pop music which shows the love that feels like a cold breeze And DEPOT 48 is a best venue for it because THE RED THEME , THE LIGHTS , THE COZY FEEL AND THE VIBE feels great.",
     "startDate": "2026-12-26T20:00:00+05:30",
@@ -1529,6 +1712,44 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Ishq by Chinansha Sharma",
+    "description": "Some evenings are meant to be felt, not just heard. \u2728Get ready for an intimate and soulful musical experience as Chinansha Sharma takes the stage at Depot48 for an evening where Indie melodies meet the magic of Bollywood.With her captivating vocals and expressive musical style, Chinansha brings together the charm of contemporary Indie music and the nostalgia of Bollywood favourites. From heart-touching melodies and romantic tunes to familiar songs that stay with you long after the music ends, her performance promises an evening filled with emotions, music, and unforgettable moments.Featuring her original compositions, including Chaand and Khwahishein, alongside soulful renditions of your favourite Bollywood tracks, Chinansha Live is an experience for every music lover.Come with your favourite people, immerse yourself in the melodies, and let the music take over.An evening of melodies, memories, and magic.",
+    "startDate": "2026-12-27T21:00:00+05:30",
+    "endDate": "2026-12-27T23:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "M9, Level, block market, 2, M, M Block Market, Greater Kailash II, Greater Kailash, New Delhi, Delhi 110048, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.53415570000000000000",
+        "longitude": "77.24300939999999000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "589.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Depot48",
+      "url": "https://urbanaut.app/partner/depot48"
+    },
+    "url": "https://urbanaut.app/spot/ishq-by-chinansha-sharma",
+    "keywords": [
+      "Live GIG",
+      "Local",
+      "Music",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "The Stoplights",
     "description": "The Stoplights is a 5-member multigenre student band from New Delhi.",
     "startDate": "2026-12-30T21:00:00+05:30",
@@ -1561,6 +1782,42 @@
       "Live GIG",
       "Local",
       "Music",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "Slow Burn - A 4 Course Drinking Experience",
+    "description": "Tucked into a corner of Lodhi Colony, The Love Hotel is Delhi's best-kept secret \u2014 a 20-seat cocktail room that takes its cues from the love hotels of Japan. It's intimate without being intense, flirtatious without trying too hard.Slow Burn is a four-course cocktail tasting built for this room \u2014 but where most tasting menus put food at the centre, here the cocktails play hero.It begins the second you walk in with a welcome shot. From there, four cocktails unfold in sequence \u2014 each its own chapter, drawn from the same five-taste philosophy that powers The Love Hotel's acclaimed program. Every pour lands with a course of tapas alongside it.An evening where the spirit leads, and the plate follows. And with only twenty seats, the room stays intimate & exclusive.",
+    "startDate": "2026-12-31T19:00:00+05:30",
+    "endDate": "2026-12-31T22:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Main Market, 28, Lodhi Rd, Block 13, Lodi Colony, New Delhi, Delhi, 110003, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.58474620000000000000",
+        "longitude": "77.22387390000002000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "16+",
+    "offers": {
+      "@type": "Offer",
+      "price": "3200.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "The Love Hotel",
+      "url": "https://urbanaut.app/partner/the-love-hotel"
+    },
+    "url": "https://urbanaut.app/spot/slow-burn-martini-cocktail-tasting-menu",
+    "keywords": [
+      "Food & drink",
       "URBANAUT"
     ]
   },
