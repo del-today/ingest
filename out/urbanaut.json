@@ -4,7 +4,7 @@
     "@type": "Event",
     "name": "Dakshin - Exhibition Preview",
     "description": "Artisera invites you to Dakshin, an exhibition bringing together the works of three senior artists: G. Subramanian, Gurudas Shenoy, and Laxman Aelay.The exhibition opens on Fri, 11 Dec 2026, from 5 PM to 9 PM and will remain on view until 16 Dec, from 11 AM to 7 PM, at the Visual Arts Gallery, India Habitat Centre, New Delhi.",
-    "startDate": "2026-12-15T11:00:00+05:30",
+    "startDate": "2026-12-16T11:00:00+05:30",
     "endDate": "2026-12-16T19:00:00+05:30",
     "location": {
       "@type": "Place",
@@ -32,80 +32,6 @@
     "url": "https://urbanaut.app/spot/dakshin-exhibition-preview-at-visual-arts-galler",
     "keywords": [
       "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "GFT: December Edition in Panchsheel Park",
-    "description": "Grounds for Thought: Delhi, December 2026 A Blue Tokai \u00d7 unLecture Series: Two Tuesday evenings. Two very different conversations. Grounds for Thought brings researchers, scientists, and thinkers out of their institutions and into rooms full of curious people, where the conversation goes somewhere a classroom rarely does. This December in Delhi runs from superhero comics and myth to the minimum wage, from the psychology of financial decisions to the many Delhis that came before this one, closing out the year with a hard look at the cost of the IIT dream.15th December: Deepali Malhotra Who Is Really Making Your Financial Decisions? Understanding Behavioural Biases, Overcoming Them and Building a Better Financial Plan Classical financial planning assumes people weigh risk and return rationally before they invest. Deepali Malhotra, an Assistant Professor at DTU's Delhi School of Management with a PhD in Behavioural Finance, argues the real picture is messier \u2014 investment choices are shaped by sentiment, habit, social pressure, and a basic hope that something will make us wealthy overnight. Moving past the standard list of biases, this session asks why our financial decisions so often work against us, how to actually catch those patterns in the moment, and what a financial plan is really protecting us from.29th December: Yogita Suresh The Weight of the IIT Dream: Aspiration, Suffering and the Promise of Merit What does it actually take to become an IITian \u2014 and what does it cost? Yogita Suresh, who holds a PhD in Sociology from Shiv Nadar University, begins the story in Kota, where young aspirants live inside residential coaching systems that normalise suffering as the price of a successful future. Drawing on fifteen months of ethnographic fieldwork inside an IIT, she examines \"endurance\" and \"potential\" as forces that quietly make or break student lives \u2014 and, through a group viewing of the documentary An Engineered Dream, asks how family, caste, merit, and aspiration together produce something we call the \"IIT System.\"",
-    "startDate": "2026-12-15T18:30:00+05:30",
-    "endDate": "2026-12-29T20:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Basement, Ground floor and First floor Building no. 12, Panchsheel Community Centre, Shahpur Jat, Panchsheel Park, New Delhi, Delhi 110017, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.54805190000000000000",
-        "longitude": "77.21147640000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "16+",
-    "offers": {
-      "@type": "Offer",
-      "price": "300.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "unLecture",
-      "url": "https://urbanaut.app/partner/unlecture"
-    },
-    "url": "https://urbanaut.app/spot/gft-december-edition-in-panchsheel-park",
-    "keywords": [
-      "Workshop",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "GFT: December Edition in Vasant Vihar",
-    "description": "Grounds for Thought: Delhi, December 2026A Blue Tokai \u00d7 unLecture Series: Three evenings, Three very different conversations.Grounds for Thought brings researchers, scientists, and thinkers out of their institutions and into rooms full of curious people, where the conversation goes somewhere a classroom rarely does. This December in Delhi runs from superhero comics and myth to the minimum wage, from the psychology of financial decisions to the many Delhis that came before this one, closing out the year with a hard look at the cost of the IIT dream.22nd December: Priyani Roy ChoudhuryThe Idea of Delhi: A Historical View Through the Arts With every shift in power, a new Delhi has risen on top of the old \u2014 Lalkot, Mehrauli, Shahjahanabad, Raisina Hill, New Delhi. Priyani Roy Choudhury, an independent scholar of Mughal art and architecture and former doctoral fellow at Berlin's Museum of Islamic Art, argues the city has always been as much an idea as a place, shaped by shifting dreams and the pursuit of power. Working through illustrated manuscripts, a medieval European atlas, early cinema, and even a Tintin comic, this session traces how Delhi was seen, desired, and remembered from its medieval Sultanate past through to the mid-twentieth century.",
-    "startDate": "2026-12-17T18:30:00+05:30",
-    "endDate": "2026-12-22T20:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "No 59, PVR Priya Complex, Basant Lok, Vasant Vihar, New Delhi, Delhi 110057, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.55737140000000000000",
-        "longitude": "77.16439730000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "16+",
-    "offers": {
-      "@type": "Offer",
-      "price": "300.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "unLecture",
-      "url": "https://urbanaut.app/partner/unlecture"
-    },
-    "url": "https://urbanaut.app/spot/gft-december-edition-in-vasant-vihar",
-    "keywords": [
-      "Workshop",
-      "Food & drink",
       "URBANAUT"
     ]
   },
@@ -334,6 +260,42 @@
   },
   {
     "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "No Intention Coffee",
+    "description": "Coffee, conversations & a few new faces. \u2615\ufe0fJoin us for a slow Saturday morning at \u201cNo Intention Coffee\u201d with PhoolBazaar.This is a 2-Hour coffee with strangers where the only intend is to have a slow and calm saturday morning. You will meeting 9 other strangers, engaging in warm conversations and playing games.Ticket Price: 599500 is covered towards F&B",
+    "startDate": "2026-12-19T11:00:00+05:30",
+    "endDate": "2026-12-19T13:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "GROUND FLOOR, G-48, Block G, Green Park Extension, Green Park, New Delhi, Delhi 110016, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.55697870000000000000",
+        "longitude": "77.20275160000001000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "599.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "PhoolBazar",
+      "url": "https://urbanaut.app/partner/phoolbazar"
+    },
+    "url": "https://urbanaut.app/spot/no-intention-coffee-18955",
+    "keywords": [
+      "Food & drink",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "Event",
     "name": "Almost Walked - Deer Park, Hauz Khas",
     "description": "For the fourth edition of Almost Walked, we head to Hauz Khas and Deer Park.As always, we begin over coffee at Blue Tokai, with a little history and conversation before stepping out to explore the monuments. This time, our story takes us to the Delhi Sultanate, particularly the Khalji dynasty.Hauz Khas and its surrounding settlements were closely connected to the Khalji period, and we\u2019ll spend our time understanding the history of this landscape, its monuments and the people who shaped it.The format remains the same: a conversation over coffee, followed by a short, leisurely heritage exploration with a smaller group.Come a little early, around 10:30 AM, to grab your coffee and settle in. We begin at 11:00 AM.One coffee at Blue Tokai is on me!Looking forward to seeing you all. Spots are limited, as always.",
@@ -473,6 +435,82 @@
     },
     "url": "https://urbanaut.app/spot/too-many-open-tabs-pov-delhi-x-nistha-dube",
     "keywords": [
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Smash Like a Girl (Tennis) | Delhi",
+    "description": "Smash Like A Girl is  a women-only, beginner-friendly, guided tennis session by Sweat Like A Girl.You can expect warm-up, skill drills with a trained coach to learn the sport and some friendly-rallies to end the session.It is the perfect weekend plan, if you are looking to learn a new sport, find like-minded women to play with and do something active without entering the gym! You can make this a catch-up date for you and your best friend or just the place to meet new friends if you are coming solo!The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
+    "startDate": "2026-12-19T16:30:00+05:30",
+    "endDate": "2026-12-19T17:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "J6HH+MMC, Barakhamba Rd, Todermal Road Area, Mandi House, New Delhi, Delhi 110001, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.62917610000000000000",
+        "longitude": "77.22913750000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "25+",
+    "offers": {
+      "@type": "Offer",
+      "price": "495.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sweat Like a Girl",
+      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
+    },
+    "url": "https://urbanaut.app/spot/swag120",
+    "keywords": [
+      "Leisure",
+      "Wellness",
+      "Active",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Baddy with Baddies | Gurugram",
+    "description": "SWAG Baddy with Baddies is a women-only, badminton meet-up.It is the perfect weekend plan, with some badminton rallies, quick sets of both doubles and singles followed by a coffee and chit chat with the group! This can be the perfect catch-up date for you and your best friend or just the place to meet new friends if you are coming solo!The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
+    "startDate": "2026-12-19T17:00:00+05:30",
+    "endDate": "2026-12-19T18:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Sportyzo Badminton Academy, Emaar emerald hills, Golf Course Ext Rd, opposite Ivory Block, Sector 65, Gurugram, Haryana 122101, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.40465650000000000000",
+        "longitude": "77.07401440000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "25+",
+    "offers": {
+      "@type": "Offer",
+      "price": "279.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sweat Like a Girl",
+      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
+    },
+    "url": "https://urbanaut.app/spot/swag109",
+    "keywords": [
+      "Leisure",
+      "Wellness",
+      "Active",
       "URBANAUT"
     ]
   },
@@ -870,7 +908,7 @@
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
-      "price": "550.00",
+      "price": "300.00",
       "priceCurrency": "INR",
       "availability": "LimitedAvailability"
     },
@@ -1035,7 +1073,45 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
-    "name": "Afterdark Mixtable Christmas Soiree",
+    "name": "Christmas Speaks Urdu: A Heritage Walk",
+    "description": "\ud83c\udf84 **WHEN CHRISTMAS SPEAKS URDU***A Christmas Special Heritage Walk*What happens when Christmas meets the tehzeeb of Purani Dilli? When the Bible speaks Urdu, the church echoes with the sounds of Old Delhi, and Christmas acquires a distinctly Indian flavour?Join us for a special heritage walk exploring the **over 120-year-old Holy Trinity Church at Turkman Gate**, and discover the fascinating story of the Indianisation of Christmas.From the Urdu Bible and the influence of Old Delhi's language, culture and traditions on its Christian community to the many ways Christmas has evolved in India, this walk explores a lesser-known and wonderfully syncretic side of Delhi's cultural heritage.And making this experience even more special is our very own **Christmas Insider, Ms Grace**, who has grown up in Delhi's Christian community. Through her personal stories, memories and experiences, she will take us into the world of Christmas celebrations over the years, the traditions of Delhi's Christian families, the city's different churches, and what Christmas truly means to the community.Come discover a Christmas story told through the lens of history, memory, language, faith and the unmistakable flavour of Purani Dilli!\ud83d\udccd **Venue:** Holy Trinity Church, Turkman Gate, Delhi\ud83d\udcc5 **Date:** 20 December\ud83d\udd5f **Time:** 4:30 PM \u2013 6:30 PMCome, experience Christmas through the language, stories and cultural heritage of Delhi! \ud83c\udf84",
+    "startDate": "2026-12-20T16:30:00+05:30",
+    "endDate": "2026-12-20T18:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "2067, Asaf Ali Rd, Old Delhi, Central, Kamla Market, Ajmeri Gate, Delhi, 110002, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.64224410000000000000",
+        "longitude": "77.23266060000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": "900.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "DARWESH_TALEWEAVERS",
+      "url": "https://urbanaut.app/partner/darwesh_taleweavers"
+    },
+    "url": "https://urbanaut.app/spot/christmas-speaks-urdu-a-heritage-walk",
+    "keywords": [
+      "History & heritage",
+      "Guided tour",
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Afterdark Mixtable Christmas Party",
     "description": "All I want for Christmas is a party full of fun, surprises, and new connections!This Christmas, we're bringing together a bunch of strangers for an evening of festive chaos, exciting activities, good food, great music, and unforgettable memories.But here's the twist\u2026 Santa is hiding among us! \ud83c\udf85Get ready for our special Find the Santa game, inspired by the popular Imposter-style mystery games. Everyone will receive a secret envelope with their own mission. Read your instructions carefully, complete your tasks, observe the people around you, and try to figure out who's Santa before it's too late!And that's just the beginning.What's waiting for you?\ud83c\udf81 Find the Santa: A secret-mission mystery game where everyone has a role to play!\ud83c\udf84 Christmas-themed activities and interactive games.\ud83e\udd42 Good food and refreshing mocktails.\ud83c\udfb6 Music, dancing, and festive vibes.\ud83d\udcac Fun conversations and opportunities to meet new people.\u2728 Christmas surprises and plenty of memorable moments.Whether you're coming with friends or showing up solo, there's room for everyone to be part of the fun.Come curious. Play along. Find Santa. Make some new friends.Let's make this Christmas one to remember! \ud83c\udf84",
     "startDate": "2026-12-20T18:30:00+05:30",
     "endDate": "2026-12-20T22:00:00+05:30",
@@ -1053,7 +1129,7 @@
     "typicalAgeRange": "16+",
     "offers": {
       "@type": "Offer",
-      "price": "1499.00",
+      "price": "1399.00",
       "priceCurrency": "INR",
       "availability": "LimitedAvailability"
     },
@@ -1140,6 +1216,43 @@
       "Live GIG",
       "Local",
       "Music",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "GFT: December Edition in Vasant Vihar",
+    "description": "Grounds for Thought: Delhi, December 2026A Blue Tokai \u00d7 unLecture Series: Three evenings, Three very different conversations.Grounds for Thought brings researchers, scientists, and thinkers out of their institutions and into rooms full of curious people, where the conversation goes somewhere a classroom rarely does. This December in Delhi runs from superhero comics and myth to the minimum wage, from the psychology of financial decisions to the many Delhis that came before this one, closing out the year with a hard look at the cost of the IIT dream.22nd December: Priyani Roy ChoudhuryThe Idea of Delhi: A Historical View Through the Arts With every shift in power, a new Delhi has risen on top of the old \u2014 Lalkot, Mehrauli, Shahjahanabad, Raisina Hill, New Delhi. Priyani Roy Choudhury, an independent scholar of Mughal art and architecture and former doctoral fellow at Berlin's Museum of Islamic Art, argues the city has always been as much an idea as a place, shaped by shifting dreams and the pursuit of power. Working through illustrated manuscripts, a medieval European atlas, early cinema, and even a Tintin comic, this session traces how Delhi was seen, desired, and remembered from its medieval Sultanate past through to the mid-twentieth century.",
+    "startDate": "2026-12-22T18:30:00+05:30",
+    "endDate": "2026-12-22T20:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "No 59, PVR Priya Complex, Basant Lok, Vasant Vihar, New Delhi, Delhi 110057, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.55737140000000000000",
+        "longitude": "77.16439730000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "16+",
+    "offers": {
+      "@type": "Offer",
+      "price": "300.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "unLecture",
+      "url": "https://urbanaut.app/partner/unlecture"
+    },
+    "url": "https://urbanaut.app/spot/gft-december-edition-in-vasant-vihar",
+    "keywords": [
+      "Workshop",
+      "Food & drink",
       "URBANAUT"
     ]
   },
@@ -1448,6 +1561,44 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Raat Ke Afsane : Night walk at Qutub Minar",
+    "description": "Experience the magic of Qutub Minar like never before\u2014under the stars and glowing lights. This is a guided heritage walk led by a historian, who will take you through the stunning Qutub complex after dark. As the entire site is beautifully illuminated at night, the minaret shines like Delhi\u2019s very own Eiffel Tower\u2014majestic, mysterious, and unforgettable.Walk through centuries of history, discover forgotten stories, and explore Delhi\u2019s medieval past through engaging storytelling. The play of light, shadow, and silence transforms this heritage site into something truly cinematicPlaces we will cover : 1. Mughal Serai2. Alai Minar3. Iltutmish Tomb4. Qutub Minar5. Iron Pilar6. 27 Jain and hindu temples7. Alai Darwaza8. Alauddin Khilji grave and madarsa .Important Points:  1. Details of the heritage walk will be mailed to you when you book the tickets2. No guided fees for kids below 5.3. Medium of communication : Hindi and English4. Please note that in case of unavoidable external reasons such as (weather conditions, political rallies, VIP movement, powercut) the walk may be canceled. The participant has the liberty to take another walk by the company against the payment they have made within 30 days since the date of the registered walk.5. The company does not have refund policy.",
+    "startDate": "2026-12-26T17:00:00+05:30",
+    "endDate": "2026-12-26T18:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Qutub Minar Complex Rd, Seth Sarai, Mehrauli, New Delhi, Delhi 110030, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.52371860000000000000",
+        "longitude": "77.18469040000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": "650.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Enroute Indian History",
+      "url": "https://urbanaut.app/partner/enrouteindianhistory"
+    },
+    "url": "https://urbanaut.app/spot/raat-ke-afsane-qutub-minar",
+    "keywords": [
+      "Walking Tour",
+      "History & heritage",
+      "Guided tour",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Zabaan-e-Hindustan",
     "description": "Zabaan-e-Hindustan is a 90-minute storytelling experience that imagines India finding a voice of its own.What would a country say if it could speak? What stories would it remember? What would it tell us about the people, traditions, languages and experiences that have shaped it?Conceptualised, written and performed by Ravie Solanky, the production unfolds through a narrative in which the performer gradually reveals himself as Hindustan. Through original monologues, stories and poetry, the audience is taken through different chapters of the country's cultural and collective memory.The performance brings attention to traditions and art forms that are slowly disappearing, the shared cultural experiences that have shaped generations, and the human stories associated with India's past, including the Partition and its lasting impact on people and their sense of belonging.The show features two to three original stories, each introduced and connected through specially written monologues. These stories are presented as expressive live readings, brought to life through voice modulation, characterisation, narration and performance. The performance concludes with a reflective monologue and a nazm, leaving the audience with one final thought: if India could speak, perhaps it would have a story for each one of us.Written & Performed by: Ravie Solanky",
     "startDate": "2026-12-26T18:00:00+05:30",
@@ -1635,6 +1786,44 @@
   },
   {
     "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Bazm-i-Havelis :Exploring Havelis of Chandni Chowk",
+    "description": "Havelis of Chandni Chowk: Stories Behind the DoorsA guided heritage walk through Chandni Chowk's historic lanes, exploring the grand havelis of Shahjahanabad. The walk introduces participants to the architectural and cultural heritage of old Delhi, once home to merchants, poets and noble families.Through storytelling, the experience highlights the history of these havelis, their architectural features such as courtyards, jharokhas, and wooden doors, and their transformation from the Mughal era to the present day.The walk offers insights into the social, cultural and economic life of historic Delhi as participants explore selected haveli sites in the area.Communication is in Hindi and English.Important InformationDetails of the walk will be shared after booking confirmationChildren below 5 years are not charged for guided participationThe walk will be conducted in Hindi and EnglishIn unavoidable circumstances such as weather conditions, restrictions, VIP movement, or power failure, the event may be cancelled or rescheduled. Participants may be offered an alternate date within 30 days, subject to availabilityThe organiser does not offer refunds once tickets are booked",
+    "startDate": "2026-12-27T09:30:00+05:30",
+    "endDate": "2026-12-27T11:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Chandni Chowk, Delhi, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.65053310000000000000",
+        "longitude": "77.23033699999999000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": "700.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Enroute Indian History",
+      "url": "https://urbanaut.app/partner/enrouteindianhistory"
+    },
+    "url": "https://urbanaut.app/spot/bazm-i-havelis-chandni-chowk",
+    "keywords": [
+      "Walking Tour",
+      "History & heritage",
+      "Guided tour",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "EducationEvent",
     "name": "Pichwai Art: A hands-on workshop",
     "description": "imply looking to try something creative, this workshop is a wonderful way to connect with India's traditional art and take home something handmade.Step into the beautiful world of Madhubani art, a traditional Indian folk art form known for its intricate patterns, vibrant colours and distinctive motifs.Join us for a fun, relaxed and beginner-friendly painting experience where you will learn the basics of Madhubani painting. No prior painting or artistic experience is required!You will be provided with pre-drawn sheets featuring Madhubani-inspired designs, allowing you to focus on understanding the style, exploring traditional patterns and bringing the artwork to life with colours.Whether you are an art enthusiast or someone simply looking to try something creative, this workshop is a lovely opportunity to slow down, explore a traditional art form and create something of your own.",
@@ -1712,6 +1901,44 @@
   {
     "@context": "https://schema.org",
     "@type": "Event",
+    "name": "Raat ke Afsane : Night walk at Safdarjung Tomb",
+    "description": "Safdarjung Tomb Walk: Stories After SunsetA guided heritage walk at Safdarjung Tomb in Delhi exploring its history, architecture and cultural importance. The monument represents the late Mughal period and reflects the transition of power in Delhi.The walk covers the monument complex and its surroundings, sharing stories about its construction, design, and historical context. It introduces Mughal architecture and the area's heritage.The experience is conducted in Hindi and English.Important Information1. Details will be shared after booking confirmation2. Children below 5 years are not charged3. In case of unavoidable circumstances, the event may be rescheduled or cancelled. An alternate date may be offered within 30 days, subject to availability4. No refunds once tickets are booked",
+    "startDate": "2026-12-27T16:30:00+05:30",
+    "endDate": "2026-12-27T18:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Airforce Golf Course, Delhi Race Club, New Delhi, Delhi 110003, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.58941560000000000000",
+        "longitude": "77.21062190000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": "700.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Enroute Indian History",
+      "url": "https://urbanaut.app/partner/enrouteindianhistory"
+    },
+    "url": "https://urbanaut.app/spot/heritage-walk-safdarjung-tomb-raat-ke-afsane",
+    "keywords": [
+      "Walking Tour",
+      "History & heritage",
+      "Guided tour",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
     "name": "Ishq by Chinansha Sharma",
     "description": "Some evenings are meant to be felt, not just heard. \u2728Get ready for an intimate and soulful musical experience as Chinansha Sharma takes the stage at Depot48 for an evening where Indie melodies meet the magic of Bollywood.With her captivating vocals and expressive musical style, Chinansha brings together the charm of contemporary Indie music and the nostalgia of Bollywood favourites. From heart-touching melodies and romantic tunes to familiar songs that stay with you long after the music ends, her performance promises an evening filled with emotions, music, and unforgettable moments.Featuring her original compositions, including Chaand and Khwahishein, alongside soulful renditions of your favourite Bollywood tracks, Chinansha Live is an experience for every music lover.Come with your favourite people, immerse yourself in the melodies, and let the music take over.An evening of melodies, memories, and magic.",
     "startDate": "2026-12-27T21:00:00+05:30",
@@ -1730,7 +1957,7 @@
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
-      "price": "589.00",
+      "price": "499.00",
       "priceCurrency": "INR",
       "availability": "LimitedAvailability"
     },
@@ -1744,6 +1971,43 @@
       "Live GIG",
       "Local",
       "Music",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "GFT: December Edition in Panchsheel Park",
+    "description": "Grounds for Thought: Delhi, December 2026A Blue Tokai \u00d7 unLecture Series: Two Tuesday evenings. Two very different conversations. Grounds for Thought brings researchers, scientists, and thinkers out of their institutions and into rooms full of curious people, where the conversation goes somewhere a classroom rarely does. This December in Delhi runs from superhero comics and myth to the minimum wage, from the psychology of financial decisions to the many Delhis that came before this one, closing out the year with a hard look at the cost of the IIT dream.29th December: Yogita SureshThe Weight of the IIT Dream: Aspiration, Suffering and the Promise of Merit What does it actually take to become an IITian \u2014 and what does it cost? Yogita Suresh, who holds a PhD in Sociology from Shiv Nadar University, begins the story in Kota, where young aspirants live inside residential coaching systems that normalise suffering as the price of a successful future. Drawing on fifteen months of ethnographic fieldwork inside an IIT, she examines \"endurance\" and \"potential\" as forces that quietly make or break student lives \u2014 and, through a group viewing of the documentary An Engineered Dream, asks how family, caste, merit, and aspiration together produce something we call the \"IIT System.\"",
+    "startDate": "2026-12-29T18:30:00+05:30",
+    "endDate": "2026-12-29T20:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Basement, Ground floor and First floor Building no. 12, Panchsheel Community Centre, Shahpur Jat, Panchsheel Park, New Delhi, Delhi 110017, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.54805190000000000000",
+        "longitude": "77.21147640000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "16+",
+    "offers": {
+      "@type": "Offer",
+      "price": "300.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "unLecture",
+      "url": "https://urbanaut.app/partner/unlecture"
+    },
+    "url": "https://urbanaut.app/spot/gft-december-edition-in-panchsheel-park",
+    "keywords": [
+      "Workshop",
+      "Food & drink",
       "URBANAUT"
     ]
   },
