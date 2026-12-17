@@ -258,5 +258,25 @@
     "keywords": [
       "KNMA"
     ]
+  },
+  {
+    "@type": "Event",
+    "name": "Silt Lines",
+    "url": "https://www.knma.org/whats-on/events/silt-lines/",
+    "startDate": "2026-12-26T10:00:00+05:30",
+    "endDate": "2027-01-02T18:00:00+05:30",
+    "description": "",
+    "location": {
+      "@type": "Place",
+      "name": "Alipore Museum",
+      "address": "New Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Kiran Nadar Museum of Art"
+    },
+    "keywords": [
+      "KNMA"
+    ]
   }
 ]
