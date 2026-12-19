@@ -52,6 +52,57 @@
   },
   {
     "@type": "ScreeningEvent",
+    "name": "The Human Centipede (First Sequence)(2009)",
+    "url": "https://fillum.in/screening/6854",
+    "startDate": "2026-12-19T21:00:00+05:30",
+    "endDate": "2026-12-19T21:00:00+05:30",
+    "description": "",
+    "location": {
+      "@type": "Place",
+      "name": "Jangpura",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Out of Sequence"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "The Human Centipede 2 (Full Sequence)(2011)",
+    "url": "https://fillum.in/screening/6855",
+    "startDate": "2026-12-19T23:00:00+05:30",
+    "endDate": "2026-12-19T23:00:00+05:30",
+    "description": "",
+    "location": {
+      "@type": "Place",
+      "name": "Jangpura",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Out of Sequence"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "The Human Centipede 3 (Final Sequence)(2015)",
+    "url": "https://fillum.in/screening/6856",
+    "startDate": "2026-12-20T02:00:00+05:30",
+    "endDate": "2026-12-20T02:00:00+05:30",
+    "description": "",
+    "location": {
+      "@type": "Place",
+      "name": "Jangpura",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Out of Sequence"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
     "name": "The Man Who Stole the Sun(1979)",
     "url": "https://fillum.in/screening/6681",
     "startDate": "2026-12-20T12:30:00+05:30",
@@ -74,57 +125,6 @@
     "startDate": "2026-12-20T16:00:00+05:30",
     "endDate": "2026-12-20T16:00:00+05:30",
     "description": "Abandoned by their mother, four children try to forge a life within the confines of a small Tokyo apartment. Devising their own set of rules, the children find a way to sustain themselves until they..more",
-    "location": {
-      "@type": "Place",
-      "name": "mool, south ex II",
-      "address": "South Ex II, New Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Out of Sequence"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
-    "name": "Anjuman(1986)",
-    "url": "https://fillum.in/screening/6837",
-    "startDate": "2026-12-20T16:00:00+05:30",
-    "endDate": "2026-12-20T16:00:00+05:30",
-    "description": "Free entry.",
-    "location": {
-      "@type": "Place",
-      "name": "Arthshila, Okhla Phase II",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Arthshila Delhi"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
-    "name": "Under the Open Sky(2025)",
-    "url": "https://fillum.in/screening/6832",
-    "startDate": "2026-12-20T18:30:00+05:30",
-    "endDate": "2026-12-20T18:30:00+05:30",
-    "description": "Free entry.",
-    "location": {
-      "@type": "Place",
-      "name": "IIC Annexe - Lecture Room 1",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "India International Centre"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
-    "name": "Serpent's Path(1998)",
-    "url": "https://fillum.in/screening/6683",
-    "startDate": "2026-12-20T19:00:00+05:30",
-    "endDate": "2026-12-20T19:00:00+05:30",
-    "description": "Straight off Cure (1997), his international breakthrough, Kiyoshi Kurosawa directed two low-budget films using the same basic premise and the same lead actor (Sho Aikawa) to completely different end..more",
     "location": {
       "@type": "Place",
       "name": "mool, south ex II",
