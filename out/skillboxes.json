@@ -233,6 +233,13 @@
          {
             "@type": "Offer",
             "availability": "InStock",
+            "inventoryLevel": 10,
+            "name": "Regular Couple Stay",
+            "url": "https://www.skillboxes.com/events/ticket/cvb-sbrapwpu"
+         },
+         {
+            "@type": "Offer",
+            "availability": "InStock",
             "inventoryLevel": 50,
             "name": "Early Bird - Group of 6 (VIP)",
             "url": "https://www.skillboxes.com/events/ticket/cvb-sbrapwpu"
@@ -810,7 +817,7 @@
             "@type": "Offer",
             "availability": "InStock",
             "description": "An additional cover of INR 500 applicable at the door, fully redeemable against Food and Beverage.\n",
-            "inventoryLevel": 424,
+            "inventoryLevel": 419,
             "name": "GA Pass",
             "url": "https://www.skillboxes.com/events/ticket/grassroots-wednesdays-femme-music-showcase-sbplszps"
          }

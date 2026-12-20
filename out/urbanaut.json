@@ -1,119 +1,6 @@
 [
   {
     "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "St+art Strolling! : Lodhi Art District Guided Walk",
-    "description": "You may have walked past these walls countless times. But how much of their stories have you really seen?Join St+art for a walk through Lodhi Art District, India's first open-air public art district. Explore the murals, the stories behind them, and the many details that often go unnoticed in the everyday rhythm of the neighbourhood. The walk offers a closer look at the artworks, artists, ideas and histories that shape these familiar arches.With new routes, behind the scenes stories and a deeper look at the district, this is an invitation to rediscover Lodhi, one wall at a time.It is time to St+art Strolling!This is a 2 hour experience with one break.Language: English",
-    "startDate": "2026-12-19T10:00:00+05:30",
-    "endDate": "2026-12-20T12:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "18, Lodhi Rd, Gokalpuri, Institutional Area, Lodi Colony, New Delhi, Delhi 110003, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.58536280000000000000",
-        "longitude": "77.22333490000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": "750.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "St+art India",
-      "url": "https://urbanaut.app/partner/startindia"
-    },
-    "url": "https://urbanaut.app/spot/start-strolling-lodhi-art-district-guided-walk-18444",
-    "keywords": [
-      "Walking Tour",
-      "Guided tour",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "The Winter Supperclub by Rosei Ghara",
-    "description": "The Winter Supperclub by Rosei GharaThere is something particularly comforting about winters in Odisha, kitchens filled with the aroma of freshly made pithas, seasonal greens from local markets, slow-cooked gravies and meals that bring everyone together around the table.This December, Rosei Ghara brings that warmth to Delhi through an intimate winter dining experience celebrating the flavours, traditions and seasonal abundance of Odisha.A Celebration of Seasonal Odia CookingDiscover a thoughtfully curated multi-course menu featuring traditional pithas, winter produce, fragrant spices, comforting regional delicacies and recipes rooted in Odia households. Each course offers a glimpse into the culinary traditions of Odisha, where seasonality, simplicity and flavour go hand in hand.An Intimate, Founder-Led Dining ExperienceHosted by Rosei Ghara\u2019s founders, Aditi and Anubhuti, at their dining space in Shahpur Jat, the supperclub is designed to feel like being welcomed into an Odia home. Expect warm hospitality, personal anecdotes, conversations around food and the stories behind what arrives on your plate.What Makes It Special- A specially curated winter menu celebrating Odisha\u2019s seasonal ingredients.- Traditional recipes and regional delicacies rarely found on restaurant menus in Delhi.- An intimate dining experience personally hosted by the founders.- Culinary storytelling that explores Odisha\u2019s food, culture and winter traditions.- A shared table bringing together curious diners and food lovers.More than just a meal, the Winter Supperclub is an invitation to slow down, discover a lesser-explored cuisine and experience the quiet joys of an Odia winter.Two weekends only : 11\u201313 December & 18\u201320 December 2026Venue: Rosei Ghara, Shahpur Jat, New DelhiLimited seating.",
-    "startDate": "2026-12-19T20:00:00+05:30",
-    "endDate": "2026-12-20T22:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Shahpur Jat, Siri Fort, New Delhi, Delhi 110049, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.54878510000000000000",
-        "longitude": "77.21596509999999000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": "2625.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Rosei Ghara",
-      "url": "https://urbanaut.app/partner/roseighara"
-    },
-    "url": "https://urbanaut.app/spot/the-winter-supperclub-by-rosei-ghara",
-    "keywords": [
-      "Leisure",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Mehrauli Heritage Walk- Ruins and Breakfast",
-    "description": "Join Mehrauli: Ruins and Breakfast heritage walk, tracing Delhi's oldest neighborhood from Bhool Bhulaiyya's Mughal maze through bazaar lanes, Sita Ram Sweets' history, 7 city tales, to Mehrauli Park's tombs and stepwells.Expect architect-led insights into 1,000 years of architecture, Sufi lore, and living culture over 2 km \u2013 immersive stories, photo stops, no crowds. Easy stroll for 20-30 culture enthusiasts; ends with a complimentary breakfast.Perfect for urban explorers seeking Delhi's layered roots.\u00a0",
-    "startDate": "2026-12-20T08:30:00+05:30",
-    "endDate": "2026-12-20T10:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Anuvrat Marg, opposite Qutab Minar Metro Station, Christian Colony, Mehrauli, New Delhi, Delhi 110030, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.52020410000000000000",
-        "longitude": "77.18767900000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "450.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Riwayat Walks",
-      "url": "https://urbanaut.app/partner/riwayatwalks"
-    },
-    "url": "https://urbanaut.app/spot/mehraulibreakfast",
-    "keywords": [
-      "Walking Tour",
-      "History & heritage",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "EducationEvent",
     "name": "Serenity Surrender Basic Healing Workshop",
     "description": "The Serenity Surrender Basic Healing Workshop is a 3 day Course which empowers individuals to unlock their potential and reclaim the Joy and Love of life through different levels of Energy Healing. This Workshop includes many activities, discussions and healings on:Tapping into the Higher Consciousness through the Clair SensesKarmic Patterns and RelationshipsAlignment of Energy CentresWhite Light MeditationHealing Through EmotionsDissolving unwanted Radiations and Negative EnergiesHealing Stress & Mental AgonyFinances and its role in LifeResolving Bodily AilmentsManifestation of DesiresMany more activities & DiscussionsThe Workshop enables the participants to live through a higher awareness and ability to resolve any situations in life.",
@@ -183,6 +70,81 @@
       "Adventure",
       "Wellness",
       "Active",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "St+art Strolling! : Lodhi Art District Guided Walk",
+    "description": "You may have walked past these walls countless times. But how much of their stories have you really seen?Join St+art for a walk through Lodhi Art District, India's first open-air public art district. Explore the murals, the stories behind them, and the many details that often go unnoticed in the everyday rhythm of the neighbourhood. The walk offers a closer look at the artworks, artists, ideas and histories that shape these familiar arches.With new routes, behind the scenes stories and a deeper look at the district, this is an invitation to rediscover Lodhi, one wall at a time.It is time to St+art Strolling!This is a 2 hour experience with one break.Language: English",
+    "startDate": "2026-12-20T10:00:00+05:30",
+    "endDate": "2026-12-20T12:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "18, Lodhi Rd, Gokalpuri, Institutional Area, Lodi Colony, New Delhi, Delhi 110003, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.58536280000000000000",
+        "longitude": "77.22333490000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": "750.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "St+art India",
+      "url": "https://urbanaut.app/partner/startindia"
+    },
+    "url": "https://urbanaut.app/spot/start-strolling-lodhi-art-district-guided-walk-18444",
+    "keywords": [
+      "Walking Tour",
+      "Guided tour",
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "The Winter Supperclub by Rosei Ghara",
+    "description": "The Winter Supperclub by Rosei GharaThere is something particularly comforting about winters in Odisha, kitchens filled with the aroma of freshly made pithas, seasonal greens from local markets, slow-cooked gravies and meals that bring everyone together around the table.This December, Rosei Ghara brings that warmth to Delhi through an intimate winter dining experience celebrating the flavours, traditions and seasonal abundance of Odisha.A Celebration of Seasonal Odia CookingDiscover a thoughtfully curated multi-course menu featuring traditional pithas, winter produce, fragrant spices, comforting regional delicacies and recipes rooted in Odia households. Each course offers a glimpse into the culinary traditions of Odisha, where seasonality, simplicity and flavour go hand in hand.An Intimate, Founder-Led Dining ExperienceHosted by Rosei Ghara\u2019s founders, Aditi and Anubhuti, at their dining space in Shahpur Jat, the supperclub is designed to feel like being welcomed into an Odia home. Expect warm hospitality, personal anecdotes, conversations around food and the stories behind what arrives on your plate.What Makes It Special- A specially curated winter menu celebrating Odisha\u2019s seasonal ingredients.- Traditional recipes and regional delicacies rarely found on restaurant menus in Delhi.- An intimate dining experience personally hosted by the founders.- Culinary storytelling that explores Odisha\u2019s food, culture and winter traditions.- A shared table bringing together curious diners and food lovers.More than just a meal, the Winter Supperclub is an invitation to slow down, discover a lesser-explored cuisine and experience the quiet joys of an Odia winter.Two weekends only : 11\u201313 December & 18\u201320 December 2026Venue: Rosei Ghara, Shahpur Jat, New DelhiLimited seating.",
+    "startDate": "2026-12-20T13:00:00+05:30",
+    "endDate": "2026-12-20T22:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Shahpur Jat, Siri Fort, New Delhi, Delhi 110049, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.54878510000000000000",
+        "longitude": "77.21596509999999000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": "2625.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Rosei Ghara",
+      "url": "https://urbanaut.app/partner/roseighara"
+    },
+    "url": "https://urbanaut.app/spot/the-winter-supperclub-by-rosei-ghara",
+    "keywords": [
+      "Leisure",
+      "Food & drink",
       "URBANAUT"
     ]
   },
