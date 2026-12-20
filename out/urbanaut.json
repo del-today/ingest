@@ -1,118 +1,6 @@
 [
   {
     "@context": "https://schema.org",
-    "@type": "EducationEvent",
-    "name": "Serenity Surrender Basic Healing Workshop",
-    "description": "The Serenity Surrender Basic Healing Workshop is a 3 day Course which empowers individuals to unlock their potential and reclaim the Joy and Love of life through different levels of Energy Healing. This Workshop includes many activities, discussions and healings on:Tapping into the Higher Consciousness through the Clair SensesKarmic Patterns and RelationshipsAlignment of Energy CentresWhite Light MeditationHealing Through EmotionsDissolving unwanted Radiations and Negative EnergiesHealing Stress & Mental AgonyFinances and its role in LifeResolving Bodily AilmentsManifestation of DesiresMany more activities & DiscussionsThe Workshop enables the participants to live through a higher awareness and ability to resolve any situations in life.",
-    "startDate": "2026-12-20T09:00:00+05:30",
-    "endDate": "2026-12-20T17:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "NSIC Estate, Okhla Phase III, Okhla Industrial Estate, New Delhi, Delhi, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.54836930000000000000",
-        "longitude": "77.26565880000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "25+",
-    "offers": {
-      "@type": "Offer",
-      "price": "20000.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "HealThroughNature-HTN",
-      "url": "https://urbanaut.app/partner/healthroughnature-htn"
-    },
-    "url": "https://urbanaut.app/spot/serenity-surrender-basic-healing-workshop",
-    "keywords": [
-      "Workshop",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "The Last Rep at REPPP",
-    "description": "The Last Rep at REPPP is one last SWAG-style fitness party before we wrap up the year!A morning of dance, pickleball, cricket and good company!We're starting with a little pickleball, turning up the energy with a Christmas & Bollywood dance workout, and keeping the fun going with some cricket, pickleball and a community social. No big goals, no perfect moves, no pressure. Just good music, good games and even better company.Here's the plan:10:00 AM - Light Pickleball Game  10:30 AM - Christmas & Bollywood Dance Workout  11:00 AM \u2013 12:00 PM - Cricket, Pickleball & Community SocialSee you at the party! \u2728",
-    "startDate": "2026-12-20T10:00:00+05:30",
-    "endDate": "2026-12-20T12:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "near Qutab Minar Metro Station, Aam Bagh, Ladha Sarai Village, Mehrauli, New Delhi, Delhi 110030, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.51514850000000000000",
-        "longitude": "77.18640390000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "279.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Sweat Like a Girl",
-      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
-    },
-    "url": "https://urbanaut.app/spot/swag123",
-    "keywords": [
-      "Adventure",
-      "Wellness",
-      "Active",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "St+art Strolling! : Lodhi Art District Guided Walk",
-    "description": "You may have walked past these walls countless times. But how much of their stories have you really seen?Join St+art for a walk through Lodhi Art District, India's first open-air public art district. Explore the murals, the stories behind them, and the many details that often go unnoticed in the everyday rhythm of the neighbourhood. The walk offers a closer look at the artworks, artists, ideas and histories that shape these familiar arches.With new routes, behind the scenes stories and a deeper look at the district, this is an invitation to rediscover Lodhi, one wall at a time.It is time to St+art Strolling!This is a 2 hour experience with one break.Language: English",
-    "startDate": "2026-12-20T10:00:00+05:30",
-    "endDate": "2026-12-20T12:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "18, Lodhi Rd, Gokalpuri, Institutional Area, Lodi Colony, New Delhi, Delhi 110003, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.58536280000000000000",
-        "longitude": "77.22333490000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": "750.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "St+art India",
-      "url": "https://urbanaut.app/partner/startindia"
-    },
-    "url": "https://urbanaut.app/spot/start-strolling-lodhi-art-district-guided-walk-18444",
-    "keywords": [
-      "Walking Tour",
-      "Guided tour",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "FoodEvent",
     "name": "The Winter Supperclub by Rosei Ghara",
     "description": "The Winter Supperclub by Rosei GharaThere is something particularly comforting about winters in Odisha, kitchens filled with the aroma of freshly made pithas, seasonal greens from local markets, slow-cooked gravies and meals that bring everyone together around the table.This December, Rosei Ghara brings that warmth to Delhi through an intimate winter dining experience celebrating the flavours, traditions and seasonal abundance of Odisha.A Celebration of Seasonal Odia CookingDiscover a thoughtfully curated multi-course menu featuring traditional pithas, winter produce, fragrant spices, comforting regional delicacies and recipes rooted in Odia households. Each course offers a glimpse into the culinary traditions of Odisha, where seasonality, simplicity and flavour go hand in hand.An Intimate, Founder-Led Dining ExperienceHosted by Rosei Ghara\u2019s founders, Aditi and Anubhuti, at their dining space in Shahpur Jat, the supperclub is designed to feel like being welcomed into an Odia home. Expect warm hospitality, personal anecdotes, conversations around food and the stories behind what arrives on your plate.What Makes It Special- A specially curated winter menu celebrating Odisha\u2019s seasonal ingredients.- Traditional recipes and regional delicacies rarely found on restaurant menus in Delhi.- An intimate dining experience personally hosted by the founders.- Culinary storytelling that explores Odisha\u2019s food, culture and winter traditions.- A shared table bringing together curious diners and food lovers.More than just a meal, the Winter Supperclub is an invitation to slow down, discover a lesser-explored cuisine and experience the quiet joys of an Odia winter.Two weekends only : 11\u201313 December & 18\u201320 December 2026Venue: Rosei Ghara, Shahpur Jat, New DelhiLimited seating.",
@@ -150,81 +38,6 @@
   },
   {
     "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Blue Notes Ensemble",
-    "description": "The Blue Notes Ensemble \u2013 Senior Ensemble ShowcaseSince 2008, Blue Notes School of Music has been nurturing a vibrant community of musicians in Delhi, bringing people together through a shared love for music. More than just a music school, it is a space for creative exploration, collaboration and artistic expression, where musicians of all ages discover their voices and grow together.At the heart of this community are the Blue Notes Ensembles, which provide a platform for students to explore different musical styles, experiment with sounds and experience the magic of performing together. Through regular showcases and in-house recitals, the school continues to bring musicians and audiences closer, creating opportunities for young artists to learn, collaborate and be heard.The Senior Ensemble brings together a talented group of musicians from diverse backgrounds for an eclectic showcase spanning Jazz, Fusion, Funk, Blues, Soul and Instrumental music. Blending improvisation, intricate arrangements and individual expression, the ensemble celebrates the beauty of musical collaboration while showcasing the skill, versatility and creativity of its members.Join us for an evening of diverse sounds, infectious rhythms and musical storytelling, as the next generation of musicians takes the stage to celebrate their passion for making music together.",
-    "startDate": "2026-12-20T13:30:00+05:30",
-    "endDate": "2026-12-20T15:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "M9, Level, block market, 2, M, M Block Market, Greater Kailash II, Greater Kailash, New Delhi, Delhi 110048, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.53415570000000000000",
-        "longitude": "77.24300939999999000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "499.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Depot48",
-      "url": "https://urbanaut.app/partner/depot48"
-    },
-    "url": "https://urbanaut.app/spot/blue-notes-ensemble",
-    "keywords": [
-      "Live GIG",
-      "Local",
-      "Music",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Christmas Theme Picnic",
-    "description": "\ud83c\udf84\ud83c\udf81 A CHRISTMAS PICNIC WITH STRANGERS WHO MIGHT JUST BECOME FRIENDS! \u2764\ufe0fThis Christmas, let's get together for good food, music, games and conversations that turn strangers into familiar faces. \u2728Shoshabaazi is hosting a Christmas Picnic & Potluck at Lodhi Garden, and you're invited!Here's what's waiting for you:\ud83e\uddfa A potluck full of delicious food\ud83c\udf85 Secret Santa surprises\ud83c\udfb2 Fun games & playful moments\ud83c\udfb8 A little jamming session\ud83d\udcac Fun conversations and new friendships\ud83c\udf84 A whole lot of Christmas cheer!A little something to bring:\ud83c\udf71 Bring a dish to share at the picnic.\ud83c\udf81 Bring a small wrapped gift for Secret Santa. (You might just make someone's day!)\ud83d\udcc5 20 December 2026, Sunday\u23f0 2:00 PM onwards\ud83d\udccd Lodhi Garden, DelhiCome hungry, bring a little gift, and leave with a heart full of memories. \u2764\ufe0fNo networking. No pressure. Just good people and good times.DM us to be a part of it! \ud83c\udf84",
-    "startDate": "2026-12-20T14:00:00+05:30",
-    "endDate": "2026-12-20T17:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Lodhi Rd, Lodhi Gardens, Lodhi Estate, New Delhi, Delhi 110003, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.59309590000000000000",
-        "longitude": "77.21967939999999000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": "299.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Shoshabaazi",
-      "url": "https://urbanaut.app/partner/shoshabaazi"
-    },
-    "url": "https://urbanaut.app/spot/christmas-theme-picnic",
-    "keywords": [
-      "History & heritage",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "Event",
     "name": "Shimmi Wonderland Hafla",
     "description": "Hafla is an Arabic word that means a party, celebration, or social gathering. Join us for a very merry evening of performances, dancing and indefinite fun!\u00a0Kids 6 and below enter free!",
@@ -257,76 +70,6 @@
     "keywords": [
       "Live GIG",
       "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Dead Politics Society- Live Podcast",
-    "description": "Politics makes you go WTF? Good. You're in the right room.Live podcast with Meghnad S (author, Citizen Sane), Vimoh and Dr. MedusaWhat it really means to be a citizen, how ideologies actually work, and how to stay sane in Indian democracy - no textbook, no jargon, just real talk, anecdotes and chaos.Come for the politics. Stay for the sanity check.",
-    "startDate": "2026-12-20T16:00:00+05:30",
-    "endDate": "2026-12-20T18:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "ShellBeacon Patio Cafe, 3rd Floor, 1A/1, Hauz Khas Village, Deer Park, Hauz Khas, New Delhi, Delhi 110016, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.55470520000000000000",
-        "longitude": "77.19515770000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "799.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Dead Politics Society",
-      "url": "https://urbanaut.app/partner/dead-politics-society"
-    },
-    "url": "https://urbanaut.app/spot/deadpoliticssocietylivepodcast",
-    "keywords": [
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Hunting The Mind Of A Killer",
-    "description": "HUNTING THE MIND OF A KILLERA Perfect Crime Doesn't Exist.An OutClass Bar Lecture with Gaurav Gill - As featured 2 times on Raj Shamani's Figuring Out podcast.\u00a0What goes through the mind of someone who commits murder? Can a person's words reveal more than they intend to? Do seemingly insignificant behavioural changes hold clues? And can someone really commit the perfect crime?Every crime leaves behind more than physical evidence. There are statements to examine, behavioural patterns to understand, inconsistencies to question and psychological clues that may help investigators piece together what really happened.But finding those clues requires more than instinct. It requires understanding how the human mind works.Join Gaurav Gill, Consultant Psychologist, Body Language Expert and Statement Analyst, for an intriguing evening that takes you inside the psychology of criminal behaviour and the art of investigative analysis.Drawing on real-world investigative experience, forensic psychology and behavioural science, Gaurav will explore how professionals examine the minds, words and behaviour of individuals involved in criminal investigations.From understanding the psychology behind violent behaviour to analysing statements, recognising behavioural inconsistencies and examining the subtle ways people communicate, discover how investigators look beyond what is immediately visible.Because sometimes, the most revealing clues aren't found where you expect them.And perhaps, a perfect crime isn't as perfect as it seems.WHAT YOU'LL DISCOVER- Inside the Mind of a Killer: Explore the psychological factors, behavioural patterns and thought processes associated with violent and criminal behaviour.- The Psychology of Deception: Understand how investigators examine verbal and non-verbal behaviour when assessing potentially deceptive statements.- When Words Give You Away: Discover Statement Analysis and how language choices, distancing expressions, unnecessary details and inconsistencies can become important areas of investigation.- Reading Behaviour Under Pressure: Understand how stress, emotional responses and changes in behaviour are examined in investigative settings \u2014 without falling for popular body-language myths.- The Clues People Leave Behind: Explore how seemingly insignificant behavioural details, contradictions and psychological patterns can contribute to an investigation.WHO IS THIS FOR?The curious. The analytical. The people fascinated by the darker side of human psychology.Whether you're a true-crime enthusiast, a psychology student, a law or criminology student, a working professional, or simply someone intrigued by what makes people capable of extraordinary acts, this session will offer a fascinating new perspective.No prior knowledge of psychology or criminology is required. Just bring your curiosity.ABOUT YOUR SPEAKERGaurav Gill is a Consultant Psychologist, India's #1 Body Language Expert and Statement Analyst, with extensive experience working with law enforcement agencies, forensic professionals and academic institutions across India.He has trained over 100,000 students and law enforcement personnel and has conducted specialised sessions for organisations including Delhi Police Crime Branch AHTU, CISF, RPF, GRP and other police and investigative agencies.He has also delivered expert sessions at institutions including the National Forensic Sciences University and Rashtriya Raksha University.Featured on Raj Shamani's Figuring Out podcast TWICE, Gaurav brings together behavioural science, forensic psychology and real-world investigative experience to make the complexities of human behaviour accessible and fascinating.THEOUTCLASS EXPERIENCEWe believe the best conversations don't always happen in classrooms.TheOutClass brings powerful ideas and fascinating people into bars and caf\u00e9s, creating a space where you can enjoy a drink, discover something unexpected and leave with more to think about \u2014 and talk about.Come for the drink. Stay for the thought.",
-    "startDate": "2026-12-20T16:00:00+05:30",
-    "endDate": "2026-12-20T18:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Commercial Complex B 6/7-22 Opp Deer Park, Block B6, Humayunpur, Safdarjung Enclave, New Delhi, Delhi 110029, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.55958340000000000000",
-        "longitude": "77.19693000000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "899.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "TheOutClass",
-      "url": "https://urbanaut.app/partner/theoutclass"
-    },
-    "url": "https://urbanaut.app/spot/hunting-the-mind-of-a-killer",
-    "keywords": [
       "URBANAUT"
     ]
   },
@@ -1570,6 +1313,42 @@
       "Live GIG",
       "Local",
       "Music",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "PPT Party",
+    "description": "An evening of ideas, opinions & intellectual chaos.Ever had an oddly specific obsession, an unpopular opinion, a rabbit hole you couldn\u2019t climb out of, or an idea that absolutely deserves a PowerPoint presentation?\u00a0Well, this is your stage.Kyuki invites you to its very first PPT Party, an evening where curious minds come together to present their ideas, defend their theories, share their niche interests and perhaps convince everyone else that they\u2019re right.From obscure historical discoveries and bizarre theories to philosophical debates, pop culture deep dives and completely unhinged arguments; there\u2019s no topic too niche or too ridiculous.\u00a0All you need is a PowerPoint and something to say.Expect interesting people, unexpected perspectives, a little friendly debate, food, drinks and an evening of ideas worth sharing.Come curious. Leave entertained.THE DETAILS\ud83d\udcc5 Wednesday, 6 January 2027\u23f0 7:30 PM \u2013 9:00 PM\ud83d\udccd Defence Colony, New DelhiFood & drinks included.Hosted by KYUKI \u2014 An Editorial House for the Curious.",
+    "startDate": "2027-01-06T19:30:00+05:30",
+    "endDate": "2027-01-06T21:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Defence Colony, New Delhi, Delhi, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.57404670000000000000",
+        "longitude": "77.23088260000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "599.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Kyuki",
+      "url": "https://urbanaut.app/partner/kyuki"
+    },
+    "url": "https://urbanaut.app/spot/ppt-party",
+    "keywords": [
+      "Art & culture",
       "URBANAUT"
     ]
   },

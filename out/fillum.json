@@ -1,11 +1,28 @@
 [
   {
     "@type": "ScreeningEvent",
-    "name": "The Man Who Stole the Sun(1979)",
-    "url": "https://fillum.in/screening/6681",
-    "startDate": "2026-12-20T12:30:00+05:30",
-    "endDate": "2026-12-20T12:30:00+05:30",
-    "description": "A Japanese science teacher creates a homemade atomic bomb, and threatens to use it unless his strange demands, which include a Rolling Stones concert, are met.Doors will be shut when the screeni..more",
+    "name": "Under the Open Sky(2025)",
+    "url": "https://fillum.in/screening/6832",
+    "startDate": "2026-12-20T18:30:00+05:30",
+    "endDate": "2026-12-20T18:30:00+05:30",
+    "description": "Free entry.",
+    "location": {
+      "@type": "Place",
+      "name": "IIC Annexe - Lecture Room 1",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "India International Centre"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Serpent's Path(1998)",
+    "url": "https://fillum.in/screening/6683",
+    "startDate": "2026-12-20T19:00:00+05:30",
+    "endDate": "2026-12-20T19:00:00+05:30",
+    "description": "Straight off Cure (1997), his international breakthrough, Kiyoshi Kurosawa directed two low-budget films using the same basic premise and the same lead actor (Sho Aikawa) to completely different end..more",
     "location": {
       "@type": "Place",
       "name": "mool, south ex II",
@@ -18,19 +35,121 @@
   },
   {
     "@type": "ScreeningEvent",
-    "name": "Nobody Knows(2004)",
-    "url": "https://fillum.in/screening/6682",
-    "startDate": "2026-12-20T16:00:00+05:30",
-    "endDate": "2026-12-20T16:00:00+05:30",
-    "description": "Abandoned by their mother, four children try to forge a life within the confines of a small Tokyo apartment. Devising their own set of rules, the children find a way to sustain themselves until they..more",
+    "name": "Fantastic Voyage(1966)",
+    "url": "https://fillum.in/screening/6828",
+    "startDate": "2026-12-24T18:00:00+05:30",
+    "endDate": "2026-12-24T18:00:00+05:30",
+    "description": "Free entry.",
     "location": {
       "@type": "Place",
-      "name": "mool, south ex II",
-      "address": "South Ex II, New Delhi"
+      "name": "IIC Annexe - Lecture Room 1",
+      "address": "Delhi"
     },
     "organizer": {
       "@type": "Organization",
-      "name": "Out of Sequence"
+      "name": "India International Centre"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "We Cry Together(2026)",
+    "url": "https://fillum.in/screening/6852",
+    "startDate": "2026-12-26T16:00:00+05:30",
+    "endDate": "2026-12-26T16:00:00+05:30",
+    "description": "We Cry Together is a short film directed by Abhinav KJ and produced by Meraki Productions.PremiseA romantic drama thriller about Ayaan who is frustrated by his constant arguments with his part..more",
+    "location": {
+      "@type": "Place",
+      "name": "Karkhana Collective, Mahavir Enclave",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Meraki Productions"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Empire of Threads(2016)",
+    "url": "https://fillum.in/screening/6838",
+    "startDate": "2026-12-27T16:00:00+05:30",
+    "endDate": "2026-12-27T16:00:00+05:30",
+    "description": "Free entry.",
+    "location": {
+      "@type": "Place",
+      "name": "Arthshila, Okhla Phase II",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Arthshila Delhi"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Fitzcarraldo(1982)",
+    "url": "https://fillum.in/screening/6801",
+    "startDate": "2027-01-29T18:00:00+05:30",
+    "endDate": "2027-01-29T18:00:00+05:30",
+    "description": "Registration requirement yet to be out. As part of Werner Herzog retrospective. Followed by Q&A.",
+    "location": {
+      "@type": "Place",
+      "name": "PVR Plaza, CP",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Film Heritage Foundation"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Aguirre, the Wrath of God(1972)",
+    "url": "https://fillum.in/screening/6802",
+    "startDate": "2027-01-30T13:00:00+05:30",
+    "endDate": "2027-01-30T13:00:00+05:30",
+    "description": "As part of Werner Herzog retrospective.",
+    "location": {
+      "@type": "Place",
+      "name": "India Habitat Centre",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Film Heritage Foundation"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Into the Abyss(2011)",
+    "url": "https://fillum.in/screening/6803",
+    "startDate": "2027-01-30T16:00:00+05:30",
+    "endDate": "2027-01-30T16:00:00+05:30",
+    "description": "As part of Werner Herzog retrospective.",
+    "location": {
+      "@type": "Place",
+      "name": "India Habitat Centre",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Film Heritage Foundation"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Encounters at the End of the World(2008)",
+    "url": "https://fillum.in/screening/6804",
+    "startDate": "2027-01-30T19:00:00+05:30",
+    "endDate": "2027-01-30T19:00:00+05:30",
+    "description": "As part of Werner Herzog retrospective.",
+    "location": {
+      "@type": "Place",
+      "name": "India Habitat Centre",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Film Heritage Foundation"
     }
   }
 ]
