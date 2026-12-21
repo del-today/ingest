@@ -52,6 +52,23 @@
   },
   {
     "@type": "ScreeningEvent",
+    "name": "In Focus - Documentary Screenings",
+    "url": "https://fillum.in/event/6871",
+    "startDate": "2026-12-27T17:30:00+05:30",
+    "endDate": "2026-12-27T17:30:00+05:30",
+    "description": "A curated lens on stories that matter.\u00b7 Tana Bana by Jayati WadhawanThe documentary captures the lives of migrant women who have been weaving Khadi in Punjab for over 40 years, using the stag..more",
+    "location": {
+      "@type": "Place",
+      "name": "Attic 77, GK-2",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Attic 77"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
     "name": "Fitzcarraldo(1982)",
     "url": "https://fillum.in/screening/6801",
     "startDate": "2027-01-29T18:00:00+05:30",
@@ -107,6 +124,23 @@
     "url": "https://fillum.in/screening/6804",
     "startDate": "2027-01-30T19:00:00+05:30",
     "endDate": "2027-01-30T19:00:00+05:30",
+    "description": "As part of Werner Herzog retrospective.",
+    "location": {
+      "@type": "Place",
+      "name": "India Habitat Centre",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Film Heritage Foundation"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Grizzly Man(2005)",
+    "url": "https://fillum.in/screening/6805",
+    "startDate": "2027-01-31T13:00:00+05:30",
+    "endDate": "2027-01-31T13:00:00+05:30",
     "description": "As part of Werner Herzog retrospective.",
     "location": {
       "@type": "Place",
