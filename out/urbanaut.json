@@ -77,42 +77,6 @@
   {
     "@context": "https://schema.org",
     "@type": "FoodEvent",
-    "name": "Christmas in Malabar",
-    "description": "Christmas in Malabar: A Festive Supper Club by Draavin CanteenStep away from the winter chill and pull up a chair at our festive table for a warm, nostalgic celebration of a traditional Kerala Christmas. Draavin Canteen invites you to come together in the spirit of the season and experience the comforting traditions and festive atmosphere of Christmas in Malabar. Slow down, savour the feeling of a shared festive supper, and enjoy a heartfelt celebration inspired by Kerala\u2019s Christmas heritage.",
-    "startDate": "2026-12-24T13:00:00+05:30",
-    "endDate": "2026-12-25T15:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Draavin Canteen, Ground Floor 01, DLF Downtown 2, Ambience Island, DLF Phase 3, Sector 24, Gurugram, Haryana 122010, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.50307550000000000000",
-        "longitude": "77.09577970000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "2413.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Draavin Canteen",
-      "url": "https://urbanaut.app/partner/draavin-canteen"
-    },
-    "url": "https://urbanaut.app/spot/christmas-in-malabar",
-    "keywords": [
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
     "name": "Manifest & Mic Drop",
     "description": "Pre-Christmas requires a bash and the girls are taking over Gonzo for a karaoke and vision board making party. Come in, grab a drink, and make your board for 2027 with magazines, cut-outs, stickers and everything else you'll need. Then the mic goes round until close. Solo, duet, or drag your whole table up, whatever you like. You take your board home at the end of the night.Come alone or bring your girls. Either way you'll leave knowing a few more people.Your ticket includes1 drinkYour vision board kitThe mic, all nightBedazzling corner Goodiesss (always) ",
     "startDate": "2026-12-24T19:30:00+05:30",
@@ -255,6 +219,42 @@
     "keywords": [
       "Adventure",
       "Festival",
+      "Food & drink",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "Christmas in Malabar",
+    "description": "Christmas in Malabar: A Festive Supper Club by Draavin CanteenStep away from the winter chill and pull up a chair at our festive table for a warm, nostalgic celebration of a traditional Kerala Christmas. Draavin Canteen invites you to come together in the spirit of the season and experience the comforting traditions and festive atmosphere of Christmas in Malabar. Slow down, savour the feeling of a shared festive supper, and enjoy a heartfelt celebration inspired by Kerala\u2019s Christmas heritage.",
+    "startDate": "2026-12-25T13:00:00+05:30",
+    "endDate": "2026-12-25T15:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Draavin Canteen, Ground Floor 01, DLF Downtown 2, Ambience Island, DLF Phase 3, Sector 24, Gurugram, Haryana 122010, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.50307550000000000000",
+        "longitude": "77.09577970000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "2413.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Draavin Canteen",
+      "url": "https://urbanaut.app/partner/draavin-canteen"
+    },
+    "url": "https://urbanaut.app/spot/christmas-in-malabar",
+    "keywords": [
       "Food & drink",
       "URBANAUT"
     ]
