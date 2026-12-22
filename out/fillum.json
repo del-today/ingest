@@ -18,6 +18,23 @@
   },
   {
     "@type": "ScreeningEvent",
+    "name": "On the Edge - Health System in Crisis(2023)",
+    "url": "https://fillum.in/screening/6876",
+    "startDate": "2026-12-24T18:30:00+05:30",
+    "endDate": "2026-12-24T18:30:00+05:30",
+    "description": "Free entry.",
+    "location": {
+      "@type": "Place",
+      "name": "M. L. Bhartia Auditorium, Alliance Fran\u00e7aise",
+      "address": "Lodhi Road, New Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Alliance Fran\u00e7aise de Delhi"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
     "name": "We Cry Together(2026)",
     "url": "https://fillum.in/screening/6852",
     "startDate": "2026-12-26T16:00:00+05:30",
@@ -31,6 +48,40 @@
     "organizer": {
       "@type": "Organization",
       "name": "Meraki Productions"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Contempt(1963)",
+    "url": "https://fillum.in/screening/6684",
+    "startDate": "2026-12-27T12:30:00+05:30",
+    "endDate": "2026-12-27T12:30:00+05:30",
+    "description": "Jean-Luc Godard\u2019s subversive foray into commercial filmmaking is a star-studded Cinemascope epic. Contempt (Le M\u00e9pris) stars Michel Piccoli as a screenwriter torn between the demands of a proud E..more",
+    "location": {
+      "@type": "Place",
+      "name": "mool, south ex II",
+      "address": "South Ex II, New Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Out of Sequence"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Investigation of a Citizen Above Suspicion(1970)",
+    "url": "https://fillum.in/screening/6685",
+    "startDate": "2026-12-27T15:00:00+05:30",
+    "endDate": "2026-12-27T15:00:00+05:30",
+    "description": "A high-ranking policeman kills his sadomasochistic mistress and deliberately plants clues indicating his responsibility for the crime in a sardonic test to prove if he is above suspicion.The pro..more",
+    "location": {
+      "@type": "Place",
+      "name": "mool, south ex II",
+      "address": "South Ex II, New Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Out of Sequence"
     }
   },
   {
@@ -52,6 +103,23 @@
   },
   {
     "@type": "ScreeningEvent",
+    "name": "Nights of Cabiria(1957)",
+    "url": "https://fillum.in/screening/6686",
+    "startDate": "2026-12-27T17:00:00+05:30",
+    "endDate": "2026-12-27T17:00:00+05:30",
+    "description": "In the fifth of their immortal collaborations, Federico Fellini and the exquisitely expressive Giulietta Masina completed the creation of one of the most indelible characters in all of cinema: Cabir..more",
+    "location": {
+      "@type": "Place",
+      "name": "mool, south ex II",
+      "address": "South Ex II, New Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Out of Sequence"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
     "name": "In Focus - Documentary Screenings",
     "url": "https://fillum.in/event/6871",
     "startDate": "2026-12-27T17:30:00+05:30",
@@ -69,87 +137,19 @@
   },
   {
     "@type": "ScreeningEvent",
-    "name": "Fitzcarraldo(1982)",
-    "url": "https://fillum.in/screening/6801",
-    "startDate": "2027-01-29T18:00:00+05:30",
-    "endDate": "2027-01-29T18:00:00+05:30",
-    "description": "Registration requirement yet to be out. As part of Werner Herzog retrospective. Followed by Q&A.",
+    "name": "Elvis(2022)",
+    "url": "https://fillum.in/screening/6877",
+    "startDate": "2027-01-08T14:00:00+05:30",
+    "endDate": "2027-01-08T14:00:00+05:30",
+    "description": "Free entry.",
     "location": {
       "@type": "Place",
-      "name": "PVR Plaza, CP",
+      "name": "American Center, Kasturba Gandhi Marg",
       "address": "Delhi"
     },
     "organizer": {
       "@type": "Organization",
-      "name": "Film Heritage Foundation"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
-    "name": "Aguirre, the Wrath of God(1972)",
-    "url": "https://fillum.in/screening/6802",
-    "startDate": "2027-01-30T13:00:00+05:30",
-    "endDate": "2027-01-30T13:00:00+05:30",
-    "description": "As part of Werner Herzog retrospective.",
-    "location": {
-      "@type": "Place",
-      "name": "India Habitat Centre",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Film Heritage Foundation"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
-    "name": "Into the Abyss(2011)",
-    "url": "https://fillum.in/screening/6803",
-    "startDate": "2027-01-30T16:00:00+05:30",
-    "endDate": "2027-01-30T16:00:00+05:30",
-    "description": "As part of Werner Herzog retrospective.",
-    "location": {
-      "@type": "Place",
-      "name": "India Habitat Centre",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Film Heritage Foundation"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
-    "name": "Encounters at the End of the World(2008)",
-    "url": "https://fillum.in/screening/6804",
-    "startDate": "2027-01-30T19:00:00+05:30",
-    "endDate": "2027-01-30T19:00:00+05:30",
-    "description": "As part of Werner Herzog retrospective.",
-    "location": {
-      "@type": "Place",
-      "name": "India Habitat Centre",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Film Heritage Foundation"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
-    "name": "Grizzly Man(2005)",
-    "url": "https://fillum.in/screening/6805",
-    "startDate": "2027-01-31T13:00:00+05:30",
-    "endDate": "2027-01-31T13:00:00+05:30",
-    "description": "As part of Werner Herzog retrospective.",
-    "location": {
-      "@type": "Place",
-      "name": "India Habitat Centre",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Film Heritage Foundation"
+      "name": "American Center New Delhi"
     }
   }
 ]

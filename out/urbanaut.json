@@ -1,43 +1,6 @@
 [
   {
     "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "GFT: December Edition in Vasant Vihar",
-    "description": "Grounds for Thought: Delhi, December 2026A Blue Tokai \u00d7 unLecture Series: Three evenings, Three very different conversations.Grounds for Thought brings researchers, scientists, and thinkers out of their institutions and into rooms full of curious people, where the conversation goes somewhere a classroom rarely does. This December in Delhi runs from superhero comics and myth to the minimum wage, from the psychology of financial decisions to the many Delhis that came before this one, closing out the year with a hard look at the cost of the IIT dream.22nd December: Priyani Roy ChoudhuryThe Idea of Delhi: A Historical View Through the Arts With every shift in power, a new Delhi has risen on top of the old \u2014 Lalkot, Mehrauli, Shahjahanabad, Raisina Hill, New Delhi. Priyani Roy Choudhury, an independent scholar of Mughal art and architecture and former doctoral fellow at Berlin's Museum of Islamic Art, argues the city has always been as much an idea as a place, shaped by shifting dreams and the pursuit of power. Working through illustrated manuscripts, a medieval European atlas, early cinema, and even a Tintin comic, this session traces how Delhi was seen, desired, and remembered from its medieval Sultanate past through to the mid-twentieth century.",
-    "startDate": "2026-12-22T18:30:00+05:30",
-    "endDate": "2026-12-22T20:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "No 59, PVR Priya Complex, Basant Lok, Vasant Vihar, New Delhi, Delhi 110057, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.55737140000000000000",
-        "longitude": "77.16439730000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "16+",
-    "offers": {
-      "@type": "Offer",
-      "price": "300.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "unLecture",
-      "url": "https://urbanaut.app/partner/unlecture"
-    },
-    "url": "https://urbanaut.app/spot/gft-december-edition-in-vasant-vihar",
-    "keywords": [
-      "Workshop",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "Event",
     "name": "Sad Boy Hours: An Urdu Ambient Mixtape",
     "description": "Sad Boy Hours : An Urdu Ambient Mixtape | Sajid Rizvi Trio ft. Marcus Kamei & Ashish MasihSajid Rizvi is a Delhi based singer, guitarist and songwriter with over eleven years on stage across India and abroad. Trained at KM Music Conservatory, Chennai and True School of Music, Mumbai, he has presented a multilingual solo show at London's Nehru Centre, busked in Paris, and performs regularly at The Piano Man, Quorum and Le M\u00e9ridien. His debut original \"\"Deep Jale\"\" received nationwide radio airplay and has been featured by Rolling Stone India.For Sad Boy Hours he is joined by Marcus Kamei on electric guitar and Ashish Masih on drums. Together they revisit the songs a generation grew up with on cassettes and late night radio: Kaavish, Strings, Jal, Fuzon, Bayaan, Atif Aslam, Coke Studio favourites and Nusrat Fateh Ali Khan, rearranged as a trio with textured drums, tambourine and electric guitar.Why Depot48: these are songs people know by heart but rarely hear live. Depot48's intimate listening room lets the audience hear every lyric, share the stories behind the songs, and sing along together.",
@@ -377,6 +340,44 @@
   },
   {
     "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "name": "Pilates & Picante (Manifest Edition)",
+    "description": "Get ready for a little pre-New Year reset! We're bringing you Pilates & Picantes (Manifest Edition) at Dirty Good, for an afternoon of movement, drinks and vision board making party.We'll start with 45 minutes of Pilates session to get moving, followed by some vision board making! Grab your drink, pick your favourite magazines, cut-outs and stickers, and get putting together everything you want your 2027 to look like. Solo, duet, or drag your whole table up, whatever you like. You take your board home at the end of the party.Your ticket includes:Pilates session2 drinksYour vision board kitCome solo or bring your girls. Either way, it's the perfect afternoon to meet new people and have lot of fun together.See you there, girlies!The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
+    "startDate": "2026-12-26T12:30:00+05:30",
+    "endDate": "2026-12-26T14:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Musical Fountain Park, Ground Floor, Block 7A and Block 7B, Within Block 3, One Golden Mile, Shaheed Sudhir Tyagi Marg, Block A, Netaji Nagar, New Delhi, Delhi 110066, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.57073010000000000000",
+        "longitude": "77.18547450000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "599.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sweat Like a Girl",
+      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
+    },
+    "url": "https://urbanaut.app/spot/swagnew",
+    "keywords": [
+      "Wellness",
+      "Workshop",
+      "Active",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "Event",
     "name": "Tughlaqabad - The Cursed City",
     "description": "Join me on a journey through the cursed Tughlaqabad Fort, where history and legend intertwine.Located in Delhi, this massive fort was built in 1321 AD by Ghiyas-ud-din Tughlaq, the founder of the Tughlaq dynasty. Known for its imposing architecture, the fort features towering walls, massive bastions and an extensive network of underground passages, all designed to make it a formidable defensive stronghold.As we explore the ruins, we will delve into the stories of Ghiyas-ud-din Tughlaq and his son, Muhammad bin Tughlaq, and uncover the legends, political rivalries and historical events that continue to shape the story of this fascinating fort.Post-walk gatheringAfter the walk, we will head to 40 Feet Road, possibly Al Nawaz, for a tasting-style early dinner. Participants will be required to arrange their own transportation from Tughlaqabad Fort to the restaurant. We will coordinate the final restaurant details closer to the date.",
@@ -642,6 +643,43 @@
   },
   {
     "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Baddy with Baddies | GK 1",
+    "description": "SWAG Baddy with Baddies is a women-only, badminton meet-up.It is the perfect weekend plan, with some badminton rallies, quick sets of both doubles and singles followed by a coffee and chit chat with the group! This can be the perfect catch-up date for you and your best friend or just the place to meet new friends if you are coming solo!The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
+    "startDate": "2026-12-27T10:00:00+05:30",
+    "endDate": "2026-12-27T11:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Nandi Vithi Rd, N Block, Greater Kailash I, Greater Kailash, New Delhi, Delhi 110048, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.55579910000000000000",
+        "longitude": "77.23527080000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "25+",
+    "offers": {
+      "@type": "Offer",
+      "price": "295.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sweat Like a Girl",
+      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
+    },
+    "url": "https://urbanaut.app/spot/swag128",
+    "keywords": [
+      "Wellness",
+      "Active",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "EducationEvent",
     "name": "Pichwai Art: A hands-on workshop",
     "description": "imply looking to try something creative, this workshop is a wonderful way to connect with India's traditional art and take home something handmade.Step into the beautiful world of Madhubani art, a traditional Indian folk art form known for its intricate patterns, vibrant colours and distinctive motifs.Join us for a fun, relaxed and beginner-friendly painting experience where you will learn the basics of Madhubani painting. No prior painting or artistic experience is required!You will be provided with pre-drawn sheets featuring Madhubani-inspired designs, allowing you to focus on understanding the style, exploring traditional patterns and bringing the artwork to life with colours.Whether you are an art enthusiast or someone simply looking to try something creative, this workshop is a lovely opportunity to slow down, explore a traditional art form and create something of your own.",
@@ -675,6 +713,44 @@
       "Workshop",
       "History & heritage",
       "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Dunk Like A Girl | GK1",
+    "description": "SWAG's Basketball Session is here!Grab your sneakers and bring your best energy - it's time for Dunk Like A Girl \ud83c\udff8, a women-only basketball meet-up where the only goal is to have fun.Whether you've played before or you're trying basketball for the first time, everyone is welcome. We'll play easy games, cheer each other on, and enjoy an hour full of movement, fun, and good vibes.So if you've been looking for an excuse to get back on the court (or step onto one for the first time), this is it.Come solo or with your girls - you'll leave with a great workout, a few new friends, and probably plans for a rematch.The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
+    "startDate": "2026-12-27T10:30:00+05:30",
+    "endDate": "2026-12-27T11:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Nandi Vithi Rd, N Block, Greater Kailash I, Greater Kailash, New Delhi, Delhi 110048, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.55579910000000000000",
+        "longitude": "77.23527080000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "25+",
+    "offers": {
+      "@type": "Offer",
+      "price": "199.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sweat Like a Girl",
+      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
+    },
+    "url": "https://urbanaut.app/spot/swag91",
+    "keywords": [
+      "Leisure",
+      "Wellness",
+      "Active",
       "URBANAUT"
     ]
   },
@@ -1538,6 +1614,43 @@
       "Local",
       "Music",
       "Food & drink",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "THE ART OF MANIFESTATION",
+    "description": "THE ART OF MANIFESTATIONDream Big. Manifest It. Become Your Future Self.What if the life you keep imagining could begin with the way you think today?Manifestation is more than wishful thinking. It is about understanding the connection between your thoughts, beliefs, emotions and actions \u2014 and learning how to align them with the life you want to create.In this engaging and thought-provoking session, explore how your subconscious mind influences the way you see yourself, the decisions you make and the possibilities you pursue.Discover how to:- Understand the power of your subconscious mind and how deeply held beliefs shape your reality.- Identify and overcome limiting beliefs that may be holding you back.- Develop clarity about what you truly want from life.- Use manifestation techniques, visualisation and intention-setting to build a stronger sense of direction.- Align your mindset, energy and everyday actions with the future you envision.Whether you dream of professional success, meaningful relationships, financial abundance, personal growth or simply becoming a better version of yourself, this session will invite you to think beyond your present circumstances and start creating with intention.Because the future doesn't begin when everything falls into place. It begins with the choices you make today.Come curious. Leave inspired. And perhaps, with a whole new vision of what is possible.---MEET YOUR SPEAKERSUSHANT KUMARInternational Fashion Model | Manifestation Coach | Theta Healing PractitionerFrom the corporate world to international fashion runways, Sushant Kumar's journey is a story of reinvention, courage and following a vision beyond the conventional.An ACCA-qualified professional and former PwC employee, Sushant made an unconventional transition from finance to fashion, pursuing a career as an international fashion model.He has walked at London Fashion Week and London Fashion Day, and has worked on fashion shoots with international designers across India and London.Beyond the fashion world, Sushant is a Manifestation Coach, a coach specialising in the subconscious mind and a certified Theta Healing Practitioner.Today, he brings together his experiences of personal transformation, mindset work and subconscious belief systems to help people explore their potential and develop a more intentional approach to life.His philosophy is simple: The life you envision begins with the person you choose to become.AN OUTCLASS EXPERIENCEWhere Ideas Meet Experiences.The Art of Manifestation is an Outclass experience \u2014 a fresh take on learning that brings thought-provoking conversations, expert-led sessions and meaningful interactions into the vibrant setting of bars, caf\u00e9s and social spaces.Founded on the belief that learning doesn't have to be confined to classrooms or conference halls, The Outclass brings people together to explore fascinating ideas, challenge perspectives and leave with something meaningful to take back into their lives.Because a great evening should do more than entertain you. It should leave you thinking.Welcome to The Outclass. Where learning gets a social life.",
+    "startDate": "2027-01-10T15:00:00+05:30",
+    "endDate": "2027-01-10T17:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "3rd floor, G-16B, Hudson Ln, Block G, Vijay Nagar, Delhi, 110009, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.69452480000000000000",
+        "longitude": "77.20396410000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "1099.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "TheOutClass",
+      "url": "https://urbanaut.app/partner/theoutclass"
+    },
+    "url": "https://urbanaut.app/spot/the-art-of-manifestation",
+    "keywords": [
+      "Wellness",
+      "Art & culture",
       "URBANAUT"
     ]
   },
