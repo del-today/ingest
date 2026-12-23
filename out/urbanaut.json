@@ -1,44 +1,6 @@
 [
   {
     "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Sad Boy Hours: An Urdu Ambient Mixtape",
-    "description": "Sad Boy Hours : An Urdu Ambient Mixtape | Sajid Rizvi Trio ft. Marcus Kamei & Ashish MasihSajid Rizvi is a Delhi based singer, guitarist and songwriter with over eleven years on stage across India and abroad. Trained at KM Music Conservatory, Chennai and True School of Music, Mumbai, he has presented a multilingual solo show at London's Nehru Centre, busked in Paris, and performs regularly at The Piano Man, Quorum and Le M\u00e9ridien. His debut original \"\"Deep Jale\"\" received nationwide radio airplay and has been featured by Rolling Stone India.For Sad Boy Hours he is joined by Marcus Kamei on electric guitar and Ashish Masih on drums. Together they revisit the songs a generation grew up with on cassettes and late night radio: Kaavish, Strings, Jal, Fuzon, Bayaan, Atif Aslam, Coke Studio favourites and Nusrat Fateh Ali Khan, rearranged as a trio with textured drums, tambourine and electric guitar.Why Depot48: these are songs people know by heart but rarely hear live. Depot48's intimate listening room lets the audience hear every lyric, share the stories behind the songs, and sing along together.",
-    "startDate": "2026-12-23T21:00:00+05:30",
-    "endDate": "2026-12-23T23:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "M9, Level, block market, 2, M, M Block Market, Greater Kailash II, Greater Kailash, New Delhi, Delhi 110048, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.53415570000000000000",
-        "longitude": "77.24300939999999000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "499.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Depot48",
-      "url": "https://urbanaut.app/partner/depot48"
-    },
-    "url": "https://urbanaut.app/spot/sad-boy-hours-an-urdu-ambient-mixtape",
-    "keywords": [
-      "Live GIG",
-      "Music",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "FoodEvent",
     "name": "Manifest & Mic Drop",
     "description": "Pre-Christmas requires a bash and the girls are taking over Gonzo for a karaoke and vision board making party. Come in, grab a drink, and make your board for 2027 with magazines, cut-outs, stickers and everything else you'll need. Then the mic goes round until close. Solo, duet, or drag your whole table up, whatever you like. You take your board home at the end of the night.Come alone or bring your girls. Either way you'll leave knowing a few more people.Your ticket includes1 drinkYour vision board kitThe mic, all nightBedazzling corner Goodiesss (always) ",
@@ -1235,6 +1197,44 @@
     "url": "https://urbanaut.app/spot/avision-2027",
     "keywords": [
       "Wellness",
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "name": "Being & Becoming: A 4-week programme",
+    "description": "Being & Becoming: A 4-Week Psychologist-Led ProgrammeBeing & Becoming is a 4-week, live online programme facilitated by Muskaan (Counselling Psychologist) designed to bridge who you are right now with who you are stepping into.Rather than relying on fleeting willpower or rigid hustle routines, this structured, reflective space pairs clinical psychology with grounded, everyday tools so you can move forward steadily and sustainably.What You\u2019ll Experience:Journalling for Self-Discovery: Move beyond surface venting with guided, reflective writing prompts.Decode Your Patterns: Understand your emotions, core beliefs, and the recurring loops that keep you feeling stuck.Psychology-Backed Vision Boarding: Create a personal vision board while learning the cognitive and emotional science behind why it works.Identify Internal Blocks: Name what has been holding you back and clarify the exact qualities you wish to inculcate.Aligned Goal-Setting: Set meaningful goals and build the emotional capacity to actually accomplish them.Compassionate Momentum: Learn practical ways to get unstuck through grounded self-talk and self-compassion.Community: You'll get access to a free community of like-minded individuals for support and discussions.Programme Schedule & DetailsDates: 1st January \u2013 24th January 2027 (4 Weeks)Session Days & Timings: Every Wednesday & Sunday | 7:00 PM \u2013 8:00 PM IST (8 live sessions total)Format: Live Online (Session link will be shared upon registration)Facilitator: Muskaan | Counselling Psychologist (Untangling Knots)What to BringA dedicated notebook or journal, a pen, and a quiet, comfortable space where you can reflect uninterrupted.Invest in a small step towards you\u2014reserve your spot today.",
+    "startDate": "2027-01-03T19:00:00+05:30",
+    "endDate": "2027-01-03T20:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "New Delhi, Delhi, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.61392980000000000000",
+        "longitude": "77.20882820000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "1200.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Untangling Knots",
+      "url": "https://urbanaut.app/partner/untanglingknots"
+    },
+    "url": "https://urbanaut.app/spot/being-becoming-a-4-week-programme",
+    "keywords": [
+      "Wellness",
+      "Workshop",
       "Art & culture",
       "URBANAUT"
     ]
@@ -2606,9 +2606,9 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "Delhi Yoga Festival",
-    "description": "A day of movement, breath, sound and dialogue, guided by Eddie Stern, Mini Shastri, Simran Lal, Bani Singh Chadha, Harshvardhan Jhaveri, Aishwarya Sahu, Pause.DXA and more.The day begins with movement and breath, opens into conversation and shared learning through a panel discussion and Q&A with the teachers, and winds down with meditation and sound immersion. Alongside the programme there's a curated marketplace of homegrown wellbeing brands, and time to explore the grounds.Nestled amidst the bustle of the city, Sanskriti Kendra is a hidden urban sanctuary that has preserved nature, art and culture for decades. Lush banyan and arjuna trees, terracotta artefacts displayed in traditional mud houses \u2014 a setting that takes you back to simpler times, when touching grass wasn't an activity to plan but simply part of everyday life.A day to learn, share and connect, with Delhi's yoga community.Program:Saturday \u2014 13.02.2027 10.30 am - 12.00 pm \u2014 Morning practice - Yoga Sangraha with Eddie Stern. 2.30 pm - 3.30 pm \u2014 Panel discussion with Simran Lal, Mini Shastri, Bani Singh Chadha & Natasha Andrews, moderated by Aishwarya Sahu.4.00 pm - 4.45 pm \u2014 Q&A with teachers: Mihir Jogh, Harshvardhan Jhaveri, Surbhi Sachdeva, Shani Dayal, moderated by Eddie Stern.5.00 pm - 6.00 pm \u2014 The closing Sound Experience with Pause.DXA Sunday \u2014 14.02.2027 What if the spirit of Delhi Yoga Festival wasn't limited to a few days each year, but could be experienced throughout the year?Introducing Gurukul Sessions \u2014 a series of intimate, community-led Sunday gatherings where we can continue to practise, explore, learn and connect.Inspired by the spirit of the traditional Gurukul, these sessions create a space for experienced teachers and curious minds to come together through immersive practice workshops, conversations and experiential explorations of Indic knowledge systems and conscious living. More than just a workshop or a yoga class, Gurukul is about learning from one another, discovering new perspectives and building connections through shared experiences.9.30 am - 11.00 am \u2014 Morning practice: Movement & Meditation with Mihir Jogh and Harshvardhan Jhaveri 12.00 pm - 1.00 pm \u2014 Nutrition and Skincare for the New World by Natasha AndrewsPresenters:Eddie Stern \u00b7 Mini Shastri \u00b7 Simran Lal \u00b7 Bani Singh Chadha \u00b7 Harshvardhan Jhaveri \u00b7 Aishwarya Sahu \u00b7 Pause.DXA, and moreTickets Available:Entire event (full weekend) Full day (Saturday) \u2014 10.00 am to 6.00 pm\u2060Morning practice - Yoga Sangraha with Eddie Stern \u2014 10.30 am to 12.00 pm\u2060Sound Experience with Pause.DXA \u2014 5.00 pm to 6.00 pmFull day (Sunday) \u2014 9.00 am to 1.0 pmGurukul Session 1 \u2014 9.30 am to 11.00 amGurukul Session 2 \u2014 12.00 pm to 1 pm",
-    "startDate": "2027-02-13T10:30:00+05:30",
-    "endDate": "2027-02-14T13:00:00+05:30",
+    "description": "A day of movement, breath, sound and dialogue, guided by Eddie Stern, Mini Shastri, Simran Lal, Bani Singh Chadha, Harshvardhan Jhaveri, Aishwarya Sahu, Pause.DXA and more.The day begins with movement and breath, opens into conversation and shared learning through a panel discussion and Q&A with the teachers, and winds down with meditation and sound immersion. Alongside the programme there's a curated marketplace of homegrown wellbeing brands, and time to explore the grounds.Nestled amidst the bustle of the city, Sanskriti Kendra is a hidden urban sanctuary that has preserved nature, art and culture for decades. Lush banyan and arjuna trees, terracotta artefacts displayed in traditional mud houses \u2014 a setting that takes you back to simpler times, when touching grass wasn't an activity to plan but simply part of everyday life.A day to learn, share and connect, with Delhi's yoga community.Program:Saturday \u2014 13.02.2027 9.00 am - 10.30 am \u2014 Morning practice - Yoga Sangraha with Eddie Stern.11.15 pm - 12.15 pm \u2014 Panel discussion with Simran Lal, Bani Singh Chadha & Natasha Andrews, moderated by Aishwarya Sahu1.45 pm - 2.30 pm \u2014 Nutrition and Skincare for the New World by Natasha Andrews3.00 pm - 4.00 pm \u2014 Panel discussion with Prasad Rangnekar, Mini Shastri & Harshvardhan Jhaveri moderated by Aishwarya Sahu5.00 pm - 6.00 pm \u2014 The closing Sound Experience with Pause.DXA Sunday \u2014 14.02.2027What if the spirit of Delhi Yoga Festival wasn't limited to a few days each year, but could be experienced throughout the year?Introducing Gurukul Sessions \u2014 a series of intimate, community-led Sunday gatherings where we can continue to practise, explore, learn and connect.Inspired by the spirit of the traditional Gurukul, these sessions create a space for experienced teachers and curious minds to come together through immersive practice workshops, conversations and experiential explorations of Indic knowledge systems and conscious living.More than just a workshop or a yoga class, Gurukul is about learning from one another, discovering new perspectives and building connections through shared experiences.10.00 am - 11.15 am \u2014 Session 1: Movement & Meditation with Harshvardhan Jhaveri and Myra Khanna 11.30 pm - 12.45 pm \u2014 Session 2: Lecture by Prasad Rangnekar1.45 pm - 2.45 pm \u2014 Q&A with the teachers moderated by Eddie Stern*More sessions and teachers to be added to the schedule*Presenters:Eddie Stern \u00b7 Aishwarya Sahu \u00b7 Prasad Rangnekar \u00b7 Mini Shastri \u00b7 Simran Lal \u00b7 Bani Singh Chadha \u00b7 Harshvardhan Jhaveri \u00b7 Natasha Andrews \u00b7 Pause. DXA \u00b7 Myra Khanna \u00b7 Surbhi Sachdeva \u00b7 Sharan Khanna \u00b7 & moreTickets Available:Entire event (full weekend)Full day (Saturday) \u2014 9.00 am to 6.00 pmFull day (Sunday) \u2014 10.00 am to 2.45 pm",
+    "startDate": "2027-02-13T09:00:00+05:30",
+    "endDate": "2027-02-14T14:45:00+05:30",
     "location": {
       "@type": "Place",
       "address": "Anandagram, Mehrauli-Gurgaon Rd, Anand Gram, Aya Nagar, New Delhi, Delhi 110047, India",
