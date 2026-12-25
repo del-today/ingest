@@ -1,195 +1,6 @@
 [
   {
     "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Women\u2019s Christmas Cake Painting Workshop in Delhi",
-    "description": "Looking for Christmas activities for women in Delhi NCR? Join The Galhood for a festive Christmas cake painting workshop in Delhi! \ud83c\udf84\ud83c\udf82This Christmas, swap the usual plans for an afternoon of creativity, cake and connection.The Galhood is teaming up with Bake Bite by Khyati Bhardwaj to bring women together for a special Christmas-themed cake painting workshop at The Floor by Sanjh Studio, Delhi.Whether you're coming with your girlfriends or joining solo, this is a chance to try something creative, meet like-minded women and enjoy a relaxed afternoon with The Galhood community.What to expect:- A festive, hands-on Christmas cake painting workshop.- A creative experience with Bake Bite.- An opportunity to meet and connect with other women in Delhi NCR.- A relaxed, welcoming space to make new friends and enjoy Christmas together.EVENT DETAILS:Date: December 25, 2026Time: 12 PM \u2013 3 PMVenue: The Floor by Sanjh, DelhiWho can join?This is a women-only experience, open to women who want to explore creative activities, meet new people, make friends and be part of a growing women's community in Delhi NCR.Come solo or bring a friend. There's a place for you! \u2764\ufe0f",
-    "startDate": "2026-12-25T12:00:00+05:30",
-    "endDate": "2026-12-25T15:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Gali No 1, Saiyad ul Ajaib, Sainik Farm, New Delhi, Delhi 110030, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.51704010000000000000",
-        "longitude": "77.20094160000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "799.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "The Galhood",
-      "url": "https://urbanaut.app/partner/the-galhood"
-    },
-    "url": "https://urbanaut.app/spot/the-christmas-cake-club",
-    "keywords": [
-      "Leisure",
-      "Workshop",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Christmas Brunch by Botanix",
-    "description": "Celebrate Christmas the way it was meant to be \u2014 under winter skies, surrounded by nature, good food, and the people who matter most.Set amidst 23 acres of lush greenery at Botanix Nature Resort, Damdama, Gurugram, our Christmas Brunch brings together festive warmth, open-air charm, and a thoughtfully curated holiday spread.Spend an unhurried afternoon soaking in the winter sun, enjoying seasonal flavours, festive cheer, and relaxed outdoor vibes with family and friends. Let the kids run free while you unwind, eat well, and make memories away from the city rush.Date: 25 December 2026Time: 12:00 PM to 4:00 PMChristmas Brunch at Botanix \u2014 come for the celebration, stay for the warmth.",
-    "startDate": "2026-12-25T12:00:00+05:30",
-    "endDate": "2026-12-25T16:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Damdama Village, Near Damdama Lake, Sohna Rd, Damdama, Tehsil, Sohna, Abhepur, Haryana 122102, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.30028790000000000000",
-        "longitude": "77.12068529999999000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "2-",
-    "offers": {
-      "@type": "Offer",
-      "price": "2623.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Christmas Brunch by Botanix",
-      "url": "https://urbanaut.app/partner/christmas-brunch-by-botanix"
-    },
-    "url": "https://urbanaut.app/spot/christmas-brunch-by-botanix",
-    "keywords": [
-      "Adventure",
-      "Festival",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Christmas in Malabar",
-    "description": "Christmas in Malabar: A Festive Supper Club by Draavin CanteenStep away from the winter chill and pull up a chair at our festive table for a warm, nostalgic celebration of a traditional Kerala Christmas. Draavin Canteen invites you to come together in the spirit of the season and experience the comforting traditions and festive atmosphere of Christmas in Malabar. Slow down, savour the feeling of a shared festive supper, and enjoy a heartfelt celebration inspired by Kerala\u2019s Christmas heritage.",
-    "startDate": "2026-12-25T13:00:00+05:30",
-    "endDate": "2026-12-25T15:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Draavin Canteen, Ground Floor 01, DLF Downtown 2, Ambience Island, DLF Phase 3, Sector 24, Gurugram, Haryana 122010, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.50307550000000000000",
-        "longitude": "77.09577970000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "2413.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Draavin Canteen",
-      "url": "https://urbanaut.app/partner/draavin-canteen"
-    },
-    "url": "https://urbanaut.app/spot/christmas-in-malabar",
-    "keywords": [
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "ARUSHI BHARGAVA",
-    "description": "Arushi Bhargava writes about things the heart can feel before the mind can explain. The Singapore-based singer-songwriter blends Hindi lyricism with R&B & folk. Trained in Hindustani classical music, she brings her roots to create music shaped by ambient guitars, textured rhythms and intimate storytelling. Silsila, her original live set, connects seven songs through music, costume and visual detail. Love unfolds in chapters, each sewing a thread into an exhilarating journey.",
-    "startDate": "2026-12-25T20:00:00+05:30",
-    "endDate": "2026-12-25T22:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "M9, Level, block market, 2, M, M Block Market, Greater Kailash II, Greater Kailash, New Delhi, Delhi 110048, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.53415570000000000000",
-        "longitude": "77.24300939999999000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "16+",
-    "offers": {
-      "@type": "Offer",
-      "price": "707.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Depot48",
-      "url": "https://urbanaut.app/partner/depot48"
-    },
-    "url": "https://urbanaut.app/spot/arushi-bhargava",
-    "keywords": [
-      "Live GIG",
-      "Music",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "MARS | Retro Bollywood",
-    "description": "MARS | Retro Bollywood. Reimagined for the dance floor.MARS is a live music act from India that brings retro Bollywood to the dancefloor. Electronic production meets live performance: familiar melodies, rebuilt around driving beats, synth textures and a contemporary edge. The result is a bold, high-energy set made for dancing.Founded in 2026 by Ayush Singh and Bhaskar Gurung, MARS joins the colour of Indian popular music with the pulse of modern dance culture. A live band plays alongside a carefully shaped electronic sound and an atmospheric visual identity, a fresh alternative to the usual live-band format.Retro Bollywood is home base, but the horizon is wider. The band draws on popular music from India & around reworking regional classics through a shared electronic dance aesthetic.",
-    "startDate": "2026-12-25T22:00:00+05:30",
-    "endDate": "2026-12-25T23:45:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "M9, Level, block market, 2, M, M Block Market, Greater Kailash II, Greater Kailash, New Delhi, Delhi 110048, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.53415570000000000000",
-        "longitude": "77.24300939999999000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "499.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Depot48",
-      "url": "https://urbanaut.app/partner/depot48"
-    },
-    "url": "https://urbanaut.app/spot/mars-retro-bollywood",
-    "keywords": [
-      "Live GIG",
-      "Local",
-      "Music",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "Event",
     "name": "The Bazaars, Patrons & Merchants of Shahjahanabad",
     "description": "Step into the 17th-century commercial heart of Old Delhi! \ud83d\udd4c\u2728Join us for our inaugural walk of Urban Prayogshala Walks, as we trace the fascinating stories of the bazaars, patrons, and merchants of Shahjahanabad. From royal commissions by Mughal princesses to centuries-old merchant guilds and family-run workshops, discover how trade, craft, and patronage shaped the bustling lanes of the Walled City.Walk through historic chowks, uncover hidden architectural gems, and hear tales of the people who turned Shahjahanabad into one of the wealthiest trading hubs of its era.",
@@ -376,43 +187,6 @@
       "Walking Tour",
       "History & heritage",
       "Guided tour",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Zabaan-e-Hindustan",
-    "description": "Zabaan-e-Hindustan is a 90-minute storytelling experience that imagines India finding a voice of its own.What would a country say if it could speak? What stories would it remember? What would it tell us about the people, traditions, languages and experiences that have shaped it?Conceptualised, written and performed by Ravie Solanky, the production unfolds through a narrative in which the performer gradually reveals himself as Hindustan. Through original monologues, stories and poetry, the audience is taken through different chapters of the country's cultural and collective memory.The performance brings attention to traditions and art forms that are slowly disappearing, the shared cultural experiences that have shaped generations, and the human stories associated with India's past, including the Partition and its lasting impact on people and their sense of belonging.The show features two to three original stories, each introduced and connected through specially written monologues. These stories are presented as expressive live readings, brought to life through voice modulation, characterisation, narration and performance. The performance concludes with a reflective monologue and a nazm, leaving the audience with one final thought: if India could speak, perhaps it would have a story for each one of us.Written & Performed by: Ravie Solanky",
-    "startDate": "2026-12-26T18:00:00+05:30",
-    "endDate": "2026-12-26T19:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Seth Sarai, Mehrauli, New Delhi, Delhi 110030, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.52447540000000000000",
-        "longitude": "77.18552059999999000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "299.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "The Social House",
-      "url": "https://urbanaut.app/partner/thesocialhouse"
-    },
-    "url": "https://urbanaut.app/spot/zabaan-e-hindustan",
-    "keywords": [
-      "History & heritage",
-      "Art & culture",
       "URBANAUT"
     ]
   },
@@ -1013,6 +787,44 @@
     },
     "url": "https://urbanaut.app/spot/slow-burn-martini-cocktail-tasting-menu",
     "keywords": [
+      "Food & drink",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "New Year Eve Bash",
+    "description": "A FINAL TOAST TO 2026!This *NYE, ERA \u00d7 TERA MERA SAFAR \u00d7 THE VELVET TABLE* are coming together for one unforgettable night!ERA Caf\u00e9otel, 31st December 20268 PM onwardsPARTY ENTRY PASSES (Mandatory)(Includes unlimited food, mocktails & all live entertainment)OVERNIGHT STAY ADD-ON (Optional) (Room tariffs are separate & do not include party entry)Gather your gang, book your spot and get ready to welcome 2027 with great music, food, drinks and unforgettable memories!Limited suites and rooms available.",
+    "startDate": "2026-12-31T20:00:00+05:30",
+    "endDate": "2026-12-31T23:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "157, 24/1, Murthal, Sonipat, Haryana 131039, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "29.03542999999999000000",
+        "longitude": "77.07154750000001000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "25+",
+    "offers": {
+      "@type": "Offer",
+      "price": "2500.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Tera Mera Safar",
+      "url": "https://urbanaut.app/partner/tera-mera-safar"
+    },
+    "url": "https://urbanaut.app/spot/new-year-eve-bash",
+    "keywords": [
+      "Live GIG",
+      "Festival",
       "Food & drink",
       "URBANAUT"
     ]
