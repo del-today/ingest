@@ -1,6 +1,40 @@
 [
   {
     "@type": "ScreeningEvent",
+    "name": "Ghich Pich(2025)",
+    "url": "https://fillum.in/screening/6887",
+    "startDate": "2026-12-25T16:00:00+05:30",
+    "endDate": "2026-12-25T16:00:00+05:30",
+    "description": "Home screening set up with a projector and speaker, followed by a discussion. Please feel free to bring your own snacks. Please do not consume or carry any alcohol.RSVPs will be confirmed by 12 ..more",
+    "location": {
+      "@type": "Place",
+      "name": "IP Extension, East Delhi",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "The Work in Progress Film Club"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "The Nun(1967)",
+    "url": "https://fillum.in/screening/6885",
+    "startDate": "2026-12-26T13:00:00+05:30",
+    "endDate": "2026-12-26T13:00:00+05:30",
+    "description": "Organized by Progressive Artists' League. The screening will be followed by Discussion on life and works of 'Denis Diderot' and reading of excerpts from Diderot's novel written in philosophical dial..more",
+    "location": {
+      "@type": "Place",
+      "name": "267, Third Floor, Pocket B, Sukhdev Vihar",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Studio Montage"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
     "name": "We Cry Together(2026)",
     "url": "https://fillum.in/screening/6852",
     "startDate": "2026-12-26T16:00:00+05:30",
@@ -99,23 +133,6 @@
     "organizer": {
       "@type": "Organization",
       "name": "Attic 77"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
-    "name": "Elvis(2022)",
-    "url": "https://fillum.in/screening/6877",
-    "startDate": "2027-01-08T14:00:00+05:30",
-    "endDate": "2027-01-08T14:00:00+05:30",
-    "description": "Free entry.",
-    "location": {
-      "@type": "Place",
-      "name": "American Center, Kasturba Gandhi Marg",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "American Center New Delhi"
     }
   }
 ]
