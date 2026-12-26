@@ -1,5 +1,25 @@
 [
   {
+    "@type": "EducationEvent",
+    "name": "KNMA Art Hours",
+    "url": "https://www.knma.org/whats-on/workshops/knma-art-hours/",
+    "startDate": "2026-06-17T10:00:00+05:30",
+    "endDate": "2027-01-10T18:00:00+05:30",
+    "description": "Art Hours",
+    "location": {
+      "@type": "Place",
+      "name": "UTSAV The Square, GMR Aerocity",
+      "address": "New Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Kiran Nadar Museum of Art"
+    },
+    "keywords": [
+      "KNMA"
+    ]
+  },
+  {
     "@type": "ExhibitionEvent",
     "name": "In-Rhythm",
     "url": "https://www.knma.org/whats-on/exhibitions/bice-lazzari-and-nasreen-mohamedi-in-rhythm/",
@@ -106,6 +126,46 @@
     "startDate": "2026-12-04T10:00:00+05:30",
     "endDate": "2027-03-21T18:00:00+05:30",
     "description": "Sculpture",
+    "location": {
+      "@type": "Place",
+      "name": "Purana Qila",
+      "address": "New Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Kiran Nadar Museum of Art"
+    },
+    "keywords": [
+      "KNMA"
+    ]
+  },
+  {
+    "@type": "EducationEvent",
+    "name": "Botanical Counter-Histories",
+    "url": "https://www.knma.org/whats-on/talks/botanical-counter-histories/",
+    "startDate": "2026-12-12T10:00:00+05:30",
+    "endDate": "2027-01-16T18:00:00+05:30",
+    "description": "",
+    "location": {
+      "@type": "Place",
+      "name": "KNMA, New Delhi",
+      "address": "New Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Kiran Nadar Museum of Art"
+    },
+    "keywords": [
+      "KNMA"
+    ]
+  },
+  {
+    "@type": "EducationEvent",
+    "name": "KNMA Art Hours at India Biennale",
+    "url": "https://www.knma.org/whats-on/workshops/knma-art-hours-at-india-biennale/",
+    "startDate": "2026-12-12T10:00:00+05:30",
+    "endDate": "2027-01-09T18:00:00+05:30",
+    "description": "",
     "location": {
       "@type": "Place",
       "name": "Purana Qila",

@@ -1,40 +1,6 @@
 [
   {
     "@type": "ScreeningEvent",
-    "name": "The Nun(1967)",
-    "url": "https://fillum.in/screening/6885",
-    "startDate": "2026-12-26T13:00:00+05:30",
-    "endDate": "2026-12-26T13:00:00+05:30",
-    "description": "Organized by Progressive Artists' League. The screening will be followed by Discussion on life and works of 'Denis Diderot' and reading of excerpts from Diderot's novel written in philosophical dial..more",
-    "location": {
-      "@type": "Place",
-      "name": "267, Third Floor, Pocket B, Sukhdev Vihar",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Studio Montage"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
-    "name": "We Cry Together(2026)",
-    "url": "https://fillum.in/screening/6852",
-    "startDate": "2026-12-26T16:00:00+05:30",
-    "endDate": "2026-12-26T16:00:00+05:30",
-    "description": "We Cry Together is a short film directed by Abhinav KJ and produced by Meraki Productions.PremiseA romantic drama thriller about Ayaan who is frustrated by his constant arguments with his part..more",
-    "location": {
-      "@type": "Place",
-      "name": "Karkhana Collective, Mahavir Enclave",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Meraki Productions"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
     "name": "Contempt(1963)",
     "url": "https://fillum.in/screening/6684",
     "startDate": "2026-12-27T12:30:00+05:30",
@@ -107,7 +73,7 @@
     "url": "https://fillum.in/event/6871",
     "startDate": "2026-12-27T17:30:00+05:30",
     "endDate": "2026-12-27T17:30:00+05:30",
-    "description": "A curated lens on stories that matter.\u00b7 Tana Bana by Jayati WadhawanThe documentary captures the lives of migrant women who have been weaving Khadi in Punjab for over 40 years, using the stag..more",
+    "description": "Update: Event postponed.A curated lens on stories that matter.\u00b7 Tana Bana by Jayati WadhawanThe documentary captures the lives of migrant women who have been weaving Khadi in Punjab for ..more",
     "location": {
       "@type": "Place",
       "name": "Attic 77, GK-2",
@@ -116,6 +82,74 @@
     "organizer": {
       "@type": "Organization",
       "name": "Attic 77"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Elvis(2022)",
+    "url": "https://fillum.in/screening/6877",
+    "startDate": "2027-01-08T14:00:00+05:30",
+    "endDate": "2027-01-08T14:00:00+05:30",
+    "description": "Free entry.",
+    "location": {
+      "@type": "Place",
+      "name": "American Center, Kasturba Gandhi Marg",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "American Center New Delhi"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Where I Belong",
+    "url": "https://fillum.in/screening/6883",
+    "startDate": "2027-01-08T18:30:00+05:30",
+    "endDate": "2027-01-08T18:30:00+05:30",
+    "description": "Free entry.",
+    "location": {
+      "@type": "Place",
+      "name": "The Japan Foundation",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "The Japan Foundation"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Fitzcarraldo(1982)",
+    "url": "https://fillum.in/screening/6801",
+    "startDate": "2027-01-29T18:00:00+05:30",
+    "endDate": "2027-01-29T18:00:00+05:30",
+    "description": "Registration requirement yet to be out. As part of Werner Herzog retrospective. Followed by Q&A.",
+    "location": {
+      "@type": "Place",
+      "name": "PVR Plaza, CP",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Film Heritage Foundation"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
+    "name": "Aguirre, the Wrath of God(1972)",
+    "url": "https://fillum.in/screening/6802",
+    "startDate": "2027-01-30T13:00:00+05:30",
+    "endDate": "2027-01-30T13:00:00+05:30",
+    "description": "As part of Werner Herzog retrospective.",
+    "location": {
+      "@type": "Place",
+      "name": "India Habitat Centre",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Film Heritage Foundation"
     }
   }
 ]
