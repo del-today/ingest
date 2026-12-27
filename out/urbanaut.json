@@ -1,44 +1,6 @@
 [
   {
     "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Ishq by Chinansha Sharma",
-    "description": "Some evenings are meant to be felt, not just heard. \u2728Get ready for an intimate and soulful musical experience as Chinansha Sharma takes the stage at Depot48 for an evening where Indie melodies meet the magic of Bollywood.With her captivating vocals and expressive musical style, Chinansha brings together the charm of contemporary Indie music and the nostalgia of Bollywood favourites. From heart-touching melodies and romantic tunes to familiar songs that stay with you long after the music ends, her performance promises an evening filled with emotions, music, and unforgettable moments.Featuring her original compositions, including Chaand and Khwahishein, alongside soulful renditions of your favourite Bollywood tracks, Chinansha Live is an experience for every music lover.Come with your favourite people, immerse yourself in the melodies, and let the music take over.An evening of melodies, memories, and magic.",
-    "startDate": "2026-12-27T21:00:00+05:30",
-    "endDate": "2026-12-27T23:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "M9, Level, block market, 2, M, M Block Market, Greater Kailash II, Greater Kailash, New Delhi, Delhi 110048, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.53415570000000000000",
-        "longitude": "77.24300939999999000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "499.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Depot48",
-      "url": "https://urbanaut.app/partner/depot48"
-    },
-    "url": "https://urbanaut.app/spot/ishq-by-chinansha-sharma",
-    "keywords": [
-      "Live GIG",
-      "Local",
-      "Music",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "FoodEvent",
     "name": "GFT: December Edition in Panchsheel Park",
     "description": "Grounds for Thought: Delhi, December 2026A Blue Tokai \u00d7 unLecture Series: Two Tuesday evenings. Two very different conversations. Grounds for Thought brings researchers, scientists, and thinkers out of their institutions and into rooms full of curious people, where the conversation goes somewhere a classroom rarely does. This December in Delhi runs from superhero comics and myth to the minimum wage, from the psychology of financial decisions to the many Delhis that came before this one, closing out the year with a hard look at the cost of the IIT dream.29th December: Yogita SureshThe Weight of the IIT Dream: Aspiration, Suffering and the Promise of Merit What does it actually take to become an IITian \u2014 and what does it cost? Yogita Suresh, who holds a PhD in Sociology from Shiv Nadar University, begins the story in Kota, where young aspirants live inside residential coaching systems that normalise suffering as the price of a successful future. Drawing on fifteen months of ethnographic fieldwork inside an IIT, she examines \"endurance\" and \"potential\" as forces that quietly make or break student lives.",
@@ -109,6 +71,43 @@
       "Live GIG",
       "Local",
       "Music",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "New Year House Party 2027",
+    "description": "\ud83c\udf89\ud83e\udd42 A NEW YEAR HOUSE PARTY WITH STRANGERS WHO MIGHT JUST BECOME YOUR FAVOURITE PEOPLE! \u2764\ufe0fThis New Year, let's skip the usual plans and welcome 2027 with great people, unlimited fun and memories worth carrying into the new year! \u2728Shoshabaazi is hosting a New Year House Party, and you're invited!Here's what's waiting for you:\ud83c\udfb2 Fun games, crazy challenges & playful moments\ud83c\udf7b Beer package to keep the spirits high!\ud83c\udf7f Delicious snacks to munch on\ud83c\udfb6 Music, dancing & party vibes\ud83d\udcac New people, fun conversations & unexpected friendships\ud83e\udd73 A countdown to welcome 2027 in style!\ud83d\udcc5 31 December 2026, Thursday\u23f0 7 PM onwards\ud83d\udccd Janakpuri, DelhiLet's end 2026 with a bang and kick off 2027 with new friends, crazy games and unforgettable memories! \u2764\ufe0fNo awkward introductions. No boring plans. Just good people, great vibes and a night to remember!DM us to grab your spot! \ud83e\udd42\ud83c\udf8a",
+    "startDate": "2026-12-31T19:00:00+05:30",
+    "endDate": "2026-12-31T23:45:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "106, Block C4F, Janakpuri, Delhi, 110058, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.62138100000000000000",
+        "longitude": "77.09184460000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "25+",
+    "offers": {
+      "@type": "Offer",
+      "price": "999.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Shoshabaazi",
+      "url": "https://urbanaut.app/partner/shoshabaazi"
+    },
+    "url": "https://urbanaut.app/spot/new-year-house-party-2027",
+    "keywords": [
+      "Music",
+      "Food & drink",
       "URBANAUT"
     ]
   },
