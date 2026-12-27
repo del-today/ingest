@@ -1,268 +1,6 @@
 [
   {
     "@context": "https://schema.org",
-    "@type": "EducationEvent",
-    "name": "Pichwai Art: A hands-on workshop",
-    "description": "imply looking to try something creative, this workshop is a wonderful way to connect with India's traditional art and take home something handmade.Step into the beautiful world of Madhubani art, a traditional Indian folk art form known for its intricate patterns, vibrant colours and distinctive motifs.Join us for a fun, relaxed and beginner-friendly painting experience where you will learn the basics of Madhubani painting. No prior painting or artistic experience is required!You will be provided with pre-drawn sheets featuring Madhubani-inspired designs, allowing you to focus on understanding the style, exploring traditional patterns and bringing the artwork to life with colours.Whether you are an art enthusiast or someone simply looking to try something creative, this workshop is a lovely opportunity to slow down, explore a traditional art form and create something of your own.",
-    "startDate": "2026-12-27T10:00:00+05:30",
-    "endDate": "2026-12-27T12:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Hazrat Nizamuddin Aulia Dargah, Mathura Rd, Nizamuddin, Nizamuddin East, New Delhi, Delhi 110013, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.59328480000000000000",
-        "longitude": "77.25074920000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": "379.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Riwayat Walks",
-      "url": "https://urbanaut.app/partner/riwayatwalks"
-    },
-    "url": "https://urbanaut.app/spot/pichwaiart",
-    "keywords": [
-      "Workshop",
-      "History & heritage",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Dunk Like A Girl | GK1",
-    "description": "SWAG's Basketball Session is here!Grab your sneakers and bring your best energy - it's time for Dunk Like A Girl \ud83c\udff8, a women-only basketball meet-up where the only goal is to have fun.Whether you've played before or you're trying basketball for the first time, everyone is welcome. We'll play easy games, cheer each other on, and enjoy an hour full of movement, fun, and good vibes.So if you've been looking for an excuse to get back on the court (or step onto one for the first time), this is it.Come solo or with your girls - you'll leave with a great workout, a few new friends, and probably plans for a rematch.The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
-    "startDate": "2026-12-27T10:30:00+05:30",
-    "endDate": "2026-12-27T11:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Nandi Vithi Rd, N Block, Greater Kailash I, Greater Kailash, New Delhi, Delhi 110048, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.55579910000000000000",
-        "longitude": "77.23527080000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "25+",
-    "offers": {
-      "@type": "Offer",
-      "price": "199.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Sweat Like a Girl",
-      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
-    },
-    "url": "https://urbanaut.app/spot/swag91",
-    "keywords": [
-      "Leisure",
-      "Wellness",
-      "Active",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "Old Delhi Food Walk",
-    "description": "Explore the culture of Old Delhi through food walking down the lanes of Chawari bazar and Chandni chowk. Breakfast with the side of history awaits",
-    "startDate": "2026-12-27T11:00:00+05:30",
-    "endDate": "2026-12-27T14:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Old Delhi, Delhi, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.65628140000000000000",
-        "longitude": "77.23210710000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "999.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Sticky fingers",
-      "url": "https://urbanaut.app/partner/sticky-fingers"
-    },
-    "url": "https://urbanaut.app/spot/old-delhi-food-walk",
-    "keywords": [
-      "Walking Tour",
-      "History & heritage",
-      "Food & drink",
-      "Guided tour",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
-    "name": "The Valley & The Plains: Kashmiri Supper Club",
-    "description": "Join Chef Kartikeya Sinha for The Valley & The Plains, a multi-course winter gathering celebrating the memory, migration, and resilience of Kashmiri Pandit diaspora cooking.When families moved from the Kashmir Valley to the plains of North India, recipes travelled in memory\u2014adapting to new climates, markets, and ingredients while holding onto their unmistakable warmth and soul. Set during peak winter, this table brings together heirloom Pandit flavours and seasonal Delhi winter produce in an intimate, conversational setting.What to Expect:\u2022 A curated, multi-course Kashmiri Pandit winter meal featuring both meat and vegetarian traditions (highlights include Nadru Monje, Gogji Razma, slow-cooked Rogan Josh, Chaaman Qaliya, Kashmiri Haak, and saffron-infused Kong Phirni).\u2022 Stories behind the dishes, ingredients, and culinary adaptations across generations.\u2022 An intimate, unhurried communal table designed for good food and conversation.",
-    "startDate": "2026-12-27T13:00:00+05:30",
-    "endDate": "2026-12-27T15:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "E-20, Jangpura Rd, Block E, Jungpura Extension, New Delhi, Delhi 110014, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.58065630000000000000",
-        "longitude": "77.24395290000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": "2782.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Kartik's Kitchen",
-      "url": "https://urbanaut.app/partner/kartikskitchen"
-    },
-    "url": "https://urbanaut.app/spot/the-valley-the-plains-kashmiri-supper-club",
-    "keywords": [
-      "Pop-up Event",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Science of Emotions",
-    "description": "A reckless driver speeding down a busy road. A rat darting across the kitchen platform. A fish taking the bait. What do they have in common? They're all taking a risk.Despite their vastly different brains, bodies and environments, humans and other animals may rely on comparable brain circuits when making risky decisions.At this Pint of View, we'll explore the science of emotions across species and discover what studying animals can reveal about our own behaviour. How do we assess risk? What drives us to make impulsive decisions? And can understanding the emotional processes shared across species help us avoid some of the disastrous decisions we make in our own lives?Join us for a fascinating afternoon that connects neuroscience, animal behaviour and the curious science behind the decisions we make.",
-    "startDate": "2026-12-27T16:00:00+05:30",
-    "endDate": "2026-12-27T18:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "32nd avenue, Sector 15 Part 2, Sector 15, Gurugram, Haryana 122001, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.46145160000000000000",
-        "longitude": "77.04983410000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "899.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Pint of View Delhi NCR",
-      "url": "https://urbanaut.app/partner/pint-of-view-delhi-ncr"
-    },
-    "url": "https://urbanaut.app/spot/science-of-emotions",
-    "keywords": [
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "EducationEvent",
-    "name": "Postcards From Lodhi Workshop",
-    "description": "Join us for a creative afternoon at Lodhi Art District, where you\u2019ll paint your own mini- mural featuring the iconic Lodhi Arch on a postcard, and write a letter to your future self. A little art, a little reflection, and a memory to take home.27 December | 4 PM \u2013 6 PMCome make something that your future self will love looking back on.",
-    "startDate": "2026-12-27T16:00:00+05:30",
-    "endDate": "2026-12-27T18:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "18, Lodhi Rd, Gokalpuri, Institutional Area, Lodi Colony, New Delhi, Delhi 110003, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.58536280000000000000",
-        "longitude": "77.22333490000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": "750.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "St+art India",
-      "url": "https://urbanaut.app/partner/startindia"
-    },
-    "url": "https://urbanaut.app/spot/postcards-from-lodhi-workshop",
-    "keywords": [
-      "Workshop",
-      "Art & culture",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Raat ke Afsane : Night walk at Safdarjung Tomb",
-    "description": "Safdarjung Tomb Walk: Stories After SunsetA guided heritage walk at Safdarjung Tomb in Delhi exploring its history, architecture and cultural importance. The monument represents the late Mughal period and reflects the transition of power in Delhi.The walk covers the monument complex and its surroundings, sharing stories about its construction, design, and historical context. It introduces Mughal architecture and the area's heritage.The experience is conducted in Hindi and English.Important Information1. Details will be shared after booking confirmation2. Children below 5 years are not charged3. In case of unavoidable circumstances, the event may be rescheduled or cancelled. An alternate date may be offered within 30 days, subject to availability4. No refunds once tickets are booked",
-    "startDate": "2026-12-27T16:30:00+05:30",
-    "endDate": "2026-12-27T18:00:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Airforce Golf Course, Delhi Race Club, New Delhi, Delhi 110003, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.58941560000000000000",
-        "longitude": "77.21062190000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "5+",
-    "offers": {
-      "@type": "Offer",
-      "price": "700.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Enroute Indian History",
-      "url": "https://urbanaut.app/partner/enrouteindianhistory"
-    },
-    "url": "https://urbanaut.app/spot/heritage-walk-safdarjung-tomb-raat-ke-afsane",
-    "keywords": [
-      "Walking Tour",
-      "History & heritage",
-      "Guided tour",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "Event",
     "name": "Ishq by Chinansha Sharma",
     "description": "Some evenings are meant to be felt, not just heard. \u2728Get ready for an intimate and soulful musical experience as Chinansha Sharma takes the stage at Depot48 for an evening where Indie melodies meet the magic of Bollywood.With her captivating vocals and expressive musical style, Chinansha brings together the charm of contemporary Indie music and the nostalgia of Bollywood favourites. From heart-touching melodies and romantic tunes to familiar songs that stay with you long after the music ends, her performance promises an evening filled with emotions, music, and unforgettable moments.Featuring her original compositions, including Chaand and Khwahishein, alongside soulful renditions of your favourite Bollywood tracks, Chinansha Live is an experience for every music lover.Come with your favourite people, immerse yourself in the melodies, and let the music take over.An evening of melodies, memories, and magic.",
@@ -1699,6 +1437,44 @@
   },
   {
     "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "Ittarwallahs: A Perfume Walk In Old Delhi",
+    "description": "Ittarwallahs: A Perfume Walk in Old DelhiStep into the fragrant lanes of Shahjahanabad on this sensory heritage walk led by Enroute Indian History. Discover the centuries-old art of traditional ittar (natural perfume) making, an integral part of Mughal court culture and Delhi\u2019s living heritage.As we stroll through the historic alleys of Dariba Kalan and Chandni Chowk, we will visit iconic, generations-old perfumers, trace the origins of botanical distillation, and learn how exotic scents\u2014from ruh gulab (rose) and khus (vetiver) to mitti (petrichor)\u2014are crafted and blended by hand.",
+    "startDate": "2027-01-17T10:00:00+05:30",
+    "endDate": "2027-01-17T12:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Chandni Chowk, Delhi, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.65053310000000000000",
+        "longitude": "77.23033699999999000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": "900.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Enroute Indian History",
+      "url": "https://urbanaut.app/partner/enrouteindianhistory"
+    },
+    "url": "https://urbanaut.app/spot/ittarwallahs-a-perfume-walk-in-old-delhi",
+    "keywords": [
+      "Walking Tour",
+      "Food & drink",
+      "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "Event",
     "name": "Hauz khas India biennale",
     "description": "Event DescriptionExplore the World of Contemporary Art at Hauz Khas!Join Enroute Indian History for an exciting cultural experience at the India Biennale in Hauz Khas. Discover a fascinating world of contemporary Indian art through thought-provoking artworks, creative installations, and artistic expressions by talented artists.Walk through the exhibition, explore different art forms, understand the stories and ideas behind the artworks, and engage in conversations about art, culture, and society.Whether you are an art enthusiast or someone simply curious about the world of creativity, this experience promises an engaging and refreshing outing.Come along and experience art from a whole new perspective!What`s Included:Guided exploration of the India Biennale.Insights and discussions about selected artworks.An engaging cultural experience with Enroute Indian History.What`s Not Included:Food and beverages.Personal expenses.Transportation to and from the venue.Entry tickets, if applicable.Important Points:Venue and meeting details will be shared after booking confirmation.Please arrive on time.The experience will be conducted in Hindi and English.",
@@ -1995,6 +1771,43 @@
     "keywords": [
       "History & heritage",
       "Guided tour",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Republic day walk safdarjung tomb",
+    "description": "\ud83c\uddee\ud83c\uddf3 Republic Day Special Heritage Walk \u2013 Safdarjung TombCelebrate the spirit of India this Republic Day with a journey through history, art and architecture at the magnificent Safdarjung Tomb.Step into the fascinating world of Mughal architecture as we explore the stories, legends and historical significance behind this grand monument. Discover its intricate design, beautiful gardens and the legacy of an era that shaped India's rich cultural heritage.This Republic Day, go beyond the celebrations and reconnect with the history that makes India extraordinary.\u2728 Join us for a special Republic Day Heritage Walk!\ud83d\udccd Venue: Safdarjung Tomb, New Delhi\ud83d\udcc5 Date: 26 January 2027\ud83c\uddee\ud83c\uddf3 Celebrate India's heritage, one story at a time!Come curious, leave enriched.",
+    "startDate": "2027-01-26T16:00:00+05:30",
+    "endDate": "2027-01-26T18:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Safdarjung Tomb, New Delhi, Delhi 110003, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.58906890000000000000",
+        "longitude": "77.21105470000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "700.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Enroute Indian History",
+      "url": "https://urbanaut.app/partner/enrouteindianhistory"
+    },
+    "url": "https://urbanaut.app/spot/republic-day-walk-safdarjung-tomb",
+    "keywords": [
+      "Walking Tour",
+      "History & heritage",
       "URBANAUT"
     ]
   },
