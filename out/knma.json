@@ -198,5 +198,25 @@
     "keywords": [
       "KNMA"
     ]
+  },
+  {
+    "@type": "TheaterEvent",
+    "name": "Legacy Series 2027",
+    "url": "https://www.knma.org/whats-on/performing-arts/legacy-series-2027/",
+    "startDate": "2027-01-29T10:00:00+05:30",
+    "endDate": "2027-01-30T18:00:00+05:30",
+    "description": "",
+    "location": {
+      "@type": "Place",
+      "name": "Triveni Kala Sangam",
+      "address": "New Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Kiran Nadar Museum of Art"
+    },
+    "keywords": [
+      "KNMA"
+    ]
   }
 ]

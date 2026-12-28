@@ -187,6 +187,44 @@
   },
   {
     "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Mehrauli: The Village in Depth",
+    "description": "This Sunday, we\u2019re spending the morning exploring Mehrauli in depth.And this is not going to be a quick monument-hopping walk. We\u2019re going to cover a lot of Mehrauli, including the village, its old ruins, shrines, tombs and some of the lesser-known corners that you probably walk past without noticing.We\u2019ll start at Yogmaya Temple, then walk towards Adam Khan\u2019s Tomb, the Church of Mehrauli, the Gateway of Banda Singh Bahadur, and the Dargah of Qutb Sahib.From there, we\u2019ll go through Zafar Mahal, see some of the forgotten ruins and abandoned tombs around it, then make our way to Hijron ka Khanqah, Jahaz Mahal, Jharna, and finally Hauz-e-Shamsi, where we\u2019ll end the walk.There\u2019s a lot to talk about here, so this will be a long and fairly detailed walk. We\u2019ll get into Mehrauli\u2019s history, its people, its changing landscape, the different communities that have shaped it, and the stories behind the places we\u2019re walking through.Wear comfortable shoes, dress modestly, and carry an umbrella/cap, and we have a lot of ground to cover.",
+    "startDate": "2027-01-02T09:00:00+05:30",
+    "endDate": "2027-01-02T12:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "G5FJ+QR2 Yogmaya maa mandir, Seth Sarai, Mehrauli, New Delhi, Delhi 110030, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.52510450000000000000",
+        "longitude": "77.18284970000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "1200.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sikkawala",
+      "url": "https://urbanaut.app/partner/sikkawala"
+    },
+    "url": "https://urbanaut.app/spot/mehraulivillage",
+    "keywords": [
+      "Walking Tour",
+      "History & heritage",
+      "Guided tour",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "FoodEvent",
     "name": "Manish Vaid Project",
     "description": "Manish vaid Project is a delhi based Pop And Rock project which is Actively working from last 2 years.Band Play Most of Bollywood cover songs.",
@@ -907,7 +945,7 @@
     "name": "THE ART OF MANIFESTATION",
     "description": "THE ART OF MANIFESTATIONDream Big. Manifest It. Become Your Future Self.What if the life you keep imagining could begin with the way you think today?Manifestation is more than wishful thinking. It is about understanding the connection between your thoughts, beliefs, emotions and actions \u2014 and learning how to align them with the life you want to create.In this engaging and thought-provoking session, explore how your subconscious mind influences the way you see yourself, the decisions you make and the possibilities you pursue.Discover how to:- Understand the power of your subconscious mind and how deeply held beliefs shape your reality.- Identify and overcome limiting beliefs that may be holding you back.- Develop clarity about what you truly want from life.- Use manifestation techniques, visualisation and intention-setting to build a stronger sense of direction.- Align your mindset, energy and everyday actions with the future you envision.Whether you dream of professional success, meaningful relationships, financial abundance, personal growth or simply becoming a better version of yourself, this session will invite you to think beyond your present circumstances and start creating with intention.Because the future doesn't begin when everything falls into place. It begins with the choices you make today.Come curious. Leave inspired. And perhaps, with a whole new vision of what is possible.---MEET YOUR SPEAKERSUSHANT KUMARInternational Fashion Model | Manifestation Coach | Theta Healing PractitionerFrom the corporate world to international fashion runways, Sushant Kumar's journey is a story of reinvention, courage and following a vision beyond the conventional.An ACCA-qualified professional and former PwC employee, Sushant made an unconventional transition from finance to fashion, pursuing a career as an international fashion model.He has walked at London Fashion Week and London Fashion Day, and has worked on fashion shoots with international designers across India and London.Beyond the fashion world, Sushant is a Manifestation Coach, a coach specialising in the subconscious mind and a certified Theta Healing Practitioner.Today, he brings together his experiences of personal transformation, mindset work and subconscious belief systems to help people explore their potential and develop a more intentional approach to life.His philosophy is simple: The life you envision begins with the person you choose to become.AN OUTCLASS EXPERIENCEWhere Ideas Meet Experiences.The Art of Manifestation is an Outclass experience \u2014 a fresh take on learning that brings thought-provoking conversations, expert-led sessions and meaningful interactions into the vibrant setting of bars, caf\u00e9s and social spaces.Founded on the belief that learning doesn't have to be confined to classrooms or conference halls, The Outclass brings people together to explore fascinating ideas, challenge perspectives and leave with something meaningful to take back into their lives.Because a great evening should do more than entertain you. It should leave you thinking.Welcome to The Outclass. Where learning gets a social life.",
     "startDate": "2027-01-10T15:00:00+05:30",
-    "endDate": "2027-01-30T17:00:00+05:30",
+    "endDate": "2027-01-10T17:00:00+05:30",
     "location": {
       "@type": "Place",
       "address": "3rd floor, G-16B, Hudson Ln, Block G, Vijay Nagar, Delhi, 110009, India",
