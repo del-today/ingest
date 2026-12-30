@@ -1,44 +1,6 @@
 [
   {
     "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "The Stoplights",
-    "description": "The Stoplights is a 5-member multigenre student band from New Delhi.",
-    "startDate": "2026-12-30T21:00:00+05:30",
-    "endDate": "2026-12-30T23:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "M9, Level, block market, 2, M, M Block Market, Greater Kailash II, Greater Kailash, New Delhi, Delhi 110048, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.53415570000000000000",
-        "longitude": "77.24300939999999000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "499.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Depot48",
-      "url": "https://urbanaut.app/partner/depot48"
-    },
-    "url": "https://urbanaut.app/spot/the-stoplights",
-    "keywords": [
-      "Live GIG",
-      "Local",
-      "Music",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
     "@type": "FoodEvent",
     "name": "New Year House Party 2027",
     "description": "\ud83c\udf89\ud83e\udd42 A NEW YEAR HOUSE PARTY WITH STRANGERS WHO MIGHT JUST BECOME YOUR FAVOURITE PEOPLE! \u2764\ufe0fThis New Year, let's skip the usual plans and welcome 2027 with great people, unlimited fun and memories worth carrying into the new year! \u2728Shoshabaazi is hosting a New Year House Party, and you're invited!Here's what's waiting for you:\ud83c\udfb2 Fun games, crazy challenges & playful moments\ud83c\udf7b Beer package to keep the spirits high!\ud83c\udf7f Delicious snacks to munch on\ud83c\udfb6 Music, dancing & party vibes\ud83d\udcac New people, fun conversations & unexpected friendships\ud83e\udd73 A countdown to welcome 2027 in style!\ud83d\udcc5 31 December 2026, Thursday\u23f0 7 PM onwards\ud83d\udccd Janakpuri, DelhiLet's end 2026 with a bang and kick off 2027 with new friends, crazy games and unforgettable memories! \u2764\ufe0fNo awkward introductions. No boring plans. Just good people, great vibes and a night to remember!DM us to grab your spot! \ud83e\udd42\ud83c\udf8a",
@@ -152,7 +114,7 @@
     "@context": "https://schema.org",
     "@type": "Event",
     "name": "Mehrauli: The Village in Depth",
-    "description": "This Sunday, we\u2019re spending the morning exploring Mehrauli in depth.And this is not going to be a quick monument-hopping walk. We\u2019re going to cover a lot of Mehrauli, including the village, its old ruins, shrines, tombs and some of the lesser-known corners that you probably walk past without noticing.We\u2019ll start at Yogmaya Temple, then walk towards Adam Khan\u2019s Tomb, the Church of Mehrauli, the Gateway of Banda Singh Bahadur, and the Dargah of Qutb Sahib.From there, we\u2019ll go through Zafar Mahal, see some of the forgotten ruins and abandoned tombs around it, then make our way to Hijron ka Khanqah, Jahaz Mahal, Jharna, and finally Hauz-e-Shamsi, where we\u2019ll end the walk.There\u2019s a lot to talk about here, so this will be a long and fairly detailed walk. We\u2019ll get into Mehrauli\u2019s history, its people, its changing landscape, the different communities that have shaped it, and the stories behind the places we\u2019re walking through.Wear comfortable shoes, dress modestly, and carry an umbrella/cap, and we have a lot of ground to cover.",
+    "description": "This Saturday, we\u2019re spending the morning exploring Mehrauli in depth.And this is not going to be a quick monument-hopping walk. We\u2019re going to cover a lot of Mehrauli, including the village, its old ruins, shrines, tombs and some of the lesser-known corners that you probably walk past without noticing.We\u2019ll start at Yogmaya Temple, then walk towards Adam Khan\u2019s Tomb, the Church of Mehrauli, the Gateway of Banda Singh Bahadur, and the Dargah of Qutb Sahib.From there, we\u2019ll go through Zafar Mahal, see some of the forgotten ruins and abandoned tombs around it, then make our way to Hijron ka Khanqah, Jahaz Mahal, Jharna, and finally Hauz-e-Shamsi, where we\u2019ll end the walk.There\u2019s a lot to talk about here, so this will be a long and fairly detailed walk. We\u2019ll get into Mehrauli\u2019s history, its people, its changing landscape, the different communities that have shaped it, and the stories behind the places we\u2019re walking through.Wear comfortable shoes, dress modestly, and carry an umbrella/cap, and we have a lot of ground to cover.",
     "startDate": "2027-01-02T09:00:00+05:30",
     "endDate": "2027-01-02T12:00:00+05:30",
     "location": {
@@ -169,7 +131,7 @@
     "typicalAgeRange": "12+",
     "offers": {
       "@type": "Offer",
-      "price": "1200.00",
+      "price": "500.00",
       "priceCurrency": "INR",
       "availability": "LimitedAvailability"
     },
@@ -673,6 +635,45 @@
     "keywords": [
       "Live GIG",
       "Music",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "India Biennale Special Purana Qila Heritage Walk",
+    "description": "Did the Pandavas' city once stand here? \ud83c\udfdb\ufe0fPurana Qila has many stories. Join us as we explore them, from old tales of Indraprastha (Inderpat) and what excavations have found, to Humayun's life in exile, his return and his death from falling on the stairs of Sher Mandal.We'll talk about what happened here, and also how people have remembered it.\ud83d\udd0d What we'll find out\u2022 Was Indraprastha really here?\u2022 How was the fort built, with its architectural features?\u2022 Did the Mughals really love Delhi?\u2022 Is Purana Qila haunted or unlucky?\u2022 Stories of Partition 1947 \ud83d\udeb6 Who can join?Everyone! You don't need to know any history. We'll start with the basics and then go deeper.",
+    "startDate": "2027-01-09T11:00:00+05:30",
+    "endDate": "2027-01-09T13:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Mathura Rd, near Delhi Zoo, Pragati Maidan, New Delhi, Delhi 110001, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.60957440000000000000",
+        "longitude": "77.24373709999999000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "5+",
+    "offers": {
+      "@type": "Offer",
+      "price": "799.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Silsila Heritage",
+      "url": "https://urbanaut.app/partner/silsilaheritage"
+    },
+    "url": "https://urbanaut.app/spot/puranaqilawalk",
+    "keywords": [
+      "Festival",
+      "History & heritage",
+      "Guided tour",
+      "Art & culture",
       "URBANAUT"
     ]
   },
