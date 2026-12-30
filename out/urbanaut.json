@@ -188,6 +188,82 @@
   },
   {
     "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "name": "Reformer Pilates | Defence Colony",
+    "description": "Hot Girls Do Pilates is a women-only, beginner-friendly, guided pilates session by Sweat Like A Girl.This is a reformer pilates session with limited spots!It is the perfect weekend plan, if you are looking to learn a new sport, find like-minded women to play with and do something active without entering the gym! You can make this a catch-up date for you and your best friend or just the place to meet new friends if you are coming solo!\ufeffThe Community:At Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
+    "startDate": "2027-01-02T11:00:00+05:30",
+    "endDate": "2027-01-02T12:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "A322, Block A, Defence Colony, New Delhi, Delhi 110024, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.57351930000000000000",
+        "longitude": "77.22945200000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "25+",
+    "offers": {
+      "@type": "Offer",
+      "price": "1399.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sweat Like a Girl",
+      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
+    },
+    "url": "https://urbanaut.app/spot/swag127",
+    "keywords": [
+      "Leisure",
+      "Wellness",
+      "Workshop",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Smash Like a Girl (Tennis) | Delhi",
+    "description": "Smash Like A Girl is  a women-only, beginner-friendly, guided tennis session by Sweat Like A Girl.You can expect warm-up, skill drills with a trained coach to learn the sport and some friendly-rallies to end the session.It is the perfect weekend plan, if you are looking to learn a new sport, find like-minded women to play with and do something active without entering the gym! You can make this a catch-up date for you and your best friend or just the place to meet new friends if you are coming solo!The CommunityAt Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
+    "startDate": "2027-01-02T16:30:00+05:30",
+    "endDate": "2027-01-02T17:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "J6HH+MMC, Barakhamba Rd, Todermal Road Area, Mandi House, New Delhi, Delhi 110001, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.62917610000000000000",
+        "longitude": "77.22913750000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "25+",
+    "offers": {
+      "@type": "Offer",
+      "price": "495.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sweat Like a Girl",
+      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
+    },
+    "url": "https://urbanaut.app/spot/swag129",
+    "keywords": [
+      "Leisure",
+      "Wellness",
+      "Active",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
     "@type": "Event",
     "name": "Night Walk in Chandni Chowk",
     "description": "Shahjahanabad, better known as Old Delhi/Purani Dilli in popular language, has been one of the most intriguing destinations of Delhi. While some people wonder how people survive in this congested locality, others are simply awed at the multi-faceted charm this place reeks of. A generous mix of heritage, culture, shopping and food, Old Delhi can never cease to surprise you. I grew up in this region of the city, belonging to a family who have been living in Shahjanabad since decades and this is a city for me in itself.As a person who has grown up in these narrow lanes, there is never a dearth of experiences to share. So, this time, I thought of inviting you all to visit my birthplace and to show you Shahjahanabad from the perspective of an insider.Let's get together to share stories, experiences, good food and ofcourse Instagrammable pictures. We will begin from across the grounds of Red Fort where the fate of this city was decided time and again and head on to explore the past, present and future of the populace of Shahjahanabad. From the most secular streets of India, to the old havelis of the city, we will see how life has continued to flourish here.We will also be stopping for dinner after the walk ends, which is optional for the participants.",
@@ -297,6 +373,44 @@
       "History & heritage",
       "Guided tour",
       "Art & culture",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Play Like A Girl",
+    "description": "SWAG girls, this one's for you.We are turning an ordinary morning into the ultimate girls' playground at Saket.  Pick up a shuttle, grab the paddle or swing the bat. Pickleball, Cricket, Badminton, we are playing it all! Just like old times...The Community:At Sweat Like A Girl, we curate women-only sports and fitness experiences and community meet-ups. These are beginner-friendly, supportive, judgment-free spaces. No pressure. Just you, your body, and a whole lot of fun. You'll leave feeling stronger, braver, and a little bit unstoppable.",
+    "startDate": "2027-01-03T11:00:00+05:30",
+    "endDate": "2027-01-03T12:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "inside NEW GREEN FIELD SCHOOL, behind PVR Anupam Saket, Ashok Vihar, Saket, New Delhi, Delhi 110017, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.52371090000000000000",
+        "longitude": "77.20874630000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "279.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Sweat Like a Girl",
+      "url": "https://urbanaut.app/partner/sweat-like-a-girl"
+    },
+    "url": "https://urbanaut.app/spot/swag131",
+    "keywords": [
+      "Adventure",
+      "Wellness",
+      "Active",
       "URBANAUT"
     ]
   },
@@ -484,42 +598,6 @@
       "Live GIG",
       "Local",
       "Music",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "PPT Party",
-    "description": "Ever fallen down a rabbit hole so deep it deserved a PowerPoint presentation? Bring your slides to the stage.Hosted inside an intimate art gallery in Defence Colony, our pilot PPT Party trades the usual mid-week bar scene for a room full of curious minds, unexpected perspectives, and friendly debate. From obscure historical discoveries and bizarre theories to pop culture deep dives and philosophical hot takes. No topic is too niche or too ridiculous.Think of it as a modern salon, minus the pretension. You\u2019ll spend the evening surrounded by art, listening to wildly different people passionately defend their ideas, all while working your way through a curated grazing table and unlimited drinks included with your ticket.How it works:Bring a PowerPoint deck and something to say (or come just to watch, sip, and debate).Come solo or with friends, it\u2019s built for meeting interesting people.THE DETAILS\ud83d\udcc5 Date: 9th January 2027 (Saturday)\u23f0 Time: 4:00 PM \u2013 6:30 PM\ud83d\udccd Venue: Defence Colony, New Delhi\ud83e\udd42 Includes: Curated grazing table & unlimited free drinksHosted by KYUKI \u2014 An Editorial House for the Curious.",
-    "startDate": "2027-01-06T19:30:00+05:30",
-    "endDate": "2027-01-09T18:30:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "Defence Colony, New Delhi, Delhi, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.57404670000000000000",
-        "longitude": "77.23088260000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "12+",
-    "offers": {
-      "@type": "Offer",
-      "price": "599.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Kyuki",
-      "url": "https://urbanaut.app/partner/kyuki"
-    },
-    "url": "https://urbanaut.app/spot/ppt-party",
-    "keywords": [
-      "Art & culture",
       "URBANAUT"
     ]
   },
@@ -1241,6 +1319,43 @@
       "Local",
       "Music",
       "Food & drink",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "PPT Party",
+    "description": "Unhinged opinions, niche rabbit holes and questionable theories. Bring a PPT, take the stage, grab a drink and make some new friends.Hosted inside an intimate art gallery in Defence Colony, our pilot PPT Party trades the usual mid-week bar scene for a room full of curious minds, unexpected perspectives, and friendly debate. From obscure historical discoveries and bizarre theories to pop culture deep dives and philosophical hot takes. No topic is too niche or too ridiculous.Think of it as a modern salon, minus the pretension. You\u2019ll spend the evening surrounded by art, listening to wildly different people passionately defend their ideas, all while working your way through a curated grazing table and unlimited drinks included with your ticket.How it works:Bring a PowerPoint deck and something to say (or come just to watch, sip, and debate).Come solo or with friends, it\u2019s built for meeting interesting people.THE DETAILS:\ud83d\udcc5 Date: 13th January 2027 (Wednesday)\u23f0 Time: 7:00-8:30PM\ud83d\udccd Venue: Defence Colony, New Delhi\ud83e\udd42 Includes: Curated grazing & unlimited free drinksHosted by KYUKI \u2014 An Editorial House for the Curious.",
+    "startDate": "2027-01-13T19:00:00+05:30",
+    "endDate": "2027-01-13T20:30:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Defence Colony, New Delhi, Delhi, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.57404670000000000000",
+        "longitude": "77.23088260000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "599.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Kyuki",
+      "url": "https://urbanaut.app/partner/kyuki"
+    },
+    "url": "https://urbanaut.app/spot/ppt",
+    "keywords": [
+      "Live GIG",
+      "Art & culture",
       "URBANAUT"
     ]
   },
