@@ -2,43 +2,6 @@
   {
     "@context": "https://schema.org",
     "@type": "FoodEvent",
-    "name": "New Year House Party 2027",
-    "description": "\ud83c\udf89\ud83e\udd42 A NEW YEAR HOUSE PARTY WITH STRANGERS WHO MIGHT JUST BECOME YOUR FAVOURITE PEOPLE! \u2764\ufe0fThis New Year, let's skip the usual plans and welcome 2027 with great people, unlimited fun and memories worth carrying into the new year! \u2728Shoshabaazi is hosting a New Year House Party, and you're invited!Here's what's waiting for you:\ud83c\udfb2 Fun games, crazy challenges & playful moments\ud83c\udf7b Beer package to keep the spirits high!\ud83c\udf7f Delicious snacks to munch on\ud83c\udfb6 Music, dancing & party vibes\ud83d\udcac New people, fun conversations & unexpected friendships\ud83e\udd73 A countdown to welcome 2027 in style!\ud83d\udcc5 31 December 2026, Thursday\u23f0 7 PM onwards\ud83d\udccd Janakpuri, DelhiLet's end 2026 with a bang and kick off 2027 with new friends, crazy games and unforgettable memories! \u2764\ufe0fNo awkward introductions. No boring plans. Just good people, great vibes and a night to remember!DM us to grab your spot! \ud83e\udd42\ud83c\udf8a",
-    "startDate": "2026-12-31T19:00:00+05:30",
-    "endDate": "2026-12-31T23:45:00+05:30",
-    "location": {
-      "@type": "Place",
-      "address": "106, Block C4F, Janakpuri, Delhi, 110058, India",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": "28.62138100000000000000",
-        "longitude": "77.09184460000000000000"
-      }
-    },
-    "eventAttendanceMode": "OfflineEventAttendanceMode",
-    "eventStatus": "EventScheduled",
-    "typicalAgeRange": "25+",
-    "offers": {
-      "@type": "Offer",
-      "price": "999.00",
-      "priceCurrency": "INR",
-      "availability": "LimitedAvailability"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Shoshabaazi",
-      "url": "https://urbanaut.app/partner/shoshabaazi"
-    },
-    "url": "https://urbanaut.app/spot/new-year-house-party-2027",
-    "keywords": [
-      "Music",
-      "Food & drink",
-      "URBANAUT"
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FoodEvent",
     "name": "Slow Burn - A 4 Course Drinking Experience",
     "description": "Tucked into a corner of Lodhi Colony, The Love Hotel is Delhi's best-kept secret \u2014 a 20-seat cocktail room that takes its cues from the love hotels of Japan. It's intimate without being intense, flirtatious without trying too hard.Slow Burn is a four-course cocktail tasting built for this room \u2014 but where most tasting menus put food at the centre, here the cocktails play hero.It begins the second you walk in with a welcome shot. From there, four cocktails unfold in sequence \u2014 each its own chapter, drawn from the same five-taste philosophy that powers The Love Hotel's acclaimed program. Every pour lands with a course of tapas alongside it.An evening where the spirit leads, and the plate follows. And with only twenty seats, the room stays intimate & exclusive.",
     "startDate": "2026-12-31T19:00:00+05:30",
@@ -864,6 +827,44 @@
       "Live GIG",
       "Local",
       "Food & drink",
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "GFT: The Aangan Series in Vasant Vihar",
+    "description": "Grounds for Thought: The Aangan Series \u2014 Delhi, Vasant ViharA Blue Tokai \u00d7 unLecture Series, for Blue Tokai's 14th BirthdayIn an aangan, one chair drawn out has a way of growing into many. Most of our cities have lost theirs, and people have had to find new places to gather. For Blue Tokai's 14th birthday, we asked nine people who know the aangan better than we do a single question \u2014 who did the aangan make room for? \u2014 and let each of them answer in their own way: an architect with light and air, a historian with havelis, a storyteller with the lanes of Purani Dilli. Across Delhi, Bangalore, Hyderabad, and Mumbai, this January traces the aangan as it was built, as it's remembered, as it was lost, and as it's being reclaimed.9th January: Jyoti Pandey Sharma The Domestic and the Aangan: The Durbar Hall as the New Aangan in the Kothis of Culturally Entangled, Nineteenth-Century Dilli-DelhiThe aangan, or chauk, was the fulcrum of the Indian haveli \u2014 an open-to-sky space that held circulation, ritual, and sociability all at once. Jyoti Pandey Sharma, Professor and Head of Architecture at the School of Planning and Architecture, New Delhi, traces what happened when colonial-era Kothis replaced it with an enclosed Durbar Hall \u2014 formal where the aangan was informal, closed where it was open. Through the Kothi of Begum Samru, a woman ruler in an era when women were meant to be neither seen nor heard, this session asks how a space built to exclude could still be turned into a stage for claiming power.31st January: Abu Sufiyan Khan Aangan: A World Within a World \u2014 The Aangan in Our Homes, Our Prayers and Our Learning Step out of a crowded gali in Purani Dilli, through a doorway, and the noise falls away into open sky. Abu Sufiyan Khan, founder of Tales of City and the storyteller behind Purani Dilli Walo Ki Baatein \u2014 old Delhi's largest online community \u2014 traces the aangan beyond the home: as the sehn where strangers stand in a single row at the masjid, the gathering space of a mandir or gurdwara, a classroom without a roof in the old madrasa. Drawing on childhood memories of the havelis of Shahjahanabad, this closing session asks the question the whole series has been circling: as homes divide and open spaces close, where does that room still exist?",
+    "startDate": "2027-01-09T16:00:00+05:30",
+    "endDate": "2027-01-31T18:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "No 59, PVR Priya Complex, Basant Lok, Vasant Vihar, New Delhi, Delhi 110057, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.55737140000000000000",
+        "longitude": "77.16439730000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "300.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "unLecture",
+      "url": "https://urbanaut.app/partner/unlecture"
+    },
+    "url": "https://urbanaut.app/spot/gft-the-aangan-series-in-vasant-vihar",
+    "keywords": [
+      "History & heritage",
+      "Food & drink",
+      "Art & culture",
       "URBANAUT"
     ]
   },
@@ -2148,6 +2149,44 @@
     },
     "url": "https://urbanaut.app/spot/the-art-of-reading-people",
     "keywords": [
+      "URBANAUT"
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "GFT: The Aangan Series in Panchsheel Park",
+    "description": "Grounds for Thought: The Aangan Series \u2014 Delhi, Panchsheel ParkA Blue Tokai \u00d7 unLecture Series, for Blue Tokai's 14th BirthdayIn an aangan, one chair drawn out has a way of growing into many. Most of our cities have lost theirs, and people have had to find new places to gather. For Blue Tokai's 14th birthday, we asked nine people who know the aangan better than we do a single question \u2014 who did the aangan make room for? \u2014 and let each of them answer in their own way: an architect with light and air, a historian with havelis, a storyteller with the lanes of Purani Dilli. Across Delhi, Bangalore, Hyderabad, and Mumbai, this January traces the aangan as it was built, as it's remembered, as it was lost, and as it's being reclaimed.30th January: Anisha Shekhar Mukherji Within the Aangan, Without the Aangan What happens to a house, and to a city, when the aangan disappears \u2014 or gets halved, or covered over? Anisha Shekhar Mukherji, a conservation architect whose work has reshaped how sites like the Red Fort and Jantar Mantar are understood, refuses to treat the aangan as nostalgia or theory alone, insisting it be read against what cities are living through right now. Her argument: the aangan isn't just a spatial type but a worldview \u2014 one built on sharing and expansiveness \u2014 and losing it costs cities far more than light and ventilation. What, she asks, does understanding the aangan teach us about the purpose of cities themselves?",
+    "startDate": "2027-01-30T16:00:00+05:30",
+    "endDate": "2027-01-30T18:00:00+05:30",
+    "location": {
+      "@type": "Place",
+      "address": "Basement, Ground floor and First floor Building no. 12, Panchsheel Community Centre, Shahpur Jat, Panchsheel Park, New Delhi, Delhi 110017, India",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "28.54805190000000000000",
+        "longitude": "77.21147640000000000000"
+      }
+    },
+    "eventAttendanceMode": "OfflineEventAttendanceMode",
+    "eventStatus": "EventScheduled",
+    "typicalAgeRange": "12+",
+    "offers": {
+      "@type": "Offer",
+      "price": "300.00",
+      "priceCurrency": "INR",
+      "availability": "LimitedAvailability"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "unLecture",
+      "url": "https://urbanaut.app/partner/unlecture"
+    },
+    "url": "https://urbanaut.app/spot/gft-the-aangan-series-in-panchsheel-park",
+    "keywords": [
+      "History & heritage",
+      "Food & drink",
+      "Art & culture",
       "URBANAUT"
     ]
   },
