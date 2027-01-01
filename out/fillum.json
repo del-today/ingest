@@ -52,6 +52,23 @@
   },
   {
     "@type": "ScreeningEvent",
+    "name": "Nayak - The Hero(1966)",
+    "url": "https://fillum.in/screening/6899",
+    "startDate": "2027-01-20T19:00:00+05:30",
+    "endDate": "2027-01-20T19:00:00+05:30",
+    "description": "Free entry.",
+    "location": {
+      "@type": "Place",
+      "name": "Stein Auditorium, India Habitat Centre",
+      "address": "Delhi"
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "Habitat World"
+    }
+  },
+  {
+    "@type": "ScreeningEvent",
     "name": "Fitzcarraldo(1982)",
     "url": "https://fillum.in/screening/6801",
     "startDate": "2027-01-29T18:00:00+05:30",
@@ -124,23 +141,6 @@
     "url": "https://fillum.in/screening/6805",
     "startDate": "2027-01-31T13:00:00+05:30",
     "endDate": "2027-01-31T13:00:00+05:30",
-    "description": "As part of Werner Herzog retrospective.",
-    "location": {
-      "@type": "Place",
-      "name": "India Habitat Centre",
-      "address": "Delhi"
-    },
-    "organizer": {
-      "@type": "Organization",
-      "name": "Film Heritage Foundation"
-    }
-  },
-  {
-    "@type": "ScreeningEvent",
-    "name": "Ghost Elephants(2026)",
-    "url": "https://fillum.in/screening/6806",
-    "startDate": "2027-01-31T16:00:00+05:30",
-    "endDate": "2027-01-31T16:00:00+05:30",
     "description": "As part of Werner Herzog retrospective.",
     "location": {
       "@type": "Place",
